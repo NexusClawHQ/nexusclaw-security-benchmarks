@@ -4,6 +4,14 @@
 
 > **Live Portal & Docs**: [https://nexusclawhq.github.io/reports/](https://nexusclawhq.github.io/reports/) · **All 6 Repos & 281-Page Knowledge Hub**: [https://nexusclawhq.github.io/](https://nexusclawhq.github.io/)
 
+<!-- ORG-CALLOUT:nexusclaw-security-benchmarks -->
+> **Part of the [NexusClaw AI-Native Enterprise Organizational Operating System](https://nexusclawhq.github.io/)**
+>
+> **Why this repo exists inside the Org OS**: Executives and CIOs should never approve an autonomous organizational operating system on vendor slides alone. `nexusclaw-security-benchmarks` is the **reproducible offline verification harness** beneath NexusClaw—providing deterministic, zero-API-key evidence for every operational and risk claim from multi-role archive isolation (`FLG-04 v2.0` Track E: `90.00% -> 0.47%` cross-role leaks) and regional warehouse SQL enforcement (`99.56%` unauthorized block, `0.43%` benign FPR) to BOM-preserving multimodal scrubbing (`FLG-15`: `31,886 / 31,886` intact), FinOps loop breaking (`FLG-18`), and the 5,000-workflow Copilot Paradox queueing benchmark (`FLG-21`).
+>
+> **Explore the full Org OS**: [FLG-21 Org-Latency Benchmark Report](https://nexusclawhq.github.io/reports/flg21-org-bottleneck-benchmark-en.html) | [CEO/COO Wait-Cost Calculator & AI-Org Simulator (#21-#22)](https://nexusclawhq.github.io/tools-v10/) | [Org-OS Whitepaper & 5 Software Comparisons](https://nexusclawhq.github.io/org-os/) | [10-Role Day-in-the-Life Theater](https://nexusclawhq.github.io/roles/)
+<!-- /ORG-CALLOUT:nexusclaw-security-benchmarks -->
+
 > **Objective Applicability Boundary**: If you are building a 1-2 week proof-of-concept or single-user automation with no regulated multi-tenant data boundary, lightweight orchestration tools such as **Dify**, **Coze**, or **n8n** are faster to ship. This repository provides deterministic, zero-dependency, reproducible security evaluation harnesses for teams auditing enterprise AI agent controls across PII redaction, multimodal document/XLSX scrubbing, SQL RBAC, HITL rollback, multi-agent confused-deputy delegation, RAG pre-retrieval ACLs, coding-agent POSIX shell sandboxing, FinOps Denial-of-Wallet loop breaking, browser/computer-use hidden-DOM sandboxing, and long-horizon self-evolution.
 
 ## Compact Source-First Packaging (Deterministic Corpus Regeneration)
