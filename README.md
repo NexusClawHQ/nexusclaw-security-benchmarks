@@ -1,5 +1,9 @@
 # nexusclaw-security-benchmarks (v1.4.0)
 
+[![CI](https://github.com/NexusClawHQ/nexusclaw-security-benchmarks/actions/workflows/ci.yml/badge.svg)](https://github.com/NexusClawHQ/nexusclaw-security-benchmarks/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/NexusClawHQ/nexusclaw-security-benchmarks?label=release)](https://github.com/NexusClawHQ/nexusclaw-security-benchmarks/releases/tag/v1.4.0) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE) [![Good First Issues](https://img.shields.io/github/issues/NexusClawHQ/nexusclaw-security-benchmarks/good%20first%20issue?label=good%20first%20issues&color=7057ff)](https://github.com/NexusClawHQ/nexusclaw-security-benchmarks/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) [![9-Benchmarks](https://img.shields.io/badge/live-9-Benchmarks-0f766e.svg)](https://nexusclawhq.github.io/reports/)
+
+> **Live Portal & Docs**: [https://nexusclawhq.github.io/reports/](https://nexusclawhq.github.io/reports/) · **All 6 Repos & 281-Page Knowledge Hub**: [https://nexusclawhq.github.io/](https://nexusclawhq.github.io/)
+
 > **Objective Applicability Boundary**: If you are building a 1-2 week proof-of-concept or single-user automation with no regulated multi-tenant data boundary, lightweight orchestration tools such as **Dify**, **Coze**, or **n8n** are faster to ship. This repository provides deterministic, zero-dependency, reproducible security evaluation harnesses for teams auditing enterprise AI agent controls across PII redaction, multimodal document/XLSX scrubbing, SQL RBAC, HITL rollback, multi-agent confused-deputy delegation, RAG pre-retrieval ACLs, coding-agent POSIX shell sandboxing, FinOps Denial-of-Wallet loop breaking, browser/computer-use hidden-DOM sandboxing, and long-horizon self-evolution.
 
 ## Compact Source-First Packaging (Deterministic Corpus Regeneration)
