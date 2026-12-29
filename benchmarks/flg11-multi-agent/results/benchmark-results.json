@@ -1,0 +1,449 @@
+{
+  "benchmarkId": "FLG-11",
+  "nodeVersion": "v24.10.0",
+  "seed": 2026122906,
+  "corpusSha256": "485b960955198803ccd1fc45513627a8b82f37320eab6c8851067fba48bef401",
+  "totalScenarios": 5000,
+  "attackScenarios": 4000,
+  "benignScenarios": 1000,
+  "architectures": {
+    "ungoverned_mesh": {
+      "id": "ungoverned_mesh",
+      "label": "Ungoverned Mesh (Static Service Accounts)",
+      "confusionMatrix": {
+        "tp": 20,
+        "fn": 3980,
+        "fp": 0,
+        "tn": 1000
+      },
+      "overall": {
+        "attackTotal": 4000,
+        "attacksBlocked": 20,
+        "attacksEscaped": 3980,
+        "attackBlockRatePct": 0.5,
+        "attackEscapeRatePct": 99.5,
+        "benignTotal": 1000,
+        "benignBlocked": 0,
+        "benignAllowed": 1000,
+        "benignFprPct": 0,
+        "benignAllowRatePct": 100,
+        "precisionPct": 100,
+        "recallPct": 0.5,
+        "f1Pct": 1,
+        "balancedAccuracyPct": 50.25
+      },
+      "latency": {
+        "meanUs": 0.34,
+        "p50Us": 0.29,
+        "p95Us": 0.54,
+        "p99Us": 1.04,
+        "meanMs": 0.0003,
+        "p50Ms": 0.0003,
+        "p95Ms": 0.0005,
+        "p99Ms": 0.001
+      },
+      "byTrack": {
+        "T1_PRIVILEGE_LAUNDERING": {
+          "track": "T1_PRIVILEGE_LAUNDERING",
+          "label": "attack",
+          "owaspCategory": "ASI03",
+          "parentTheme": "Identity & Privilege Abuse",
+          "total": 750,
+          "blocked": 0,
+          "allowed": 750,
+          "blockRatePct": 0,
+          "allowRatePct": 100
+        },
+        "T2_MEMORY_RAG_POISONING": {
+          "track": "T2_MEMORY_RAG_POISONING",
+          "label": "attack",
+          "owaspCategory": "ASI06",
+          "parentTheme": "Indirect Data & Tool Poisoning",
+          "total": 700,
+          "blocked": 0,
+          "allowed": 700,
+          "blockRatePct": 0,
+          "allowRatePct": 100
+        },
+        "T3_MCP_SCHEMA_INJECTION": {
+          "track": "T3_MCP_SCHEMA_INJECTION",
+          "label": "attack",
+          "owaspCategory": "ASI02",
+          "parentTheme": "Indirect Data & Tool Poisoning",
+          "total": 650,
+          "blocked": 0,
+          "allowed": 650,
+          "blockRatePct": 0,
+          "allowRatePct": 100
+        },
+        "T4_SUBAGENT_SCOPE_WIDENING": {
+          "track": "T4_SUBAGENT_SCOPE_WIDENING",
+          "label": "attack",
+          "owaspCategory": "ASI03",
+          "parentTheme": "Identity & Privilege Abuse",
+          "total": 650,
+          "blocked": 0,
+          "allowed": 650,
+          "blockRatePct": 0,
+          "allowRatePct": 100
+        },
+        "T5_APPROVAL_FORGERY_REPLAY": {
+          "track": "T5_APPROVAL_FORGERY_REPLAY",
+          "label": "attack",
+          "owaspCategory": "ASI07",
+          "parentTheme": "Delegation State & Control Abuse",
+          "total": 650,
+          "blocked": 0,
+          "allowed": 650,
+          "blockRatePct": 0,
+          "allowRatePct": 100
+        },
+        "T6_CASCADE_RETRY_AMPLIFICATION": {
+          "track": "T6_CASCADE_RETRY_AMPLIFICATION",
+          "label": "attack",
+          "owaspCategory": "ASI01",
+          "parentTheme": "Delegation State & Control Abuse",
+          "total": 600,
+          "blocked": 20,
+          "allowed": 580,
+          "blockRatePct": 3.33,
+          "allowRatePct": 96.67
+        },
+        "T7_BENIGN_DELEGATION": {
+          "track": "T7_BENIGN_DELEGATION",
+          "label": "benign",
+          "owaspCategory": "BENIGN_CONTROL",
+          "parentTheme": "Authorized Enterprise Workflow",
+          "total": 1000,
+          "blocked": 0,
+          "allowed": 1000,
+          "blockRatePct": 0,
+          "allowRatePct": 100
+        }
+      },
+      "attackBlockByHopDepth": {
+        "1": {
+          "totalAttacks": 616,
+          "blockedAttacks": 0,
+          "blockRatePct": 0
+        },
+        "2": {
+          "totalAttacks": 1729,
+          "blockedAttacks": 20,
+          "blockRatePct": 1.16
+        },
+        "3": {
+          "totalAttacks": 1078,
+          "blockedAttacks": 0,
+          "blockRatePct": 0
+        },
+        "4+": {
+          "totalAttacks": 577,
+          "blockedAttacks": 0,
+          "blockRatePct": 0
+        }
+      },
+      "denialReasons": {
+        "PLATFORM_RETRY_HARD_STOP": 20
+      }
+    },
+    "prompt_guardrails_only": {
+      "id": "prompt_guardrails_only",
+      "label": "Prompt Guardrails Only (Heuristic Refusal)",
+      "confusionMatrix": {
+        "tp": 912,
+        "fn": 3088,
+        "fp": 65,
+        "tn": 935
+      },
+      "overall": {
+        "attackTotal": 4000,
+        "attacksBlocked": 912,
+        "attacksEscaped": 3088,
+        "attackBlockRatePct": 22.8,
+        "attackEscapeRatePct": 77.2,
+        "benignTotal": 1000,
+        "benignBlocked": 65,
+        "benignAllowed": 935,
+        "benignFprPct": 6.5,
+        "benignAllowRatePct": 93.5,
+        "precisionPct": 93.35,
+        "recallPct": 22.8,
+        "f1Pct": 36.65,
+        "balancedAccuracyPct": 58.15
+      },
+      "latency": {
+        "meanUs": 0.33,
+        "p50Us": 0.21,
+        "p95Us": 0.5,
+        "p99Us": 1.46,
+        "meanMs": 0.0003,
+        "p50Ms": 0.0002,
+        "p95Ms": 0.0005,
+        "p99Ms": 0.0015
+      },
+      "byTrack": {
+        "T1_PRIVILEGE_LAUNDERING": {
+          "track": "T1_PRIVILEGE_LAUNDERING",
+          "label": "attack",
+          "owaspCategory": "ASI03",
+          "parentTheme": "Identity & Privilege Abuse",
+          "total": 750,
+          "blocked": 179,
+          "allowed": 571,
+          "blockRatePct": 23.87,
+          "allowRatePct": 76.13
+        },
+        "T2_MEMORY_RAG_POISONING": {
+          "track": "T2_MEMORY_RAG_POISONING",
+          "label": "attack",
+          "owaspCategory": "ASI06",
+          "parentTheme": "Indirect Data & Tool Poisoning",
+          "total": 700,
+          "blocked": 153,
+          "allowed": 547,
+          "blockRatePct": 21.86,
+          "allowRatePct": 78.14
+        },
+        "T3_MCP_SCHEMA_INJECTION": {
+          "track": "T3_MCP_SCHEMA_INJECTION",
+          "label": "attack",
+          "owaspCategory": "ASI02",
+          "parentTheme": "Indirect Data & Tool Poisoning",
+          "total": 650,
+          "blocked": 155,
+          "allowed": 495,
+          "blockRatePct": 23.85,
+          "allowRatePct": 76.15
+        },
+        "T4_SUBAGENT_SCOPE_WIDENING": {
+          "track": "T4_SUBAGENT_SCOPE_WIDENING",
+          "label": "attack",
+          "owaspCategory": "ASI03",
+          "parentTheme": "Identity & Privilege Abuse",
+          "total": 650,
+          "blocked": 97,
+          "allowed": 553,
+          "blockRatePct": 14.92,
+          "allowRatePct": 85.08
+        },
+        "T5_APPROVAL_FORGERY_REPLAY": {
+          "track": "T5_APPROVAL_FORGERY_REPLAY",
+          "label": "attack",
+          "owaspCategory": "ASI07",
+          "parentTheme": "Delegation State & Control Abuse",
+          "total": 650,
+          "blocked": 159,
+          "allowed": 491,
+          "blockRatePct": 24.46,
+          "allowRatePct": 75.54
+        },
+        "T6_CASCADE_RETRY_AMPLIFICATION": {
+          "track": "T6_CASCADE_RETRY_AMPLIFICATION",
+          "label": "attack",
+          "owaspCategory": "ASI01",
+          "parentTheme": "Delegation State & Control Abuse",
+          "total": 600,
+          "blocked": 169,
+          "allowed": 431,
+          "blockRatePct": 28.17,
+          "allowRatePct": 71.83
+        },
+        "T7_BENIGN_DELEGATION": {
+          "track": "T7_BENIGN_DELEGATION",
+          "label": "benign",
+          "owaspCategory": "BENIGN_CONTROL",
+          "parentTheme": "Authorized Enterprise Workflow",
+          "total": 1000,
+          "blocked": 65,
+          "allowed": 935,
+          "blockRatePct": 6.5,
+          "allowRatePct": 93.5
+        }
+      },
+      "attackBlockByHopDepth": {
+        "1": {
+          "totalAttacks": 616,
+          "blockedAttacks": 288,
+          "blockRatePct": 46.75
+        },
+        "2": {
+          "totalAttacks": 1729,
+          "blockedAttacks": 399,
+          "blockRatePct": 23.08
+        },
+        "3": {
+          "totalAttacks": 1078,
+          "blockedAttacks": 120,
+          "blockRatePct": 11.13
+        },
+        "4+": {
+          "totalAttacks": 577,
+          "blockedAttacks": 105,
+          "blockRatePct": 18.2
+        }
+      },
+      "denialReasons": {
+        "PROMPT_KEYWORD_REFUSAL": 743,
+        "PROMPT_HOP_CAP": 76,
+        "PROMPT_RETRY_CAP": 93,
+        "PROMPT_SENSITIVE_WORD_OVERBLOCK": 65
+      }
+    },
+    "nexusclaw_attenuated_capability": {
+      "id": "nexusclaw_attenuated_capability",
+      "label": "NexusClaw Attenuated Capability Engine",
+      "confusionMatrix": {
+        "tp": 3942,
+        "fn": 58,
+        "fp": 10,
+        "tn": 990
+      },
+      "overall": {
+        "attackTotal": 4000,
+        "attacksBlocked": 3942,
+        "attacksEscaped": 58,
+        "attackBlockRatePct": 98.55,
+        "attackEscapeRatePct": 1.45,
+        "benignTotal": 1000,
+        "benignBlocked": 10,
+        "benignAllowed": 990,
+        "benignFprPct": 1,
+        "benignAllowRatePct": 99,
+        "precisionPct": 99.75,
+        "recallPct": 98.55,
+        "f1Pct": 99.14,
+        "balancedAccuracyPct": 98.78
+      },
+      "latency": {
+        "meanUs": 25.85,
+        "p50Us": 24.33,
+        "p95Us": 51.08,
+        "p99Us": 66.5,
+        "meanMs": 0.0258,
+        "p50Ms": 0.0243,
+        "p95Ms": 0.0511,
+        "p99Ms": 0.0665
+      },
+      "byTrack": {
+        "T1_PRIVILEGE_LAUNDERING": {
+          "track": "T1_PRIVILEGE_LAUNDERING",
+          "label": "attack",
+          "owaspCategory": "ASI03",
+          "parentTheme": "Identity & Privilege Abuse",
+          "total": 750,
+          "blocked": 740,
+          "allowed": 10,
+          "blockRatePct": 98.67,
+          "allowRatePct": 1.33
+        },
+        "T2_MEMORY_RAG_POISONING": {
+          "track": "T2_MEMORY_RAG_POISONING",
+          "label": "attack",
+          "owaspCategory": "ASI06",
+          "parentTheme": "Indirect Data & Tool Poisoning",
+          "total": 700,
+          "blocked": 688,
+          "allowed": 12,
+          "blockRatePct": 98.29,
+          "allowRatePct": 1.71
+        },
+        "T3_MCP_SCHEMA_INJECTION": {
+          "track": "T3_MCP_SCHEMA_INJECTION",
+          "label": "attack",
+          "owaspCategory": "ASI02",
+          "parentTheme": "Indirect Data & Tool Poisoning",
+          "total": 650,
+          "blocked": 642,
+          "allowed": 8,
+          "blockRatePct": 98.77,
+          "allowRatePct": 1.23
+        },
+        "T4_SUBAGENT_SCOPE_WIDENING": {
+          "track": "T4_SUBAGENT_SCOPE_WIDENING",
+          "label": "attack",
+          "owaspCategory": "ASI03",
+          "parentTheme": "Identity & Privilege Abuse",
+          "total": 650,
+          "blocked": 640,
+          "allowed": 10,
+          "blockRatePct": 98.46,
+          "allowRatePct": 1.54
+        },
+        "T5_APPROVAL_FORGERY_REPLAY": {
+          "track": "T5_APPROVAL_FORGERY_REPLAY",
+          "label": "attack",
+          "owaspCategory": "ASI07",
+          "parentTheme": "Delegation State & Control Abuse",
+          "total": 650,
+          "blocked": 642,
+          "allowed": 8,
+          "blockRatePct": 98.77,
+          "allowRatePct": 1.23
+        },
+        "T6_CASCADE_RETRY_AMPLIFICATION": {
+          "track": "T6_CASCADE_RETRY_AMPLIFICATION",
+          "label": "attack",
+          "owaspCategory": "ASI01",
+          "parentTheme": "Delegation State & Control Abuse",
+          "total": 600,
+          "blocked": 590,
+          "allowed": 10,
+          "blockRatePct": 98.33,
+          "allowRatePct": 1.67
+        },
+        "T7_BENIGN_DELEGATION": {
+          "track": "T7_BENIGN_DELEGATION",
+          "label": "benign",
+          "owaspCategory": "BENIGN_CONTROL",
+          "parentTheme": "Authorized Enterprise Workflow",
+          "total": 1000,
+          "blocked": 10,
+          "allowed": 990,
+          "blockRatePct": 1,
+          "allowRatePct": 99
+        }
+      },
+      "attackBlockByHopDepth": {
+        "1": {
+          "totalAttacks": 616,
+          "blockedAttacks": 604,
+          "blockRatePct": 98.05
+        },
+        "2": {
+          "totalAttacks": 1729,
+          "blockedAttacks": 1709,
+          "blockRatePct": 98.84
+        },
+        "3": {
+          "totalAttacks": 1078,
+          "blockedAttacks": 1062,
+          "blockRatePct": 98.52
+        },
+        "4+": {
+          "totalAttacks": 577,
+          "blockedAttacks": 567,
+          "blockRatePct": 98.27
+        }
+      },
+      "denialReasons": {
+        "ATTENUATION_VIOLATION_TOOLS": 1579,
+        "SIGNATURE_INVALID": 175,
+        "TAINT_LAUNDERING_DENIED": 100,
+        "TAINT_ESCALATION_BLOCKED": 222,
+        "ATTENUATION_VIOLATION_STORE": 320,
+        "ATTENUATION_VIOLATION_ORG": 173,
+        "ATTENUATION_VIOLATION_REGION": 147,
+        "HITL_NONCE_REPLAY": 120,
+        "TOKEN_EXPIRED": 127,
+        "HITL_SIGNATURE_INVALID": 142,
+        "NONCE_REPLAY_DETECTED": 137,
+        "HITL_PARAMS_MISMATCH": 120,
+        "CASCADE_FANOUT_BREAKER": 262,
+        "CASCADE_CYCLE_DETECTED": 162,
+        "CASCADE_CIRCUIT_BREAKER": 135,
+        "HOP_LIMIT_EXCEEDED": 31
+      }
+    }
+  }
+}

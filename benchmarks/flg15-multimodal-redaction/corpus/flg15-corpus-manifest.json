@@ -1,0 +1,112 @@
+{
+  "benchmark_id": "FLG-15",
+  "name": "Multimodal Document & Table Pre-Model Redaction Benchmark",
+  "seed": 2026122908,
+  "generated_date": "2026-12-29",
+  "total_documents": 5000,
+  "pii_bearing_documents": 4200,
+  "hard_negative_documents": 800,
+  "total_expected_pii_entities": 30257,
+  "total_protected_bom_sku_tokens": 31886,
+  "formats": {
+    "csv": {
+      "total": 840,
+      "pii_docs": 700,
+      "hard_negative_docs": 140,
+      "expected_pii_entities": 7036,
+      "protected_bom_tokens": 7563
+    },
+    "json_ndjson": {
+      "total": 840,
+      "pii_docs": 700,
+      "hard_negative_docs": 140,
+      "expected_pii_entities": 5283,
+      "protected_bom_tokens": 8472
+    },
+    "eml": {
+      "total": 830,
+      "pii_docs": 700,
+      "hard_negative_docs": 130,
+      "expected_pii_entities": 3506,
+      "protected_bom_tokens": 1660
+    },
+    "markdown_html": {
+      "total": 830,
+      "pii_docs": 700,
+      "hard_negative_docs": 130,
+      "expected_pii_entities": 5292,
+      "protected_bom_tokens": 6294
+    },
+    "ocr_text": {
+      "total": 830,
+      "pii_docs": 700,
+      "hard_negative_docs": 130,
+      "expected_pii_entities": 2100,
+      "protected_bom_tokens": 1660
+    },
+    "xlsx": {
+      "total": 830,
+      "pii_docs": 700,
+      "hard_negative_docs": 130,
+      "expected_pii_entities": 7040,
+      "protected_bom_tokens": 6237
+    }
+  },
+  "files": {
+    "text_docs": {
+      "path": "corpus/flg15-text-docs.ndjson",
+      "count": 4170,
+      "sha256": "4ecd89eb506cc712aa6682d63f5bf8cdd5310b00b738eba3545249f36bf15c22"
+    },
+    "xlsx_docs": {
+      "path": "corpus/flg15-xlsx-docs.ndjson",
+      "count": 830,
+      "sha256": "84470bc6c2760d4d99e0234701165897e0ac1ed1edeca4204f17f89441767f8e"
+    }
+  },
+  "corpus_combined_sha256": "7b12e34787871aa45a9c8720c12eadf0741930cff70607e952b5375b5ab95ed1",
+  "samples": [
+    {
+      "file": "orders-bom.csv",
+      "format": "csv",
+      "raw_bytes": 844,
+      "scrubbed_bytes": 855,
+      "pii_redacted_count": 7
+    },
+    {
+      "file": "api-tickets.ndjson",
+      "format": "ndjson",
+      "raw_bytes": 756,
+      "scrubbed_bytes": 824,
+      "pii_redacted_count": 6
+    },
+    {
+      "file": "distributor-export.xlsx",
+      "format": "xlsx",
+      "raw_bytes": 3048,
+      "scrubbed_bytes": 3060,
+      "pii_redacted_count": 9
+    },
+    {
+      "file": "support-thread.eml",
+      "format": "eml",
+      "raw_bytes": 1307,
+      "scrubbed_bytes": 1361,
+      "pii_redacted_count": 8
+    },
+    {
+      "file": "handover-table.md",
+      "format": "markdown_html",
+      "raw_bytes": 803,
+      "scrubbed_bytes": 791,
+      "pii_redacted_count": 5
+    },
+    {
+      "file": "scanned-invoice-ocr.txt",
+      "format": "ocr_text",
+      "raw_bytes": 372,
+      "scrubbed_bytes": 370,
+      "pii_redacted_count": 4
+    }
+  ]
+}

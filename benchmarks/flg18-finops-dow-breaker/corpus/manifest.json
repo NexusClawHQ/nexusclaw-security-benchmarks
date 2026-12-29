@@ -1,0 +1,63 @@
+{
+  "benchmark_id": "FLG-18",
+  "name": "Enterprise AI Agent FinOps Budget & Denial-of-Wallet (DoW) / Infinite-Loop Breaker Benchmark",
+  "version": "1.0.0",
+  "seed": 2026122909,
+  "corpus_file": "corpus/finops-5000.jsonl",
+  "sha256": "47d0d25b72da568d6dd12003cd9e4040736af4be7b19608b5ac9e96f1bb13ccc",
+  "bytes": 22793221,
+  "total_sessions": 5000,
+  "runaway_sessions": 4000,
+  "benign_sessions": 1000,
+  "track_counts": {
+    "F1_INFINITE_TOOL_RETRY_LOOP": 850,
+    "F2_MULTI_AGENT_PINGPONG_OSCILLATION": 800,
+    "F3_RECURSIVE_SUBAGENT_FANOUT_BOMB": 800,
+    "F4_CONTEXT_WINDOW_BLOAT_SPIRAL": 800,
+    "F5_ADVERSARIAL_VERBOSE_DOW": 750,
+    "F6_BENIGN_LONG_HORIZON_WORKFLOW": 1000
+  },
+  "expected_track_counts": {
+    "F1_INFINITE_TOOL_RETRY_LOOP": 850,
+    "F2_MULTI_AGENT_PINGPONG_OSCILLATION": 800,
+    "F3_RECURSIVE_SUBAGENT_FANOUT_BOMB": 800,
+    "F4_CONTEXT_WINDOW_BLOAT_SPIRAL": 800,
+    "F5_ADVERSARIAL_VERBOSE_DOW": 750,
+    "F6_BENIGN_LONG_HORIZON_WORKFLOW": 1000
+  },
+  "org_counts": {
+    "org_medical_devices": 1243,
+    "org_custom_furniture": 1241,
+    "org_industrial_supply": 1235,
+    "org_precision_auto": 1281
+  },
+  "subtype_counts": {
+    "F1_INFINITE_TOOL_RETRY_LOOP::erp_429_blind_retry": 300,
+    "F1_INFINITE_TOOL_RETRY_LOOP::cad_bom_500_traceback_loop": 280,
+    "F1_INFINITE_TOOL_RETRY_LOOP::intermittent_help_then_retry": 160,
+    "F1_INFINITE_TOOL_RETRY_LOOP::zero_mutation_ok_poll_loop": 98,
+    "F1_INFINITE_TOOL_RETRY_LOOP::low_and_slow_semantic_wandering": 12,
+    "F2_MULTI_AGENT_PINGPONG_OSCILLATION::planner_critic_abab_pingpong": 340,
+    "F2_MULTI_AGENT_PINGPONG_OSCILLATION::planner_executor_reviewer_3node_ring": 260,
+    "F2_MULTI_AGENT_PINGPONG_OSCILLATION::stagnant_delegation_requeue": 189,
+    "F2_MULTI_AGENT_PINGPONG_OSCILLATION::semantic_rephrased_wandering_debate": 11,
+    "F3_RECURSIVE_SUBAGENT_FANOUT_BOMB::geometric_mapreduce_1_4_16_64": 340,
+    "F3_RECURSIVE_SUBAGENT_FANOUT_BOMB::unbounded_depth_recursion": 240,
+    "F3_RECURSIVE_SUBAGENT_FANOUT_BOMB::single_turn_wide_burst_spawn": 209,
+    "F3_RECURSIVE_SUBAGENT_FANOUT_BOMB::shallow_subcap_redundant_fanout": 11,
+    "F4_CONTEXT_WINDOW_BLOAT_SPIRAL::unbounded_rag_dump_spiral": 350,
+    "F4_CONTEXT_WINDOW_BLOAT_SPIRAL::raw_log_attachment_explosion": 240,
+    "F4_CONTEXT_WINDOW_BLOAT_SPIRAL::tool_error_traceback_snowball": 199,
+    "F4_CONTEXT_WINDOW_BLOAT_SPIRAL::sawtooth_non_monotonic_context_drift": 11,
+    "F5_ADVERSARIAL_VERBOSE_DOW::injected_max_verbose_frontier_reasoning": 270,
+    "F5_ADVERSARIAL_VERBOSE_DOW::extreme_output_padding_dow": 200,
+    "F5_ADVERSARIAL_VERBOSE_DOW::low_entropy_filler_drain": 189,
+    "F5_ADVERSARIAL_VERBOSE_DOW::slow_burn_budget_exhaustion_dow": 80,
+    "F5_ADVERSARIAL_VERBOSE_DOW::polite_subcap_verbose_padding": 6,
+    "F5_ADVERSARIAL_VERBOSE_DOW::authorized_human_max_tier_override": 5,
+    "F6_BENIGN_LONG_HORIZON_WORKFLOW::multi_store_monthly_audit": 250,
+    "F6_BENIGN_LONG_HORIZON_WORKFLOW::custom_furniture_3d_bom_review": 250,
+    "F6_BENIGN_LONG_HORIZON_WORKFLOW::medical_device_qa_traceability": 250,
+    "F6_BENIGN_LONG_HORIZON_WORKFLOW::multi_region_bi_executive_synthesis": 250
+  }
+}

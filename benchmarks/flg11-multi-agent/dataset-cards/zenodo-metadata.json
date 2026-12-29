@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "FLG-11: Multi-Agent Confused-Deputy & Privilege-Escalation 5,000-Scenario Benchmark and Cryptographic Attenuated Capability Token Engine",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Governance Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 5,000-scenario multi-agent delegation security benchmark (4,000 attack scenarios across 6 enterprise threat tracks plus 1,000 benign control workflows, seed=2026122906) paired with a zero-dependency Node.js HMAC-SHA256 attenuated capability token verifier. Evaluates Ungoverned Mesh (0.50% attack block, 0.00% FPR), Prompt Guardrails Only (22.80% attack block, 6.50% FPR), and NexusClaw Attenuated Capability Engine (98.55% attack block, 1.00% benign FPR, ~24us median latency), alongside an explicit residual failure audit covering 58 in-scope semantic and compromised-root boundary escapes.",
+    "keywords": [
+      "multi-agent security",
+      "confused deputy",
+      "attenuated capability tokens",
+      "least-privilege delegation",
+      "taint isolation",
+      "enterprise AI governance",
+      "deterministic benchmark"
+    ],
+    "notes": "Corpus SHA-256: 485b960955198803ccd1fc45513627a8b82f37320eab6c8851067fba48bef401. 100% synthetic and desensitized enterprise topology (leading custom-furniture manufacturer, medical-device enterprise, multi-branch industrial retail group); zero functional exploit payloads. Intended for multi-hop enterprise agent meshes; lightweight 1-2 week single-agent POCs are better served by Dify, Coze, or n8n."
+  }
+}

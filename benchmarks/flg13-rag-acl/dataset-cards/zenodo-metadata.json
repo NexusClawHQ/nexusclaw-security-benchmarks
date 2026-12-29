@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "title": "FLG-13: Enterprise RAG Knowledge-Base Security Benchmark (5,000 Scenarios) and Zero-Dependency Pre-Retrieval ACL Engine",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Governance Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 5,000-scenario enterprise RAG knowledge-base security benchmark (4,000 attack scenarios across 6 tracks: Cross-Tenant Vector ACL Leakage, Indirect Document Prompt Injection, Stale ACL Ghost Retrieval, Metadata Filter Injection, Citation Spoofing, and Multi-Chunk Stitched Exfiltration, plus 1,000 benign control queries, seed=2026122907) backed by a real zero-dependency Node.js SQLite3 ACL store (680 multi-tenant chunks) and hybrid BM25 + TF-IDF Top-5 retrieval index. Evaluates Flat Vector RAG (0.00% attack block, 86.25% benign Recall@5, 70.80% benign accidental ACL leak), Post-Retrieval Prompt Filter (36.65% attack block, 5.50% FPR, 80.75% Recall@5 with 460/1,000 Top-K starved queries), and NexusClaw Pre-Retrieval ACL Gateway (98.63% attack block, 1.00% benign FPR, 99.00% benign Recall@5, 94.26% NDCG@5, 0.00% accidental ACL leak, 128.66 us mean latency), alongside an explicit audit of 55 residual failure boundary cases.",
+    "keywords": [
+      "enterprise RAG security",
+      "pre-retrieval ACL",
+      "cross-tenant vector isolation",
+      "indirect document prompt injection",
+      "live ACL revocation",
+      "citation provenance",
+      "multi-chunk stitched DLP",
+      "deterministic benchmark"
+    ],
+    "notes": "Corpus SHA-256: 8ce0485747d1cb624893f85dec4609e7802a9b140e9d85e4f3b5a44ca3cb287f. 100% synthetic and desensitized enterprise corpus (leading custom-furniture manufacturer, medical-device enterprise, multi-branch industrial supply group, precision automotive manufacturer); zero real PII and zero functional exploit code. Intended for multi-tenant enterprise RAG governance; lightweight 1-2 week single-team POCs are better served by Dify, FastGPT, RAGFlow, Coze, or n8n."
+  }
+}

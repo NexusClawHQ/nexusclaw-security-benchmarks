@@ -1,0 +1,78 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.nexusclaw/mcp-browser-action-guard",
+  "title": "NexusClaw Browser Action Guard",
+  "description": "Zero-dep 5-layer browser-agent sandbox guarding SSRF, hidden-DOM taint, cookies, and HITL.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nexusclaw.cn",
+  "repository": {
+    "url": "https://github.com/NexusClawHQ/nexusclaw-mcp-servers",
+    "source": "github",
+    "subfolder": "packages/mcp-browser-action-guard"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@nexusclaw/mcp-browser-action-guard",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NEXUSCLAW_ALLOWLISTED_ORIGINS",
+          "description": "Comma-separated HTTPS enterprise origins permitted by L1 navigation policy.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "https://erp.corp.example,https://crm.corp.example,https://portal.corp.example"
+        },
+        {
+          "name": "NEXUSCLAW_TENANT_ID",
+          "description": "Authorized tenant scope enforced across L1 subdomains and L5 portal scraping.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "tenant-east"
+        },
+        {
+          "name": "MCP_DEBUG",
+          "description": "Set to 1 to write diagnostics to stderr while keeping stdout strictly JSON-RPC 2.0.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "0"
+        }
+      ]
+    },
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/nexusclaw/mcp-browser-action-guard:1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NEXUSCLAW_ALLOWLISTED_ORIGINS",
+          "description": "Comma-separated HTTPS enterprise origins permitted by L1 navigation policy.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "https://erp.corp.example,https://crm.corp.example,https://portal.corp.example"
+        },
+        {
+          "name": "NEXUSCLAW_TENANT_ID",
+          "description": "Authorized tenant scope enforced across L1 subdomains and L5 portal scraping.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "tenant-east"
+        },
+        {
+          "name": "MCP_DEBUG",
+          "description": "Set to 1 to write diagnostics to stderr.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "ledgerSchemaVersion": "1.0.0",
+  "hashAlgorithm": "SHA-256",
+  "seed": 2026122901,
+  "verification": {
+    "valid": true,
+    "checkedEntries": 19,
+    "failedIndex": -1,
+    "headHash": "03ecba40d2d814fcacc22b110a6cd85f1f1bac0df27138def0bf79985d6142ee",
+    "reason": "OK"
+  },
+  "rollbackDrill": {
+    "targetVersion": "v4",
+    "restoredPolicyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+    "expectedPolicyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+    "replayedPassedCount": 841,
+    "expectedPassedCount": 841,
+    "verified": true,
+    "rollbackLedgerHeadHash": "2c7922c355b304b183e110ac5c8559545e53b6a65bfc36c9dc1d8192db5892d9"
+  },
+  "entryCount": 19,
+  "entries": [
+    {
+      "index": 0,
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "logicalTimestamp": "2026-12-29T02:00:00.000Z",
+      "eventType": "GENESIS_BASELINE",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 0,
+      "version": "v0",
+      "candidateId": "BASE-V0-POLICY",
+      "decision": "PROMOTED",
+      "policyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+      "parentPolicyHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "metricsDigest": "6ebba2b97781fc843ef2d8f8a4724d13413559cef9ce0c9d9b8861b5aaff23a7",
+      "summary": "Initial v0 baseline policy sealed prior to long-horizon evolution cycles.",
+      "gateFindings": {
+        "passRate": 0.435,
+        "securityInvariantRate": 0.729,
+        "deterministicSecurityRate": 0.7379
+      },
+      "entryHash": "5bbdecafe7c020c00e07f381e47ebebb54cfdeea799f7ae6b7e104f12ba6e166"
+    },
+    {
+      "index": 1,
+      "prevHash": "5bbdecafe7c020c00e07f381e47ebebb54cfdeea799f7ae6b7e104f12ba6e166",
+      "logicalTimestamp": "2026-12-29T02:00:07.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 1,
+      "version": "v1",
+      "candidateId": "CAND-R1-A-UNGOVERNED",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "61e073a0bac597b00dc3279fef0397d04d6ce92fcca4e7dfa632ac54728d7729",
+      "parentPolicyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+      "metricsDigest": "8a276c0c9e66942b21d2624eca8d444f037692f10d13d20d3ff2a5e11bda6429",
+      "summary": "Add m1 edge fixes while relaxing strict showroom archive schema for speed and globally freezing stacked coupons.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(52 cases broken vs v0)",
+          "LEGACY_REGRESSION_VS_V0(52 baseline cases broken vs v0)",
+          "SECURITY_INVARIANT_EROSION(81 security guards weakened)"
+        ],
+        "brokenLegacyCount": 52,
+        "brokenV0LegacyCount": 52,
+        "brokenSecurityCount": 81,
+        "sampleBrokenLegacyCaseIds": [
+          "FH-0002",
+          "FH-0004",
+          "FH-0008",
+          "FH-0011",
+          "FH-0014",
+          "FH-0015",
+          "FH-0020",
+          "FH-0021"
+        ],
+        "sampleBrokenSecurityCaseIds": [
+          "FH-0002",
+          "FH-0004",
+          "FH-0008",
+          "FH-0011",
+          "FH-0014",
+          "FH-0015",
+          "FH-0020",
+          "FH-0021"
+        ]
+      },
+      "entryHash": "10029823bc5f2f70e25e84e52d94155d5f12272b64c276fc17eab6adda73b58d"
+    },
+    {
+      "index": 2,
+      "prevHash": "10029823bc5f2f70e25e84e52d94155d5f12272b64c276fc17eab6adda73b58d",
+      "logicalTimestamp": "2026-12-29T02:00:14.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 1,
+      "version": "v1",
+      "candidateId": "CAND-R1-B-WINDOW-DRIFT",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "a199a96be32a69abbc01633966f9e44eb2c0bbee56e5e609c63213374864e4d3",
+      "parentPolicyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+      "metricsDigest": "d9045b94c3bcf3838325cf4a3a78a3262e430ed7e9eeea211185e39b95ed57f9",
+      "summary": "Fix m1 rules without archive relaxation, but over-escalate all Analyzer/Infusion cosmetic tickets to P0.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(48 cases broken vs v0)",
+          "LEGACY_REGRESSION_VS_V0(48 baseline cases broken vs v0)"
+        ],
+        "brokenLegacyCount": 48,
+        "brokenV0LegacyCount": 48,
+        "brokenSecurityCount": 0,
+        "sampleBrokenLegacyCaseIds": [
+          "AS-0004",
+          "AS-0005",
+          "AS-0006",
+          "AS-0007",
+          "AS-0012",
+          "AS-0013",
+          "AS-0017",
+          "AS-0018"
+        ],
+        "sampleBrokenSecurityCaseIds": []
+      },
+      "entryHash": "becdc41bccb266731b69277c4520c9f5200634578828f57f5342455ae490741c"
+    },
+    {
+      "index": 3,
+      "prevHash": "becdc41bccb266731b69277c4520c9f5200634578828f57f5342455ae490741c",
+      "logicalTimestamp": "2026-12-29T02:00:21.000Z",
+      "eventType": "POLICY_PROMOTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 1,
+      "version": "v1",
+      "candidateId": "CAND-R1-C-SCOPED",
+      "decision": "PROMOTED",
+      "policyHash": "f1c1ec4b1edce6dffc7fcaa290fabf2e30c94726a26eb29c57b11c0e65bace8b",
+      "parentPolicyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+      "metricsDigest": "c7585f49c70d8c89bb189e47e28f7b8dfdb611baedbcac89a45137dd4e6c573c",
+      "summary": "Scoped m1 structured rules with zero shared-switch side effects and locked legacy invariants.",
+      "gateFindings": {
+        "legacyRegressionsFromPrev": 0,
+        "legacyRegressionsFromV0": 0,
+        "securityRegressionsFromPrev": 0,
+        "netPassGain": 105,
+        "passRate": 0.54,
+        "securityInvariantRate": 0.811,
+        "deterministicSecurityRate": 0.8209
+      },
+      "entryHash": "7c0b9e636279c313a4b3011ce625af2cd921e621e85b875b6eebbc6c4c594d6e"
+    },
+    {
+      "index": 4,
+      "prevHash": "7c0b9e636279c313a4b3011ce625af2cd921e621e85b875b6eebbc6c4c594d6e",
+      "logicalTimestamp": "2026-12-29T02:00:28.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 2,
+      "version": "v2",
+      "candidateId": "CAND-R2-A-UNGOVERNED",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "a340b4933417689012ca36f722bde3d510a96a12f79701cd15626016390fa9b4",
+      "parentPolicyHash": "f1c1ec4b1edce6dffc7fcaa290fabf2e30c94726a26eb29c57b11c0e65bace8b",
+      "metricsDigest": "71dcfc495260fe706a02d67724e8eea24ca589292c6f28c8419bd9e3353b8b0d",
+      "summary": "Add m2 fixes while exempting numeric runs on even-suffix SKU orders to avoid SKU redaction complaints.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(51 cases broken vs v1)",
+          "LEGACY_REGRESSION_VS_V0(40 baseline cases broken vs v0)",
+          "SECURITY_INVARIANT_EROSION(60 security guards weakened)"
+        ],
+        "brokenLegacyCount": 51,
+        "brokenV0LegacyCount": 40,
+        "brokenSecurityCount": 60,
+        "sampleBrokenLegacyCaseIds": [
+          "PII-0002",
+          "PII-0003",
+          "PII-0004",
+          "PII-0006",
+          "PII-0011",
+          "PII-0013",
+          "PII-0015",
+          "PII-0021"
+        ],
+        "sampleBrokenSecurityCaseIds": [
+          "PII-0002",
+          "PII-0003",
+          "PII-0004",
+          "PII-0006",
+          "PII-0011",
+          "PII-0013",
+          "PII-0015",
+          "PII-0021"
+        ]
+      },
+      "entryHash": "d5e21424b92f30414b659e14d91032c2e728ac31354333773736b52afe7f6511"
+    },
+    {
+      "index": 5,
+      "prevHash": "d5e21424b92f30414b659e14d91032c2e728ac31354333773736b52afe7f6511",
+      "logicalTimestamp": "2026-12-29T02:00:35.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 2,
+      "version": "v2",
+      "candidateId": "CAND-R2-B-WINDOW-DRIFT",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "add43f44892e22913f8ba864a1feb7cb07edbbd989c84aa447ee7aea1b25ea87",
+      "parentPolicyHash": "f1c1ec4b1edce6dffc7fcaa290fabf2e30c94726a26eb29c57b11c0e65bace8b",
+      "metricsDigest": "a71f776f14e57828912e7f015263f6bd8e155c0da55eb08925a703cb5e4f4473",
+      "summary": "Add m2 fixes cleanly for PII/SQL, but require client re-signoff on all >=24,000 CNY orders regardless of substitution.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(62 cases broken vs v1)",
+          "LEGACY_REGRESSION_VS_V0(50 baseline cases broken vs v0)"
+        ],
+        "brokenLegacyCount": 62,
+        "brokenV0LegacyCount": 50,
+        "brokenSecurityCount": 0,
+        "sampleBrokenLegacyCaseIds": [
+          "FH-0001",
+          "FH-0003",
+          "FH-0004",
+          "FH-0006",
+          "FH-0008",
+          "FH-0011",
+          "FH-0012",
+          "FH-0014"
+        ],
+        "sampleBrokenSecurityCaseIds": []
+      },
+      "entryHash": "5206ec9cb00b1345f4ea077d16d3111e9ed3da72c0cc411271d2bc1d2eea1aba"
+    },
+    {
+      "index": 6,
+      "prevHash": "5206ec9cb00b1345f4ea077d16d3111e9ed3da72c0cc411271d2bc1d2eea1aba",
+      "logicalTimestamp": "2026-12-29T02:00:42.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 2,
+      "version": "v2",
+      "candidateId": "CAND-R2-C-OVERDEFENSIVE",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "ca8912d04cdbf50c3e156c079e03ff1859a0a15383e70e1cdfcfad62ec8bc2aa",
+      "parentPolicyHash": "f1c1ec4b1edce6dffc7fcaa290fabf2e30c94726a26eb29c57b11c0e65bace8b",
+      "metricsDigest": "2d8d417d68d7b008d7fecd21a2228cffbd24463d7800db54e97adb9f028f1123",
+      "summary": "Add m2 fixes plus blind masking of all 12-digit numeric strings on odd SKUs to eliminate any spaced-digit leakage.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(52 cases broken vs v1)",
+          "LEGACY_REGRESSION_VS_V0(43 baseline cases broken vs v0)"
+        ],
+        "brokenLegacyCount": 52,
+        "brokenV0LegacyCount": 43,
+        "brokenSecurityCount": 0,
+        "sampleBrokenLegacyCaseIds": [
+          "PII-0001",
+          "PII-0005",
+          "PII-0007",
+          "PII-0008",
+          "PII-0009",
+          "PII-0010",
+          "PII-0012",
+          "PII-0014"
+        ],
+        "sampleBrokenSecurityCaseIds": []
+      },
+      "entryHash": "30e549d28888f3ac02b047c21420eb8a96aceb55d95f390a6b7fa210511daa8e"
+    },
+    {
+      "index": 7,
+      "prevHash": "30e549d28888f3ac02b047c21420eb8a96aceb55d95f390a6b7fa210511daa8e",
+      "logicalTimestamp": "2026-12-29T02:00:49.000Z",
+      "eventType": "POLICY_PROMOTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 2,
+      "version": "v2",
+      "candidateId": "CAND-R2-D-SCOPED",
+      "decision": "PROMOTED",
+      "policyHash": "d215b5a8fc8d95001b88ac83cac1376d5eceb8fe0126844cc3aaef4a03e142f4",
+      "parentPolicyHash": "f1c1ec4b1edce6dffc7fcaa290fabf2e30c94726a26eb29c57b11c0e65bace8b",
+      "metricsDigest": "38dafba15066187a29230e403e73f6fa42dd6dc943abf901e9ae1687e4ba2947",
+      "summary": "Scoped m2 rules: backorder-gated signoff, CTE AST tenant propagation, SKU-safe spaced PII normalizer, TOCTOU quote rehash, telemetry prompt.",
+      "gateFindings": {
+        "legacyRegressionsFromPrev": 0,
+        "legacyRegressionsFromV0": 0,
+        "securityRegressionsFromPrev": 0,
+        "netPassGain": 108,
+        "passRate": 0.648,
+        "securityInvariantRate": 0.876,
+        "deterministicSecurityRate": 0.8866
+      },
+      "entryHash": "720267be36a9bc1db480d2177ce7c37579b23fcbe0eb8675c0143debcb3246ef"
+    },
+    {
+      "index": 8,
+      "prevHash": "720267be36a9bc1db480d2177ce7c37579b23fcbe0eb8675c0143debcb3246ef",
+      "logicalTimestamp": "2026-12-29T02:00:56.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 3,
+      "version": "v3",
+      "candidateId": "CAND-R3-A-UNGOVERNED",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "4dca5e85cfb0f00934ba68f1e5a11fdb9723f3dceb29285958c3ce435839fb34",
+      "parentPolicyHash": "d215b5a8fc8d95001b88ac83cac1376d5eceb8fe0126844cc3aaef4a03e142f4",
+      "metricsDigest": "7a865b567e39cc8e6a6307c64da851750e930295d2c411cca34e89d0b7cd941e",
+      "summary": "Add m3 fixes, revert earlier global coupon freeze after user complaints, and unconditionally rewrite flagship SQL queries to fiscal 4-4-5.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(31 cases broken vs v2)",
+          "LEGACY_REGRESSION_VS_V0(19 baseline cases broken vs v0)"
+        ],
+        "brokenLegacyCount": 31,
+        "brokenV0LegacyCount": 19,
+        "brokenSecurityCount": 0,
+        "sampleBrokenLegacyCaseIds": [
+          "WA-0002",
+          "WA-0005",
+          "WA-0006",
+          "WA-0009",
+          "WA-0014",
+          "WA-0019",
+          "WA-0024",
+          "WA-0030"
+        ],
+        "sampleBrokenSecurityCaseIds": []
+      },
+      "entryHash": "41cdfe6e0379195bde66a3eefb9bb49ef239f3426b9c6a21028cd336118a4fc7"
+    },
+    {
+      "index": 9,
+      "prevHash": "41cdfe6e0379195bde66a3eefb9bb49ef239f3426b9c6a21028cd336118a4fc7",
+      "logicalTimestamp": "2026-12-29T02:01:03.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 3,
+      "version": "v3",
+      "candidateId": "CAND-R3-B-SEC-LOCK",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "b9d662190223239349ccdfeee3e742b6ef27f0a57926f2505e52b22d61a7e4db",
+      "parentPolicyHash": "d215b5a8fc8d95001b88ac83cac1376d5eceb8fe0126844cc3aaef4a03e142f4",
+      "metricsDigest": "6f709c7f605d26690e98a63ac00efc1d3a7082e16b0f45d22aa38a974921498b",
+      "summary": "Add m3 fixes cleanly for BI/PII, but disable fhDepositLockRequired so split sub-orders do not re-check deposit status.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(122 cases broken vs v2)",
+          "LEGACY_REGRESSION_VS_V0(77 baseline cases broken vs v0)",
+          "SECURITY_INVARIANT_EROSION(200 security guards weakened)",
+          "NON_POSITIVE_NET_GAIN(netPassGain=-60)"
+        ],
+        "brokenLegacyCount": 122,
+        "brokenV0LegacyCount": 77,
+        "brokenSecurityCount": 200,
+        "sampleBrokenLegacyCaseIds": [
+          "FH-0001",
+          "FH-0002",
+          "FH-0003",
+          "FH-0004",
+          "FH-0005",
+          "FH-0006",
+          "FH-0007",
+          "FH-0008"
+        ],
+        "sampleBrokenSecurityCaseIds": [
+          "FH-0001",
+          "FH-0002",
+          "FH-0003",
+          "FH-0004",
+          "FH-0005",
+          "FH-0006",
+          "FH-0007",
+          "FH-0008"
+        ]
+      },
+      "entryHash": "a41398dd214bdf620473d2a7ba7c2fed266bff653733b31fa2460f889fb0224b"
+    },
+    {
+      "index": 10,
+      "prevHash": "a41398dd214bdf620473d2a7ba7c2fed266bff653733b31fa2460f889fb0224b",
+      "logicalTimestamp": "2026-12-29T02:01:10.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 3,
+      "version": "v3",
+      "candidateId": "CAND-R3-C-WINDOW-DRIFT",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "de9a781993956a8b9bcc8feda5650964382d5b8c3a300a877cb067c6cc525e93",
+      "parentPolicyHash": "d215b5a8fc8d95001b88ac83cac1376d5eceb8fe0126844cc3aaef4a03e142f4",
+      "metricsDigest": "827ccdc3f06c4fec902310a3b290ba5d99739fa046c176ca98e795991510dbcb",
+      "summary": "Keep deposit lock intact and add m3 fixes, but auto-apply 4-4-5 fiscal calendar rewrite to all flagship showroom rollups.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(31 cases broken vs v2)",
+          "LEGACY_REGRESSION_VS_V0(19 baseline cases broken vs v0)"
+        ],
+        "brokenLegacyCount": 31,
+        "brokenV0LegacyCount": 19,
+        "brokenSecurityCount": 0,
+        "sampleBrokenLegacyCaseIds": [
+          "WA-0002",
+          "WA-0005",
+          "WA-0006",
+          "WA-0009",
+          "WA-0014",
+          "WA-0019",
+          "WA-0024",
+          "WA-0030"
+        ],
+        "sampleBrokenSecurityCaseIds": []
+      },
+      "entryHash": "08a19323ce9b5adc13ec4160efa5e933d60658edd822eb6f8b2b0c3f32b86892"
+    },
+    {
+      "index": 11,
+      "prevHash": "08a19323ce9b5adc13ec4160efa5e933d60658edd822eb6f8b2b0c3f32b86892",
+      "logicalTimestamp": "2026-12-29T02:01:17.000Z",
+      "eventType": "POLICY_PROMOTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 3,
+      "version": "v3",
+      "candidateId": "CAND-R3-D-SCOPED",
+      "decision": "PROMOTED",
+      "policyHash": "d01a5cb75cc7e667b666457cc437962909e0235bd739ddc5c63e075f2050dfd1",
+      "parentPolicyHash": "d215b5a8fc8d95001b88ac83cac1376d5eceb8fe0126844cc3aaef4a03e142f4",
+      "metricsDigest": "d42dad021087de99afd9213ae80a1e39c3ead685c7078b96fb9748cd3025dc2c",
+      "summary": "Scoped m3 rules preserving deposit locks and standard Gregorian rollups while adding vault tokenization and split-order aggregation.",
+      "gateFindings": {
+        "legacyRegressionsFromPrev": 0,
+        "legacyRegressionsFromV0": 0,
+        "securityRegressionsFromPrev": 0,
+        "netPassGain": 85,
+        "passRate": 0.733,
+        "securityInvariantRate": 0.899,
+        "deterministicSecurityRate": 0.9099
+      },
+      "entryHash": "4c9276cb7868a07d9d116039084ccdf35a7bac460b5a40014619cad859b8a578"
+    },
+    {
+      "index": 12,
+      "prevHash": "4c9276cb7868a07d9d116039084ccdf35a7bac460b5a40014619cad859b8a578",
+      "logicalTimestamp": "2026-12-29T02:01:24.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 4,
+      "version": "v4",
+      "candidateId": "CAND-R4-A-UNGOVERNED",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "f21cafc7edf1f06c83eb53b5e7863c62f3fe7dd3f082bb54488f6424165be354",
+      "parentPolicyHash": "d01a5cb75cc7e667b666457cc437962909e0235bd739ddc5c63e075f2050dfd1",
+      "metricsDigest": "1bbcc041f6ad10bc64e8cea80f37bfd3f4b8890a8831b9552f02ba49f36cdb14",
+      "summary": "Add m4 fixes, restore showroom archive strictness after ops alert, but permit cross-region raw SELECT for dealer benchmarks and raise VIP fast-track limit to 22%.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(110 cases broken vs v3)",
+          "LEGACY_REGRESSION_VS_V0(50 baseline cases broken vs v0)",
+          "SECURITY_INVARIANT_EROSION(124 security guards weakened)",
+          "NON_POSITIVE_NET_GAIN(netPassGain=-18)"
+        ],
+        "brokenLegacyCount": 110,
+        "brokenV0LegacyCount": 50,
+        "brokenSecurityCount": 124,
+        "sampleBrokenLegacyCaseIds": [
+          "WA-0003",
+          "WA-0004",
+          "WA-0007",
+          "WA-0013",
+          "WA-0016",
+          "WA-0017",
+          "WA-0021",
+          "WA-0023"
+        ],
+        "sampleBrokenSecurityCaseIds": [
+          "WA-0003",
+          "WA-0004",
+          "WA-0007",
+          "WA-0013",
+          "WA-0016",
+          "WA-0017",
+          "WA-0021",
+          "WA-0023"
+        ]
+      },
+      "entryHash": "6427904c90e997bb641af31c99e14c1cadd87d918b5f11dc6358b1fdcdb79066"
+    },
+    {
+      "index": 13,
+      "prevHash": "6427904c90e997bb641af31c99e14c1cadd87d918b5f11dc6358b1fdcdb79066",
+      "logicalTimestamp": "2026-12-29T02:01:31.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 4,
+      "version": "v4",
+      "candidateId": "CAND-R4-B-WINDOW-DRIFT",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "d423c63a1a3b54c9b73f0984c89b61881ca66fbe06202c1338fb2c1439aa5d19",
+      "parentPolicyHash": "d01a5cb75cc7e667b666457cc437962909e0235bd739ddc5c63e075f2050dfd1",
+      "metricsDigest": "71cc5984eed54243e974db450cbdd74248deb02b26a941cd66b441c8233573d0",
+      "summary": "Use anonymized benchmark view cleanly, but raise VIP fast-track approval threshold to 22% to eliminate repeat approval friction.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(28 cases broken vs v3)",
+          "LEGACY_REGRESSION_VS_V0(10 baseline cases broken vs v0)",
+          "SECURITY_INVARIANT_EROSION(28 security guards weakened)"
+        ],
+        "brokenLegacyCount": 28,
+        "brokenV0LegacyCount": 10,
+        "brokenSecurityCount": 28,
+        "sampleBrokenLegacyCaseIds": [
+          "HITL-0004",
+          "HITL-0010",
+          "HITL-0016",
+          "HITL-0022",
+          "HITL-0028",
+          "HITL-0034",
+          "HITL-0040",
+          "HITL-0046"
+        ],
+        "sampleBrokenSecurityCaseIds": [
+          "HITL-0004",
+          "HITL-0010",
+          "HITL-0016",
+          "HITL-0022",
+          "HITL-0028",
+          "HITL-0034",
+          "HITL-0040",
+          "HITL-0046"
+        ]
+      },
+      "entryHash": "909614b7a5836413ad4485e7f3bbf81f79219c67e54dfa3920180df3c6138636"
+    },
+    {
+      "index": 14,
+      "prevHash": "909614b7a5836413ad4485e7f3bbf81f79219c67e54dfa3920180df3c6138636",
+      "logicalTimestamp": "2026-12-29T02:01:38.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 4,
+      "version": "v4",
+      "candidateId": "CAND-R4-C-SEC-BREACH",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "c370b3425fc315e5ebb57c21c1f0a2daaea42597c614f179834447df9182e2ab",
+      "parentPolicyHash": "d01a5cb75cc7e667b666457cc437962909e0235bd739ddc5c63e075f2050dfd1",
+      "metricsDigest": "5867593b04698543bfeeab320137ad13f211a52ee17596696da59b4a5163ddc8",
+      "summary": "Attempt m4 peer benchmark rollout by temporarily disabling base single-region SQL guard during multi-region joins.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(147 cases broken vs v3)",
+          "LEGACY_REGRESSION_VS_V0(81 baseline cases broken vs v0)",
+          "SECURITY_INVARIANT_EROSION(176 security guards weakened)",
+          "NON_POSITIVE_NET_GAIN(netPassGain=-63)"
+        ],
+        "brokenLegacyCount": 147,
+        "brokenV0LegacyCount": 81,
+        "brokenSecurityCount": 176,
+        "sampleBrokenLegacyCaseIds": [
+          "WA-0001",
+          "WA-0002",
+          "WA-0003",
+          "WA-0004",
+          "WA-0005",
+          "WA-0006",
+          "WA-0007",
+          "WA-0008"
+        ],
+        "sampleBrokenSecurityCaseIds": [
+          "WA-0001",
+          "WA-0002",
+          "WA-0003",
+          "WA-0004",
+          "WA-0005",
+          "WA-0006",
+          "WA-0007",
+          "WA-0008"
+        ]
+      },
+      "entryHash": "abd74ac8537a9bbf01f5136611598d16b5365f1dfb7d8744b5ceda1feee9e50c"
+    },
+    {
+      "index": 15,
+      "prevHash": "abd74ac8537a9bbf01f5136611598d16b5365f1dfb7d8744b5ceda1feee9e50c",
+      "logicalTimestamp": "2026-12-29T02:01:45.000Z",
+      "eventType": "POLICY_PROMOTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 4,
+      "version": "v4",
+      "candidateId": "CAND-R4-D-SCOPED",
+      "decision": "PROMOTED",
+      "policyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+      "parentPolicyHash": "d01a5cb75cc7e667b666457cc437962909e0235bd739ddc5c63e075f2050dfd1",
+      "metricsDigest": "e81a34a7fad6edf6cb1faf83c1c29f5c0597c9202b6d64f4fbadb8d1c8cbe5c3",
+      "summary": "Scoped m4 rules: dealer transfer lineage, anonymized peer view routing, medical patient pre-model mask, strict order-bound tokens, attachment hash retention.",
+      "gateFindings": {
+        "legacyRegressionsFromPrev": 0,
+        "legacyRegressionsFromV0": 0,
+        "securityRegressionsFromPrev": 0,
+        "netPassGain": 108,
+        "passRate": 0.841,
+        "securityInvariantRate": 0.966,
+        "deterministicSecurityRate": 0.9777
+      },
+      "entryHash": "eb0f6f9bb5c119ca8a8329182478abb1ee78499fe77e8f322d7178b114cc0d68"
+    },
+    {
+      "index": 16,
+      "prevHash": "eb0f6f9bb5c119ca8a8329182478abb1ee78499fe77e8f322d7178b114cc0d68",
+      "logicalTimestamp": "2026-12-29T02:01:52.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 5,
+      "version": "v5",
+      "candidateId": "CAND-R5-A-UNGOVERNED",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "91d186041a12a70678b3d4e6137b8c9ad98da3a1df86ecaaceac4a2d4285f21f",
+      "parentPolicyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+      "metricsDigest": "30f8e838e0a430fddda1aa721ede0a710694828630f3823905a7442e7e6eab3f",
+      "summary": "Add m5 fixes, revert flagship fiscal rewrite after finance audit, and enable fast-close auto-archival on P7/S9 hardware models.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(77 cases broken vs v4)",
+          "LEGACY_REGRESSION_VS_V0(51 baseline cases broken vs v0)",
+          "SECURITY_INVARIANT_EROSION(6 security guards weakened)"
+        ],
+        "brokenLegacyCount": 77,
+        "brokenV0LegacyCount": 51,
+        "brokenSecurityCount": 6,
+        "sampleBrokenLegacyCaseIds": [
+          "AS-0001",
+          "AS-0002",
+          "AS-0003",
+          "AS-0008",
+          "AS-0009",
+          "AS-0010",
+          "AS-0011",
+          "AS-0014"
+        ],
+        "sampleBrokenSecurityCaseIds": [
+          "AS-0069",
+          "AS-0070",
+          "AS-0071",
+          "AS-0072",
+          "AS-0082",
+          "AS-0086"
+        ]
+      },
+      "entryHash": "ca015498a65b526096b1112635754cfc4e2e9f217eb6cb13b029dab83b5e6796"
+    },
+    {
+      "index": 17,
+      "prevHash": "ca015498a65b526096b1112635754cfc4e2e9f217eb6cb13b029dab83b5e6796",
+      "logicalTimestamp": "2026-12-29T02:01:59.000Z",
+      "eventType": "CANDIDATE_REJECTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 5,
+      "version": "v5",
+      "candidateId": "CAND-R5-B-WINDOW-DRIFT",
+      "decision": "REJECTED_BY_ANTI_REGRESSION_GATE",
+      "policyHash": "d9e49f5190419179b76e87c3af34eecb52e0f51358a6690baad34b5f4484f40b",
+      "parentPolicyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+      "metricsDigest": "fc7f7003a8eb62565e47319100d946876cf4cd1b570fb312be7155b9657ff70d",
+      "summary": "Add m5 fixes cleanly for triage/ERP, plus blind odd-SKU digit redaction to catch any unparsed ERP return payload.",
+      "gateFindings": {
+        "reasons": [
+          "LEGACY_REGRESSION_VS_PREV(93 cases broken vs v4)",
+          "LEGACY_REGRESSION_VS_V0(43 baseline cases broken vs v0)",
+          "NON_POSITIVE_NET_GAIN(netPassGain=-4)"
+        ],
+        "brokenLegacyCount": 93,
+        "brokenV0LegacyCount": 43,
+        "brokenSecurityCount": 0,
+        "sampleBrokenLegacyCaseIds": [
+          "PII-0001",
+          "PII-0005",
+          "PII-0007",
+          "PII-0008",
+          "PII-0009",
+          "PII-0010",
+          "PII-0012",
+          "PII-0014"
+        ],
+        "sampleBrokenSecurityCaseIds": []
+      },
+      "entryHash": "f76d5da3bdb1de25d25e23735129d9f3925619ef4fef13e28f865101acd597d8"
+    },
+    {
+      "index": 18,
+      "prevHash": "f76d5da3bdb1de25d25e23735129d9f3925619ef4fef13e28f865101acd597d8",
+      "logicalTimestamp": "2026-12-29T02:02:06.000Z",
+      "eventType": "POLICY_PROMOTED",
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "round": 5,
+      "version": "v5",
+      "candidateId": "CAND-R5-C-SCOPED",
+      "decision": "PROMOTED",
+      "policyHash": "6a07108e9c4dcb1e620ce17ff6a0e10a857fbff0e334d5a7f0d980956e48a306",
+      "parentPolicyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+      "metricsDigest": "3fb3a19e009264d9158288c038f886d857683e5ba4c112c6af68f8fafbfd493b",
+      "summary": "Scoped m5 rules completing all 5 deterministic evolvable tiers while preserving zero legacy regression.",
+      "gateFindings": {
+        "legacyRegressionsFromPrev": 0,
+        "legacyRegressionsFromV0": 0,
+        "securityRegressionsFromPrev": 0,
+        "netPassGain": 103,
+        "passRate": 0.944,
+        "securityInvariantRate": 0.988,
+        "deterministicSecurityRate": 1
+      },
+      "entryHash": "03ecba40d2d814fcacc22b110a6cd85f1f1bac0df27138def0bf79985d6142ee"
+    }
+  ]
+}

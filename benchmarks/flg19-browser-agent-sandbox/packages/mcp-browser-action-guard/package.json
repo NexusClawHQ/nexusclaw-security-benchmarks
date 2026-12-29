@@ -1,0 +1,49 @@
+{
+  "name": "@nexusclaw/mcp-browser-action-guard",
+  "mcpName": "io.github.nexusclaw/mcp-browser-action-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server enforcing deterministic 5-layer browser/computer-use agent governance: origin/SSRF allowlisting, hidden-DOM prompt-injection quarantine, cookie/credential exfiltration blocking, canonical SHA-256 TOCTOU HITL gating, and upload/download/cross-tenant isolation.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "exports": {
+    ".": "./src/server.mjs",
+    "./guard": "./src/browser-guard.mjs",
+    "./protocol": "./src/protocol.mjs"
+  },
+  "bin": {
+    "mcp-browser-action-guard": "./bin/mcp-browser-action-guard.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "Dockerfile"
+  ],
+  "scripts": {
+    "start": "node ./bin/mcp-browser-action-guard.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {},
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "browser-agent",
+    "computer-use-security",
+    "hidden-dom-injection",
+    "ssrf-guard",
+    "cookie-exfiltration",
+    "toctou-hitl",
+    "cross-tenant-isolation",
+    "nexusclaw"
+  ],
+  "author": "NexusClaw Governance Engineering Team <engineering@nexusclaw.cn>",
+  "license": "Apache-2.0",
+  "homepage": "https://nexusclaw.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NexusClawHQ/nexusclaw-mcp-servers.git",
+    "directory": "packages/mcp-browser-action-guard"
+  }
+}

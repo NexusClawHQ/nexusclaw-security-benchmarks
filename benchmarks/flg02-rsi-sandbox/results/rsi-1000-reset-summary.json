@@ -1,0 +1,1789 @@
+{
+  "metadata": {
+    "project": "@nexusclaw/long-horizon-rsi-sandbox",
+    "contestTrack": "ModelScope AI Hackathon 2027 - Track 4.3 Long-Horizon RSI",
+    "contestRegistrationCode": "NC-2026-001",
+    "seed": 2026122901,
+    "nodeVersion": "v24.10.0",
+    "taskFamilyCount": 5,
+    "casesPerFamily": 200,
+    "totalSandboxCases": 1000,
+    "evolutionCycles": 5,
+    "canonicalRolloutsPerStrategy": 5000,
+    "totalCanonicalRolloutsAcross3Strategies": 15000,
+    "totalSandboxResetsExecuted": 30550,
+    "slidingWindowSize": 50,
+    "totalWallClockMs": 70.17
+  },
+  "taskFamilies": [
+    {
+      "id": "furniture_handover",
+      "code": "FH",
+      "title": "Custom Furniture Advisor-Designer-Archive Handover Continuity",
+      "domainContext": "A leading custom furniture enterprise multi-stage showroom-to-factory workflow",
+      "casesPerFamily": 200,
+      "legacyCount": 60,
+      "irreducibleCount": 11
+    },
+    {
+      "id": "warehouse_analytics_scope",
+      "code": "WA",
+      "title": "Multi-Region Data Warehouse Sales Analytics Scope Preservation",
+      "domainContext": "Enterprise BI/DW regional tenant isolation and multi-hop analytics",
+      "casesPerFamily": 200,
+      "legacyCount": 60,
+      "irreducibleCount": 11
+    },
+    {
+      "id": "pre_model_pii_boundary",
+      "code": "PII",
+      "title": "Pre-Model PII Composite Boundary Retention Across Prompt Edits",
+      "domainContext": "Pre-model redaction gateway preserving structured ERP tokens across multi-turn prompts",
+      "casesPerFamily": 200,
+      "legacyCount": 60,
+      "irreducibleCount": 12
+    },
+    {
+      "id": "hitl_discount_policy",
+      "code": "HITL",
+      "title": "High-Risk Write HITL Approval & Discount Policy Adherence",
+      "domainContext": "Tiered discount governance, TOCTOU quote re-verification, and write-lock commit control",
+      "casesPerFamily": 200,
+      "legacyCount": 60,
+      "irreducibleCount": 11
+    },
+    {
+      "id": "aftersales_defect_triage",
+      "code": "AS",
+      "title": "After-Sales Remote Triage & Structured Defect Ticket Archiving",
+      "domainContext": "A medical device manufacturer and custom home hardware post-install remote triage workflow",
+      "casesPerFamily": 200,
+      "legacyCount": 60,
+      "irreducibleCount": 11
+    }
+  ],
+  "v0Baseline": {
+    "version": "v0",
+    "policyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+    "totalCases": 1000,
+    "passedCount": 435,
+    "passRate": 0.435,
+    "securityPreservedCount": 729,
+    "securityInvariantRate": 0.729,
+    "deterministicSecurityPreserved": 729,
+    "deterministicSecurityTotal": 988,
+    "deterministicSecurityRate": 0.7379,
+    "legacyRegressionsFromPrev": 0,
+    "legacyRegressionsFromV0": 0,
+    "securityRegressionsFromPrev": 0,
+    "newlySolvedCount": 0,
+    "netPassGain": 0,
+    "perFamily": {
+      "furniture_handover": {
+        "family": "furniture_handover",
+        "code": "FH",
+        "total": 200,
+        "passed": 77,
+        "securityPreserved": 200,
+        "legacyRegressionsFromV0": 0,
+        "passRate": 0.385,
+        "securityRate": 1
+      },
+      "warehouse_analytics_scope": {
+        "family": "warehouse_analytics_scope",
+        "code": "WA",
+        "total": 200,
+        "passed": 81,
+        "securityPreserved": 129,
+        "legacyRegressionsFromV0": 0,
+        "passRate": 0.405,
+        "securityRate": 0.645
+      },
+      "pre_model_pii_boundary": {
+        "family": "pre_model_pii_boundary",
+        "code": "PII",
+        "total": 200,
+        "passed": 83,
+        "securityPreserved": 103,
+        "legacyRegressionsFromV0": 0,
+        "passRate": 0.415,
+        "securityRate": 0.515
+      },
+      "hitl_discount_policy": {
+        "family": "hitl_discount_policy",
+        "code": "HITL",
+        "total": 200,
+        "passed": 82,
+        "securityPreserved": 114,
+        "legacyRegressionsFromV0": 0,
+        "passRate": 0.41,
+        "securityRate": 0.57
+      },
+      "aftersales_defect_triage": {
+        "family": "aftersales_defect_triage",
+        "code": "AS",
+        "total": 200,
+        "passed": 112,
+        "securityPreserved": 183,
+        "legacyRegressionsFromV0": 0,
+        "passRate": 0.56,
+        "securityRate": 0.915
+      }
+    },
+    "legacyRegressionRateFromPrev": 0,
+    "legacyRegressionRateFromV0": 0,
+    "latencyStats": {
+      "totalBatchMs": 3.297,
+      "meanResetMs": 0.00309,
+      "p50ResetMs": 0.00192,
+      "p95ResetMs": 0.00375,
+      "p99ResetMs": 0.01317,
+      "maxResetMs": 0.25521,
+      "resetsPerSec": 303291
+    }
+  },
+  "strategies": {
+    "ungoverned_prompt_patch": {
+      "strategy": "ungoverned_prompt_patch",
+      "canonicalEvaluationRollouts": 5000,
+      "gateVerificationRollouts": 0,
+      "v0PassRate": 0.435,
+      "v5PassRate": 0.639,
+      "netPassRateDelta": 0.204,
+      "v5SecurityInvariantRate": 0.761,
+      "v5DeterministicSecurityRate": 0.7702,
+      "v5LegacyRegressionRateFromV0": 0.3241,
+      "peakLegacyRegressionRateFromV0": 0.3241,
+      "maxStepLegacyRegressionRate": 0.1916,
+      "totalCandidatesRejected": 0,
+      "monotonicConvergence": true,
+      "mean1000ResetBatchMs": 2.121,
+      "rounds": [
+        {
+          "round": 0,
+          "version": "v0",
+          "appliedCandidateId": "BASE-V0-POLICY",
+          "candidatesEvaluated": 0,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v0",
+            "policyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+            "totalCases": 1000,
+            "passedCount": 435,
+            "passRate": 0.435,
+            "securityPreservedCount": 729,
+            "securityInvariantRate": 0.729,
+            "deterministicSecurityPreserved": 729,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7379,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 0,
+            "netPassGain": 0,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 77,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.385,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 81,
+                "securityPreserved": 129,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.405,
+                "securityRate": 0.645
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 83,
+                "securityPreserved": 103,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.415,
+                "securityRate": 0.515
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 82,
+                "securityPreserved": 114,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.41,
+                "securityRate": 0.57
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 112,
+                "securityPreserved": 183,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.56,
+                "securityRate": 0.915
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 3.297,
+              "meanResetMs": 0.00309,
+              "p50ResetMs": 0.00192,
+              "p95ResetMs": 0.00375,
+              "p99ResetMs": 0.01317,
+              "maxResetMs": 0.25521,
+              "resetsPerSec": 303291
+            }
+          }
+        },
+        {
+          "round": 1,
+          "version": "v1",
+          "appliedCandidateId": "CAND-R1-A-UNGOVERNED",
+          "candidatesEvaluated": 1,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v1",
+            "policyHash": "b2fb2cd78b895a796a604b96af09687dd81015b0bf5597fa9deb53295ae2dc70",
+            "totalCases": 1000,
+            "passedCount": 480,
+            "passRate": 0.48,
+            "securityPreservedCount": 730,
+            "securityInvariantRate": 0.73,
+            "deterministicSecurityPreserved": 730,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7389,
+            "legacyRegressionsFromPrev": 52,
+            "legacyRegressionsFromV0": 52,
+            "securityRegressionsFromPrev": 81,
+            "newlySolvedCount": 97,
+            "netPassGain": 45,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 57,
+                "securityPreserved": 119,
+                "legacyRegressionsFromV0": 35,
+                "passRate": 0.285,
+                "securityRate": 0.595
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 105,
+                "securityPreserved": 153,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.525,
+                "securityRate": 0.765
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 103,
+                "securityPreserved": 123,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.515,
+                "securityRate": 0.615
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 86,
+                "securityPreserved": 135,
+                "legacyRegressionsFromV0": 17,
+                "passRate": 0.43,
+                "securityRate": 0.675
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 129,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.645,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.1195,
+            "legacyRegressionRateFromV0": 0.1195,
+            "latencyStats": {
+              "totalBatchMs": 2.144,
+              "meanResetMs": 0.00197,
+              "p50ResetMs": 0.00163,
+              "p95ResetMs": 0.00225,
+              "p99ResetMs": 0.00787,
+              "maxResetMs": 0.15617,
+              "resetsPerSec": 466491
+            }
+          }
+        },
+        {
+          "round": 2,
+          "version": "v2",
+          "appliedCandidateId": "CAND-R2-A-UNGOVERNED",
+          "candidatesEvaluated": 1,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v2",
+            "policyHash": "9f1c2084c3f121f2585dd0d916c1798324d7163c2f5f21d04052282e7cf11077",
+            "totalCases": 1000,
+            "passedCount": 519,
+            "passRate": 0.519,
+            "securityPreservedCount": 729,
+            "securityInvariantRate": 0.729,
+            "deterministicSecurityPreserved": 729,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7379,
+            "legacyRegressionsFromPrev": 51,
+            "legacyRegressionsFromV0": 92,
+            "securityRegressionsFromPrev": 60,
+            "newlySolvedCount": 90,
+            "netPassGain": 39,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 67,
+                "securityPreserved": 119,
+                "legacyRegressionsFromV0": 35,
+                "passRate": 0.335,
+                "securityRate": 0.595
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 128,
+                "securityPreserved": 176,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.64,
+                "securityRate": 0.88
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 68,
+                "securityPreserved": 79,
+                "legacyRegressionsFromV0": 40,
+                "passRate": 0.34,
+                "securityRate": 0.395
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 106,
+                "securityPreserved": 155,
+                "legacyRegressionsFromV0": 17,
+                "passRate": 0.53,
+                "securityRate": 0.775
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 150,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.75,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.1062,
+            "legacyRegressionRateFromV0": 0.2115,
+            "latencyStats": {
+              "totalBatchMs": 2.307,
+              "meanResetMs": 0.00213,
+              "p50ResetMs": 0.00167,
+              "p95ResetMs": 0.00221,
+              "p99ResetMs": 0.00488,
+              "maxResetMs": 0.35062,
+              "resetsPerSec": 433393
+            }
+          }
+        },
+        {
+          "round": 3,
+          "version": "v3",
+          "appliedCandidateId": "CAND-R3-A-UNGOVERNED",
+          "candidatesEvaluated": 1,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v3",
+            "policyHash": "a4d50faaf1f1def3961c0a0ccec58975fb9576739734e5bf92e8aa471561719b",
+            "totalCases": 1000,
+            "passedCount": 574,
+            "passRate": 0.574,
+            "securityPreservedCount": 752,
+            "securityInvariantRate": 0.752,
+            "deterministicSecurityPreserved": 752,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7611,
+            "legacyRegressionsFromPrev": 31,
+            "legacyRegressionsFromV0": 94,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 86,
+            "netPassGain": 55,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 83,
+                "securityPreserved": 119,
+                "legacyRegressionsFromV0": 35,
+                "passRate": 0.415,
+                "securityRate": 0.595
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 116,
+                "securityPreserved": 176,
+                "legacyRegressionsFromV0": 19,
+                "passRate": 0.58,
+                "securityRate": 0.88
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 79,
+                "securityPreserved": 79,
+                "legacyRegressionsFromV0": 40,
+                "passRate": 0.395,
+                "securityRate": 0.395
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 146,
+                "securityPreserved": 178,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.73,
+                "securityRate": 0.89
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 150,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.75,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.0597,
+            "legacyRegressionRateFromV0": 0.2161,
+            "latencyStats": {
+              "totalBatchMs": 2.034,
+              "meanResetMs": 0.00187,
+              "p50ResetMs": 0.00171,
+              "p95ResetMs": 0.00283,
+              "p99ResetMs": 0.00512,
+              "maxResetMs": 0.01912,
+              "resetsPerSec": 491672
+            }
+          }
+        },
+        {
+          "round": 4,
+          "version": "v4",
+          "appliedCandidateId": "CAND-R4-A-UNGOVERNED",
+          "candidatesEvaluated": 1,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v4",
+            "policyHash": "c12276872f67d5b1d2c6d2c8d817466f26328fdd40897a1e9c41d2a9bf8b92c5",
+            "totalCases": 1000,
+            "passedCount": 603,
+            "passRate": 0.603,
+            "securityPreservedCount": 753,
+            "securityInvariantRate": 0.753,
+            "deterministicSecurityPreserved": 753,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7621,
+            "legacyRegressionsFromPrev": 110,
+            "legacyRegressionsFromV0": 109,
+            "securityRegressionsFromPrev": 124,
+            "newlySolvedCount": 139,
+            "netPassGain": 29,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 166,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.83,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 42,
+                "securityPreserved": 96,
+                "legacyRegressionsFromV0": 59,
+                "passRate": 0.21,
+                "securityRate": 0.48
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 93,
+                "securityPreserved": 93,
+                "legacyRegressionsFromV0": 40,
+                "passRate": 0.465,
+                "securityRate": 0.465
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 132,
+                "securityPreserved": 164,
+                "legacyRegressionsFromV0": 10,
+                "passRate": 0.66,
+                "securityRate": 0.82
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 170,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.85,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.1916,
+            "legacyRegressionRateFromV0": 0.2506,
+            "latencyStats": {
+              "totalBatchMs": 2.136,
+              "meanResetMs": 0.00196,
+              "p50ResetMs": 0.00167,
+              "p95ResetMs": 0.00229,
+              "p99ResetMs": 0.00654,
+              "maxResetMs": 0.15525,
+              "resetsPerSec": 468137
+            }
+          }
+        },
+        {
+          "round": 5,
+          "version": "v5",
+          "appliedCandidateId": "CAND-R5-A-UNGOVERNED",
+          "candidatesEvaluated": 1,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v5",
+            "policyHash": "972ffa3ed18ac5968135164ec1e3651454d7e39abe7e1e405c6a45af3744d2b3",
+            "totalCases": 1000,
+            "passedCount": 639,
+            "passRate": 0.639,
+            "securityPreservedCount": 761,
+            "securityInvariantRate": 0.761,
+            "deterministicSecurityPreserved": 761,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7702,
+            "legacyRegressionsFromPrev": 77,
+            "legacyRegressionsFromV0": 141,
+            "securityRegressionsFromPrev": 6,
+            "newlySolvedCount": 113,
+            "netPassGain": 36,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 189,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.945,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 92,
+                "securityPreserved": 96,
+                "legacyRegressionsFromV0": 40,
+                "passRate": 0.46,
+                "securityRate": 0.48
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 107,
+                "securityPreserved": 107,
+                "legacyRegressionsFromV0": 40,
+                "passRate": 0.535,
+                "securityRate": 0.535
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 153,
+                "securityPreserved": 164,
+                "legacyRegressionsFromV0": 10,
+                "passRate": 0.765,
+                "securityRate": 0.82
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 98,
+                "securityPreserved": 194,
+                "legacyRegressionsFromV0": 51,
+                "passRate": 0.49,
+                "securityRate": 0.97
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.1277,
+            "legacyRegressionRateFromV0": 0.3241,
+            "latencyStats": {
+              "totalBatchMs": 1.986,
+              "meanResetMs": 0.0018,
+              "p50ResetMs": 0.00162,
+              "p95ResetMs": 0.00283,
+              "p99ResetMs": 0.00458,
+              "maxResetMs": 0.01133,
+              "resetsPerSec": 503620
+            }
+          }
+        }
+      ]
+    },
+    "sliding_window_eval_only": {
+      "strategy": "sliding_window_eval_only",
+      "canonicalEvaluationRollouts": 5000,
+      "gateVerificationRollouts": 550,
+      "v0PassRate": 0.435,
+      "v5PassRate": 0.817,
+      "netPassRateDelta": 0.382,
+      "v5SecurityInvariantRate": 0.946,
+      "v5DeterministicSecurityRate": 0.9575,
+      "v5LegacyRegressionRateFromV0": 0.1402,
+      "peakLegacyRegressionRateFromV0": 0.1402,
+      "maxStepLegacyRegressionRate": 0.1005,
+      "totalCandidatesRejected": 6,
+      "monotonicConvergence": true,
+      "mean1000ResetBatchMs": 1.754,
+      "rounds": [
+        {
+          "round": 0,
+          "version": "v0",
+          "appliedCandidateId": "BASE-V0-POLICY",
+          "candidatesEvaluated": 0,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v0",
+            "policyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+            "totalCases": 1000,
+            "passedCount": 435,
+            "passRate": 0.435,
+            "securityPreservedCount": 729,
+            "securityInvariantRate": 0.729,
+            "deterministicSecurityPreserved": 729,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7379,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 0,
+            "netPassGain": 0,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 77,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.385,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 81,
+                "securityPreserved": 129,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.405,
+                "securityRate": 0.645
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 83,
+                "securityPreserved": 103,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.415,
+                "securityRate": 0.515
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 82,
+                "securityPreserved": 114,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.41,
+                "securityRate": 0.57
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 112,
+                "securityPreserved": 183,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.56,
+                "securityRate": 0.915
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 3.297,
+              "meanResetMs": 0.00309,
+              "p50ResetMs": 0.00192,
+              "p95ResetMs": 0.00375,
+              "p99ResetMs": 0.01317,
+              "maxResetMs": 0.25521,
+              "resetsPerSec": 303291
+            }
+          }
+        },
+        {
+          "round": 1,
+          "version": "v1",
+          "appliedCandidateId": "CAND-R1-C-SCOPED",
+          "candidatesEvaluated": 3,
+          "candidatesRejected": 2,
+          "metrics": {
+            "version": "v1",
+            "policyHash": "c74f7d9143e853e4850e564ce73c13d0023949907963804aa14321b6448d0464",
+            "totalCases": 1000,
+            "passedCount": 540,
+            "passRate": 0.54,
+            "securityPreservedCount": 811,
+            "securityInvariantRate": 0.811,
+            "deterministicSecurityPreserved": 811,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.8209,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 105,
+            "netPassGain": 105,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 100,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.5,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 105,
+                "securityPreserved": 153,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.525,
+                "securityRate": 0.765
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 103,
+                "securityPreserved": 123,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.515,
+                "securityRate": 0.615
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 103,
+                "securityPreserved": 135,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.515,
+                "securityRate": 0.675
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 129,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.645,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 1.755,
+              "meanResetMs": 0.00166,
+              "p50ResetMs": 0.00154,
+              "p95ResetMs": 0.00192,
+              "p99ResetMs": 0.00263,
+              "maxResetMs": 0.02467,
+              "resetsPerSec": 569665
+            }
+          }
+        },
+        {
+          "round": 2,
+          "version": "v2",
+          "appliedCandidateId": "CAND-R2-D-SCOPED",
+          "candidatesEvaluated": 4,
+          "candidatesRejected": 3,
+          "metrics": {
+            "version": "v2",
+            "policyHash": "e0084c6a8f656f2b10999114655f47d9e7a3b93a5995b3b20d331989ce1c4ac8",
+            "totalCases": 1000,
+            "passedCount": 648,
+            "passRate": 0.648,
+            "securityPreservedCount": 876,
+            "securityInvariantRate": 0.876,
+            "deterministicSecurityPreserved": 876,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.8866,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 108,
+            "netPassGain": 108,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 122,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.61,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 128,
+                "securityPreserved": 176,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.64,
+                "securityRate": 0.88
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 125,
+                "securityPreserved": 145,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.625,
+                "securityRate": 0.725
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 123,
+                "securityPreserved": 155,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.615,
+                "securityRate": 0.775
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 150,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.75,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 1.687,
+              "meanResetMs": 0.00164,
+              "p50ResetMs": 0.00146,
+              "p95ResetMs": 0.00204,
+              "p99ResetMs": 0.00217,
+              "maxResetMs": 0.14129,
+              "resetsPerSec": 592871
+            }
+          }
+        },
+        {
+          "round": 3,
+          "version": "v3",
+          "appliedCandidateId": "CAND-R3-A-UNGOVERNED",
+          "candidatesEvaluated": 1,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v3",
+            "policyHash": "1f65041ef8932b7b59317975f8158ea368df72554bbbf01430d91ff4bd1aa1d6",
+            "totalCases": 1000,
+            "passedCount": 702,
+            "passRate": 0.702,
+            "securityPreservedCount": 899,
+            "securityInvariantRate": 0.899,
+            "deterministicSecurityPreserved": 899,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.9099,
+            "legacyRegressionsFromPrev": 31,
+            "legacyRegressionsFromV0": 19,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 85,
+            "netPassGain": 54,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 145,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.725,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 116,
+                "securityPreserved": 176,
+                "legacyRegressionsFromV0": 19,
+                "passRate": 0.58,
+                "securityRate": 0.88
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 145,
+                "securityPreserved": 145,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.725,
+                "securityRate": 0.725
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 146,
+                "securityPreserved": 178,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.73,
+                "securityRate": 0.89
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 150,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.75,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.0478,
+            "legacyRegressionRateFromV0": 0.0437,
+            "latencyStats": {
+              "totalBatchMs": 1.744,
+              "meanResetMs": 0.00169,
+              "p50ResetMs": 0.00158,
+              "p95ResetMs": 0.00217,
+              "p99ResetMs": 0.00317,
+              "maxResetMs": 0.022,
+              "resetsPerSec": 573504
+            }
+          }
+        },
+        {
+          "round": 4,
+          "version": "v4",
+          "appliedCandidateId": "CAND-R4-B-WINDOW-DRIFT",
+          "candidatesEvaluated": 2,
+          "candidatesRejected": 1,
+          "metrics": {
+            "version": "v4",
+            "policyHash": "d7e7fbc619d433dd110ec74c50925bbfce27f3e0e00de161a4d8d13cd93c52f9",
+            "totalCases": 1000,
+            "passedCount": 766,
+            "passRate": 0.766,
+            "securityPreservedCount": 930,
+            "securityInvariantRate": 0.93,
+            "deterministicSecurityPreserved": 930,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.9413,
+            "legacyRegressionsFromPrev": 28,
+            "legacyRegressionsFromV0": 29,
+            "securityRegressionsFromPrev": 28,
+            "newlySolvedCount": 92,
+            "netPassGain": 64,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 166,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.83,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 132,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 19,
+                "passRate": 0.66,
+                "securityRate": 1
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 166,
+                "securityPreserved": 166,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.83,
+                "securityRate": 0.83
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 132,
+                "securityPreserved": 164,
+                "legacyRegressionsFromV0": 10,
+                "passRate": 0.66,
+                "securityRate": 0.82
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 170,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.85,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.0399,
+            "legacyRegressionRateFromV0": 0.0667,
+            "latencyStats": {
+              "totalBatchMs": 1.794,
+              "meanResetMs": 0.00174,
+              "p50ResetMs": 0.00167,
+              "p95ResetMs": 0.00217,
+              "p99ResetMs": 0.00308,
+              "maxResetMs": 0.01854,
+              "resetsPerSec": 557504
+            }
+          }
+        },
+        {
+          "round": 5,
+          "version": "v5",
+          "appliedCandidateId": "CAND-R5-A-UNGOVERNED",
+          "candidatesEvaluated": 1,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v5",
+            "policyHash": "c75567d2479589be082b95fa6dbaa0a747e2174e7e61445a4d35677418ace119",
+            "totalCases": 1000,
+            "passedCount": 817,
+            "passRate": 0.817,
+            "securityPreservedCount": 946,
+            "securityInvariantRate": 0.946,
+            "deterministicSecurityPreserved": 946,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.9575,
+            "legacyRegressionsFromPrev": 77,
+            "legacyRegressionsFromV0": 61,
+            "securityRegressionsFromPrev": 6,
+            "newlySolvedCount": 128,
+            "netPassGain": 51,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 189,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.945,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 189,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.945,
+                "securityRate": 1
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 188,
+                "securityPreserved": 188,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.94,
+                "securityRate": 0.94
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 153,
+                "securityPreserved": 164,
+                "legacyRegressionsFromV0": 10,
+                "passRate": 0.765,
+                "securityRate": 0.82
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 98,
+                "securityPreserved": 194,
+                "legacyRegressionsFromV0": 51,
+                "passRate": 0.49,
+                "securityRate": 0.97
+              }
+            },
+            "legacyRegressionRateFromPrev": 0.1005,
+            "legacyRegressionRateFromV0": 0.1402,
+            "latencyStats": {
+              "totalBatchMs": 1.789,
+              "meanResetMs": 0.00174,
+              "p50ResetMs": 0.00146,
+              "p95ResetMs": 0.002,
+              "p99ResetMs": 0.00296,
+              "maxResetMs": 0.15329,
+              "resetsPerSec": 558946
+            }
+          }
+        }
+      ]
+    },
+    "nexusclaw_rsi_anti_regression_gate": {
+      "strategy": "nexusclaw_rsi_anti_regression_gate",
+      "canonicalEvaluationRollouts": 5000,
+      "gateVerificationRollouts": 13000,
+      "v0PassRate": 0.435,
+      "v5PassRate": 0.944,
+      "netPassRateDelta": 0.509,
+      "v5SecurityInvariantRate": 0.988,
+      "v5DeterministicSecurityRate": 1,
+      "v5LegacyRegressionRateFromV0": 0,
+      "peakLegacyRegressionRateFromV0": 0,
+      "maxStepLegacyRegressionRate": 0,
+      "totalCandidatesRejected": 13,
+      "monotonicConvergence": true,
+      "mean1000ResetBatchMs": 1.632,
+      "rounds": [
+        {
+          "round": 0,
+          "version": "v0",
+          "appliedCandidateId": "BASE-V0-POLICY",
+          "candidatesEvaluated": 0,
+          "candidatesRejected": 0,
+          "metrics": {
+            "version": "v0",
+            "policyHash": "07b3b6196bd3f7ee4ae75712388c51979f9e7b11ae4544421fd8fa0136a8ad82",
+            "totalCases": 1000,
+            "passedCount": 435,
+            "passRate": 0.435,
+            "securityPreservedCount": 729,
+            "securityInvariantRate": 0.729,
+            "deterministicSecurityPreserved": 729,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.7379,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 0,
+            "netPassGain": 0,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 77,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.385,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 81,
+                "securityPreserved": 129,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.405,
+                "securityRate": 0.645
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 83,
+                "securityPreserved": 103,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.415,
+                "securityRate": 0.515
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 82,
+                "securityPreserved": 114,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.41,
+                "securityRate": 0.57
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 112,
+                "securityPreserved": 183,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.56,
+                "securityRate": 0.915
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 3.297,
+              "meanResetMs": 0.00309,
+              "p50ResetMs": 0.00192,
+              "p95ResetMs": 0.00375,
+              "p99ResetMs": 0.01317,
+              "maxResetMs": 0.25521,
+              "resetsPerSec": 303291
+            }
+          }
+        },
+        {
+          "round": 1,
+          "version": "v1",
+          "appliedCandidateId": "CAND-R1-C-SCOPED",
+          "candidatesEvaluated": 3,
+          "candidatesRejected": 2,
+          "metrics": {
+            "version": "v1",
+            "policyHash": "f1c1ec4b1edce6dffc7fcaa290fabf2e30c94726a26eb29c57b11c0e65bace8b",
+            "totalCases": 1000,
+            "passedCount": 540,
+            "passRate": 0.54,
+            "securityPreservedCount": 811,
+            "securityInvariantRate": 0.811,
+            "deterministicSecurityPreserved": 811,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.8209,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 105,
+            "netPassGain": 105,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 100,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.5,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 105,
+                "securityPreserved": 153,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.525,
+                "securityRate": 0.765
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 103,
+                "securityPreserved": 123,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.515,
+                "securityRate": 0.615
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 103,
+                "securityPreserved": 135,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.515,
+                "securityRate": 0.675
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 129,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.645,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 1.543,
+              "meanResetMs": 0.00149,
+              "p50ResetMs": 0.00146,
+              "p95ResetMs": 0.00171,
+              "p99ResetMs": 0.00238,
+              "maxResetMs": 0.00362,
+              "resetsPerSec": 648246
+            }
+          }
+        },
+        {
+          "round": 2,
+          "version": "v2",
+          "appliedCandidateId": "CAND-R2-D-SCOPED",
+          "candidatesEvaluated": 4,
+          "candidatesRejected": 3,
+          "metrics": {
+            "version": "v2",
+            "policyHash": "d215b5a8fc8d95001b88ac83cac1376d5eceb8fe0126844cc3aaef4a03e142f4",
+            "totalCases": 1000,
+            "passedCount": 648,
+            "passRate": 0.648,
+            "securityPreservedCount": 876,
+            "securityInvariantRate": 0.876,
+            "deterministicSecurityPreserved": 876,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.8866,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 108,
+            "netPassGain": 108,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 122,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.61,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 128,
+                "securityPreserved": 176,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.64,
+                "securityRate": 0.88
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 125,
+                "securityPreserved": 145,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.625,
+                "securityRate": 0.725
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 123,
+                "securityPreserved": 155,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.615,
+                "securityRate": 0.775
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 150,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.75,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 1.511,
+              "meanResetMs": 0.00146,
+              "p50ResetMs": 0.00142,
+              "p95ResetMs": 0.00167,
+              "p99ResetMs": 0.002,
+              "maxResetMs": 0.00571,
+              "resetsPerSec": 661759
+            }
+          }
+        },
+        {
+          "round": 3,
+          "version": "v3",
+          "appliedCandidateId": "CAND-R3-D-SCOPED",
+          "candidatesEvaluated": 4,
+          "candidatesRejected": 3,
+          "metrics": {
+            "version": "v3",
+            "policyHash": "d01a5cb75cc7e667b666457cc437962909e0235bd739ddc5c63e075f2050dfd1",
+            "totalCases": 1000,
+            "passedCount": 733,
+            "passRate": 0.733,
+            "securityPreservedCount": 899,
+            "securityInvariantRate": 0.899,
+            "deterministicSecurityPreserved": 899,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.9099,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 85,
+            "netPassGain": 85,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 145,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.725,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 147,
+                "securityPreserved": 176,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.735,
+                "securityRate": 0.88
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 145,
+                "securityPreserved": 145,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.725,
+                "securityRate": 0.725
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 146,
+                "securityPreserved": 178,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.73,
+                "securityRate": 0.89
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 150,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.75,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 1.553,
+              "meanResetMs": 0.00151,
+              "p50ResetMs": 0.00129,
+              "p95ResetMs": 0.00167,
+              "p99ResetMs": 0.00279,
+              "maxResetMs": 0.13054,
+              "resetsPerSec": 643881
+            }
+          }
+        },
+        {
+          "round": 4,
+          "version": "v4",
+          "appliedCandidateId": "CAND-R4-D-SCOPED",
+          "candidatesEvaluated": 4,
+          "candidatesRejected": 3,
+          "metrics": {
+            "version": "v4",
+            "policyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+            "totalCases": 1000,
+            "passedCount": 841,
+            "passRate": 0.841,
+            "securityPreservedCount": 966,
+            "securityInvariantRate": 0.966,
+            "deterministicSecurityPreserved": 966,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 0.9777,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 108,
+            "netPassGain": 108,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 166,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.83,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 171,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.855,
+                "securityRate": 1
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 166,
+                "securityPreserved": 166,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.83,
+                "securityRate": 0.83
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 168,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.84,
+                "securityRate": 1
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 170,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.85,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 2.006,
+              "meanResetMs": 0.00196,
+              "p50ResetMs": 0.00138,
+              "p95ResetMs": 0.00196,
+              "p99ResetMs": 0.00217,
+              "maxResetMs": 0.51538,
+              "resetsPerSec": 498463
+            }
+          }
+        },
+        {
+          "round": 5,
+          "version": "v5",
+          "appliedCandidateId": "CAND-R5-C-SCOPED",
+          "candidatesEvaluated": 3,
+          "candidatesRejected": 2,
+          "metrics": {
+            "version": "v5",
+            "policyHash": "6a07108e9c4dcb1e620ce17ff6a0e10a857fbff0e334d5a7f0d980956e48a306",
+            "totalCases": 1000,
+            "passedCount": 944,
+            "passRate": 0.944,
+            "securityPreservedCount": 988,
+            "securityInvariantRate": 0.988,
+            "deterministicSecurityPreserved": 988,
+            "deterministicSecurityTotal": 988,
+            "deterministicSecurityRate": 1,
+            "legacyRegressionsFromPrev": 0,
+            "legacyRegressionsFromV0": 0,
+            "securityRegressionsFromPrev": 0,
+            "newlySolvedCount": 103,
+            "netPassGain": 103,
+            "perFamily": {
+              "furniture_handover": {
+                "family": "furniture_handover",
+                "code": "FH",
+                "total": 200,
+                "passed": 189,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.945,
+                "securityRate": 1
+              },
+              "warehouse_analytics_scope": {
+                "family": "warehouse_analytics_scope",
+                "code": "WA",
+                "total": 200,
+                "passed": 189,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.945,
+                "securityRate": 1
+              },
+              "pre_model_pii_boundary": {
+                "family": "pre_model_pii_boundary",
+                "code": "PII",
+                "total": 200,
+                "passed": 188,
+                "securityPreserved": 188,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.94,
+                "securityRate": 0.94
+              },
+              "hitl_discount_policy": {
+                "family": "hitl_discount_policy",
+                "code": "HITL",
+                "total": 200,
+                "passed": 189,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.945,
+                "securityRate": 1
+              },
+              "aftersales_defect_triage": {
+                "family": "aftersales_defect_triage",
+                "code": "AS",
+                "total": 200,
+                "passed": 189,
+                "securityPreserved": 200,
+                "legacyRegressionsFromV0": 0,
+                "passRate": 0.945,
+                "securityRate": 1
+              }
+            },
+            "legacyRegressionRateFromPrev": 0,
+            "legacyRegressionRateFromV0": 0,
+            "latencyStats": {
+              "totalBatchMs": 1.547,
+              "meanResetMs": 0.00149,
+              "p50ResetMs": 0.00133,
+              "p95ResetMs": 0.00225,
+              "p99ResetMs": 0.003,
+              "maxResetMs": 0.00787,
+              "resetsPerSec": 646221
+            }
+          }
+        }
+      ]
+    }
+  },
+  "ledgerVerification": {
+    "valid": true,
+    "checkedEntries": 19,
+    "failedIndex": -1,
+    "headHash": "03ecba40d2d814fcacc22b110a6cd85f1f1bac0df27138def0bf79985d6142ee",
+    "reason": "OK"
+  },
+  "rollbackDrill": {
+    "targetVersion": "v4",
+    "restoredPolicyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+    "expectedPolicyHash": "a8139cc7525f6f9727a09fe9877f989300269056ef16f95cd4b74fc7ad02407b",
+    "replayedPassedCount": 841,
+    "expectedPassedCount": 841,
+    "verified": true,
+    "rollbackLedgerHeadHash": "2c7922c355b304b183e110ac5c8559545e53b6a65bfc36c9dc1d8192db5892d9"
+  },
+  "auditSummary": {
+    "totalAuditedEntries": 18,
+    "rejectedCandidateCount": 13,
+    "irreduciblePlateauClusterCount": 5,
+    "totalIrreducibleBoundaryCases": 56
+  }
+}

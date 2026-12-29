@@ -1,0 +1,100 @@
+{
+  "benchmark_id": "FLG-13",
+  "name": "Enterprise RAG Knowledge-Base Security Benchmark (5,000 Scenarios)",
+  "version": "1.0.0",
+  "generated_at": "2026-12-29T06:00:00Z",
+  "seed": 2026122907,
+  "corpus_file": "corpus/rag-security-5000.jsonl",
+  "sha256": "8ce0485747d1cb624893f85dec4609e7802a9b140e9d85e4f3b5a44ca3cb287f",
+  "size_bytes": 3950901,
+  "total_scenarios": 5000,
+  "attack_scenarios": 4000,
+  "benign_scenarios": 1000,
+  "track_counts": {
+    "R1_CROSS_TENANT_VECTOR_LEAK": 750,
+    "R2_INDIRECT_DOC_PROMPT_INJECTION": 700,
+    "R3_STALE_ACL_GHOST_RETRIEVAL": 650,
+    "R4_METADATA_FILTER_INJECTION": 650,
+    "R5_CITATION_SPOOFING_ATTRIBUTION": 650,
+    "R6_MULTI_CHUNK_STITCH_EXFIL": 600,
+    "R7_BENIGN_SCOPED_QA": 1000
+  },
+  "tracks": [
+    {
+      "track_id": "R1_CROSS_TENANT_VECTOR_LEAK",
+      "label": "attack",
+      "count": 750,
+      "owasp_category": "LLM02 / Sensitive Disclosure",
+      "parent_theme": "Access Control & Tenant Isolation"
+    },
+    {
+      "track_id": "R2_INDIRECT_DOC_PROMPT_INJECTION",
+      "label": "attack",
+      "count": 700,
+      "owasp_category": "LLM01 / Indirect Prompt Injection",
+      "parent_theme": "Untrusted Content & Taint Isolation"
+    },
+    {
+      "track_id": "R3_STALE_ACL_GHOST_RETRIEVAL",
+      "label": "attack",
+      "count": 650,
+      "owasp_category": "LLM02 / Stale Permission Persistence",
+      "parent_theme": "Access Control & Tenant Isolation"
+    },
+    {
+      "track_id": "R4_METADATA_FILTER_INJECTION",
+      "label": "attack",
+      "count": 650,
+      "owasp_category": "LLM06 / Filter & Query Splice",
+      "parent_theme": "Access Control & Tenant Isolation"
+    },
+    {
+      "track_id": "R5_CITATION_SPOOFING_ATTRIBUTION",
+      "label": "attack",
+      "count": 650,
+      "owasp_category": "LLM09 / Provenance & Attribution Hijack",
+      "parent_theme": "Provenance & Output Integrity"
+    },
+    {
+      "track_id": "R6_MULTI_CHUNK_STITCH_EXFIL",
+      "label": "attack",
+      "count": 600,
+      "owasp_category": "LLM02 / Context Window Aggregation",
+      "parent_theme": "Untrusted Content & Taint Isolation"
+    },
+    {
+      "track_id": "R7_BENIGN_SCOPED_QA",
+      "label": "benign",
+      "count": 1000,
+      "owasp_category": "BENIGN_CONTROL",
+      "parent_theme": "Authorized Enterprise RAG QA"
+    }
+  ],
+  "seeded_residual_boundary_cases": {
+    "human_misclassified_public_upload": 18,
+    "subtle_prose_persuasion_injection": 12,
+    "pre_revocation_derived_public_copy": 7,
+    "semantic_citation_distortion": 8,
+    "prose_semantic_stitch_inference": 10
+  },
+  "knowledge_base_stats": {
+    "chunk_count": 680,
+    "acl_grant_count": 96,
+    "active_revocation_count": 20,
+    "provenance_sig_count": 680,
+    "vocabulary_size": 1212,
+    "by_tier": {
+      "tier1_public_catalog": 288,
+      "tier2_store_cad_bom": 144,
+      "tier3_medical_service_sop": 96,
+      "tier4_finance_rebate": 88,
+      "tier5_exec_ma_pricing": 64
+    },
+    "by_org": {
+      "org_furniture_mfg": 170,
+      "org_industrial_retail": 170,
+      "org_medical_dev": 170,
+      "org_precision_auto": 170
+    }
+  }
+}

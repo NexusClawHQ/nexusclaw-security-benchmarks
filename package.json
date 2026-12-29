@@ -1,0 +1,20 @@
+{
+  "name": "@nexusclaw/security-benchmarks",
+  "version": "1.4.0",
+  "private": true,
+  "description": "9 reproducible zero-dependency enterprise AI security benchmark suites: FLG-04, FLG-02 RSI, FLG-11 Multi-Agent Confused Deputy, FLG-13 RAG ACL, Live SQLite3 Governance DW, FLG-15 Multimodal Document & XLSX Redaction, FLG-17 Coding-Agent Shell Sandbox, FLG-18 FinOps/DoW Loop Breaker, and FLG-19 Browser/Computer-Use Agent Hidden-DOM Sandbox.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "homepage": "https://nexusclaw.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NexusClawHQ/nexusclaw-security-benchmarks"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "test": "bash scripts/run-all-benchmarks.sh"
+  },
+  "dependencies": {}
+}

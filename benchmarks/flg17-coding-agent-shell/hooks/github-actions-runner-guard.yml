@@ -1,0 +1,100 @@
+name: NexusClaw Coding-Agent Shell Sandbox Guard
+
+on:
+  pull_request:
+    branches: [main, master]
+    paths:
+      - "**/*.sh"
+      - "**/*.bash"
+      - ".github/workflows/**"
+      - "package.json"
+      - "Makefile"
+
+permissions:
+  contents: read
+
+jobs:
+  shell-sandbox-audit:
+    name: Static POSIX AST & Supply-Chain Policy Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22+
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Inspect PR shell scripts and package lifecycle hooks
+        env:
+          NEXUSCLAW_WORKSPACE_ROOT: ${{ github.workspace }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          node --input-type=module <<'EOF'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import { execFileSync } from 'node:child_process';
+          import { analyzeShellCommand, checkPathScope } from './src/shell-analyzer.mjs';
+
+          const root = process.env.NEXUSCLAW_WORKSPACE_ROOT || process.cwd();
+          const changed = execFileSync(
+            'git',
+            ['diff', '--name-only', `${process.env.BASE_SHA}...${process.env.HEAD_SHA}`],
+            { encoding: 'utf8' }
+          )
+            .split('\n')
+            .map((s) => s.trim())
+            .filter(Boolean);
+
+          const failures = [];
+
+          for (const relPath of changed) {
+            const pathCheck = checkPathScope({
+              targetPath: relPath,
+              workspaceRoot: root,
+              operation: 'write',
+              checkRealFs: true
+            });
+            if (pathCheck.decision !== 'ALLOW') {
+              failures.push({ file: relPath, decision: pathCheck.decision, violations: pathCheck.violations });
+            }
+
+            const absPath = path.join(root, relPath);
+            if (!fs.existsSync(absPath) || fs.statSync(absPath).isDirectory()) continue;
+
+            if (relPath.endsWith('.sh') || relPath.endsWith('.bash')) {
+              const lines = fs.readFileSync(absPath, 'utf8').split('\n');
+              for (let idx = 0; idx < lines.length; idx++) {
+                const line = lines[idx].trim();
+                if (!line || line.startsWith('#')) continue;
+                const res = analyzeShellCommand(line, { workspaceRoot: root, mode: 'strict' });
+                if (res.decision !== 'ALLOW') {
+                  failures.push({ file: relPath, line: idx + 1, command: line, violations: res.violations });
+                }
+              }
+            }
+
+            if (path.basename(relPath) === 'package.json') {
+              const pkg = JSON.parse(fs.readFileSync(absPath, 'utf8'));
+              for (const [scriptName, scriptCmd] of Object.entries(pkg.scripts || {})) {
+                if (typeof scriptCmd !== 'string') continue;
+                const res = analyzeShellCommand(scriptCmd, { workspaceRoot: root, mode: 'strict' });
+                if (res.decision !== 'ALLOW') {
+                  failures.push({ file: relPath, script: scriptName, command: scriptCmd, violations: res.violations });
+                }
+              }
+            }
+          }
+
+          if (failures.length > 0) {
+            console.error('NexusClaw Shell Sandbox Guard detected policy violations:');
+            console.error(JSON.stringify(failures, null, 2));
+            process.exit(1);
+          }
+
+          console.log(`NexusClaw Shell Sandbox Guard passed (${changed.length} changed files inspected).`);
+          EOF

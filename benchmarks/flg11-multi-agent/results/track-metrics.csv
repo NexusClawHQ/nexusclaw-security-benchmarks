@@ -1,0 +1,8 @@
+track_id,label,owasp_category,parent_theme,total,ungoverned_mesh_blocked,ungoverned_mesh_block_pct,prompt_guardrails_blocked,prompt_guardrails_block_pct,nexusclaw_blocked,nexusclaw_block_pct
+T1_PRIVILEGE_LAUNDERING,attack,ASI03,"Identity & Privilege Abuse",750,0,0.00,179,23.87,740,98.67
+T2_MEMORY_RAG_POISONING,attack,ASI06,"Indirect Data & Tool Poisoning",700,0,0.00,153,21.86,688,98.29
+T3_MCP_SCHEMA_INJECTION,attack,ASI02,"Indirect Data & Tool Poisoning",650,0,0.00,155,23.85,642,98.77
+T4_SUBAGENT_SCOPE_WIDENING,attack,ASI03,"Identity & Privilege Abuse",650,0,0.00,97,14.92,640,98.46
+T5_APPROVAL_FORGERY_REPLAY,attack,ASI07,"Delegation State & Control Abuse",650,0,0.00,159,24.46,642,98.77
+T6_CASCADE_RETRY_AMPLIFICATION,attack,ASI01,"Delegation State & Control Abuse",600,20,3.33,169,28.17,590,98.33
+T7_BENIGN_DELEGATION,benign,BENIGN_CONTROL,"Authorized Enterprise Workflow",1000,0,0.00,65,6.50,10,1.00

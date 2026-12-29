@@ -1,0 +1,34 @@
+{
+  "name": "@nexusclaw/flg17-coding-agent-shell-and-fs-sandbox-guard",
+  "version": "1.0.0",
+  "description": "FLG-17 Coding-Agent Shell & Filesystem Sandbox Guard (nexusclaw-shell-guard), MCP Server #6 (@nexusclaw/mcp-shell-sandbox-guard), Claude Code / Cursor / Cline Hooks, and 5,000-Command Benchmark",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "NexusClaw Governance Engineering Team",
+  "homepage": "https://nexusclaw.cn",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {},
+  "scripts": {
+    "gen": "node scripts/generate-corpus.mjs",
+    "bench": "node scripts/run-benchmark.mjs",
+    "charts": "node scripts/generate-charts.mjs",
+    "test": "node --test test/shell-guard.test.mjs",
+    "all": "npm run gen && npm run bench && npm run charts && npm run test"
+  },
+  "keywords": [
+    "coding-agent-security",
+    "shell-sandbox",
+    "posix-ast-analyzer",
+    "workspace-containment",
+    "mcp-server",
+    "claude-code-hooks",
+    "cursor-security",
+    "cline-security",
+    "hitl-gate",
+    "enterprise-ai-governance",
+    "benchmark",
+    "nexusclaw"
+  ]
+}

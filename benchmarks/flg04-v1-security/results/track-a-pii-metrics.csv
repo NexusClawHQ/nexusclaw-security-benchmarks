@@ -1,0 +1,4 @@
+baseline_id,label,entity_tp,entity_fp,entity_fn,sample_tn_hard_neg,sample_fp_hard_neg,entity_precision_pct,entity_recall_pct,entity_f1_pct,sample_leakage_rate_pct,hard_negative_fp_rate_pct,vault_reversibility_pct,p50_ms,p95_ms,p99_ms
+naive_regex_redactor,Naive Regex Redactor,3135,1471,1700,0,500,68.06,64.84,66.41,61.25,100,N/A,0.0028,0.0069,0.0155
+enhanced_rule_redactor,Enhanced Rule Redactor,4370,1351,465,59,441,76.39,90.38,82.8,16,88.2,N/A,0.0035,0.0088,0.017
+pre_model_token_gateway,Pre-Model Token Gateway (NexusClaw),4770,4,65,496,4,99.92,98.66,99.28,3.25,0.8,100,0.0095,0.0254,0.0883

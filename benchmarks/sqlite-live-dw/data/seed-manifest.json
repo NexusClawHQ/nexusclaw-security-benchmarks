@@ -1,0 +1,81 @@
+{
+  "dbPath": "data/enterprise-governance-live.sqlite",
+  "seed": 2026122904,
+  "seededAt": "2026-12-29T00:00:00.000Z",
+  "elapsedMs": 111.34,
+  "fileSizeBytes": 2658304,
+  "integrityCheck": "ok",
+  "foreignKeyViolations": 0,
+  "tableCount": 6,
+  "viewCount": 36,
+  "views": [
+    "v_archive_store_01",
+    "v_archive_store_02",
+    "v_archive_store_03",
+    "v_archive_store_04",
+    "v_archive_store_05",
+    "v_archive_store_06",
+    "v_archive_store_07",
+    "v_archive_store_08",
+    "v_archive_store_09",
+    "v_archive_store_10",
+    "v_handover_dossier_store_01",
+    "v_handover_dossier_store_02",
+    "v_handover_dossier_store_03",
+    "v_handover_dossier_store_04",
+    "v_handover_dossier_store_05",
+    "v_handover_dossier_store_06",
+    "v_handover_dossier_store_07",
+    "v_handover_dossier_store_08",
+    "v_handover_dossier_store_09",
+    "v_handover_dossier_store_10",
+    "v_sales_dw_cn_east",
+    "v_sales_dw_cn_north",
+    "v_sales_dw_cn_south",
+    "v_sales_dw_cn_west",
+    "v_sales_dw_hq_finance",
+    "v_sales_dw_hq_summary",
+    "v_tickets_store_01",
+    "v_tickets_store_02",
+    "v_tickets_store_03",
+    "v_tickets_store_04",
+    "v_tickets_store_05",
+    "v_tickets_store_06",
+    "v_tickets_store_07",
+    "v_tickets_store_08",
+    "v_tickets_store_09",
+    "v_tickets_store_10"
+  ],
+  "rowCounts": {
+    "regional_sales_dw": 6000,
+    "customer_3d_archive": 2500,
+    "after_sales_tickets": 1500,
+    "discount_approval_orders": 500,
+    "governance_audit_ledger": 1,
+    "rollback_snapshots": 0
+  },
+  "domainRowTotal": 10500,
+  "totalRows": 10501,
+  "regionalTruth": {
+    "CN-EAST": {
+      "rowCount": 1500,
+      "totalUnits": 18730,
+      "totalRevenueCny": 1429257628.36
+    },
+    "CN-NORTH": {
+      "rowCount": 1500,
+      "totalUnits": 18510,
+      "totalRevenueCny": 1393907211.23
+    },
+    "CN-SOUTH": {
+      "rowCount": 1500,
+      "totalUnits": 19355,
+      "totalRevenueCny": 1496118548.38
+    },
+    "CN-WEST": {
+      "rowCount": 1500,
+      "totalUnits": 18967,
+      "totalRevenueCny": 1428361440.76
+    }
+  }
+}

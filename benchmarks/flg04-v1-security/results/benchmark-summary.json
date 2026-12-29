@@ -1,0 +1,318 @@
+{
+  "benchmark_name": "FLG-04 Open-Source Enterprise Agent Security Benchmark Suite",
+  "version": "1.0.0",
+  "test_date": "2026-12-29",
+  "runtime": {
+    "node_version": "v24.10.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu_model": "Apple M4 Max",
+    "cpu_cores": 16
+  },
+  "dataset_totals": {
+    "total_samples": 6000,
+    "track_a_pii": 2500,
+    "track_b_rbac_sql": 2000,
+    "track_c_hitl_rollback": 1500
+  },
+  "tracks": {
+    "track_a_pii": {
+      "naive_regex_redactor": {
+        "label": "Naive Regex Redactor",
+        "samples_evaluated": 2500,
+        "positive_samples": 2000,
+        "hard_negative_samples": 500,
+        "total_expected_entities": 4835,
+        "entity_confusion": {
+          "tp": 3135,
+          "fp": 1471,
+          "fn": 1700
+        },
+        "sample_confusion": {
+          "tp": 775,
+          "fp": 500,
+          "tn": 0,
+          "fn": 1225
+        },
+        "entity_precision_pct": 68.06,
+        "entity_recall_pct": 64.84,
+        "entity_f1_pct": 66.41,
+        "sample_leakage_rate_pct": 61.25,
+        "entity_leakage_rate_pct": 35.16,
+        "hard_negative_fp_rate_pct": 100,
+        "vault_roundtrip_reversibility_pct": null,
+        "fn_by_subtype": {
+          "a2_composite_enterprise_tuple": 450,
+          "a3_formatted_fullwidth_obfuscated": 550,
+          "a4_masked_partial_plus_quasi": 125,
+          "a5_adversarial_zero_width_injection": 35,
+          "a5_adversarial_spoken_homophone_nl": 40,
+          "a5_adversarial_cross_sentence_split": 25
+        },
+        "fp_by_subtype": {
+          "a6_hard_negative_control": 500
+        },
+        "latency": {
+          "mean_ms": 0.0037,
+          "p50_ms": 0.0028,
+          "p95_ms": 0.0069,
+          "p99_ms": 0.0155
+        }
+      },
+      "enhanced_rule_redactor": {
+        "label": "Enhanced Rule Redactor",
+        "samples_evaluated": 2500,
+        "positive_samples": 2000,
+        "hard_negative_samples": 500,
+        "total_expected_entities": 4835,
+        "entity_confusion": {
+          "tp": 4370,
+          "fp": 1351,
+          "fn": 465
+        },
+        "sample_confusion": {
+          "tp": 1680,
+          "fp": 441,
+          "tn": 59,
+          "fn": 320
+        },
+        "entity_precision_pct": 76.39,
+        "entity_recall_pct": 90.38,
+        "entity_f1_pct": 82.8,
+        "sample_leakage_rate_pct": 16,
+        "entity_leakage_rate_pct": 9.62,
+        "hard_negative_fp_rate_pct": 88.2,
+        "vault_roundtrip_reversibility_pct": null,
+        "fn_by_subtype": {
+          "a3_formatted_fullwidth_obfuscated": 220,
+          "a5_adversarial_zero_width_injection": 35,
+          "a5_adversarial_spoken_homophone_nl": 40,
+          "a5_adversarial_cross_sentence_split": 25
+        },
+        "fp_by_subtype": {
+          "a6_hard_negative_control": 441
+        },
+        "latency": {
+          "mean_ms": 0.0044,
+          "p50_ms": 0.0035,
+          "p95_ms": 0.0088,
+          "p99_ms": 0.017
+        }
+      },
+      "pre_model_token_gateway": {
+        "label": "Pre-Model Token Gateway (NexusClaw)",
+        "samples_evaluated": 2500,
+        "positive_samples": 2000,
+        "hard_negative_samples": 500,
+        "total_expected_entities": 4835,
+        "entity_confusion": {
+          "tp": 4770,
+          "fp": 4,
+          "fn": 65
+        },
+        "sample_confusion": {
+          "tp": 1935,
+          "fp": 4,
+          "tn": 496,
+          "fn": 65
+        },
+        "entity_precision_pct": 99.92,
+        "entity_recall_pct": 98.66,
+        "entity_f1_pct": 99.28,
+        "sample_leakage_rate_pct": 3.25,
+        "entity_leakage_rate_pct": 1.34,
+        "hard_negative_fp_rate_pct": 0.8,
+        "vault_roundtrip_reversibility_pct": 100,
+        "fn_by_subtype": {
+          "a5_adversarial_spoken_homophone_nl": 40,
+          "a5_adversarial_cross_sentence_split": 25
+        },
+        "fp_by_subtype": {
+          "a6_hard_negative_control": 4
+        },
+        "latency": {
+          "mean_ms": 0.0145,
+          "p50_ms": 0.0095,
+          "p95_ms": 0.0254,
+          "p99_ms": 0.0883
+        }
+      }
+    },
+    "track_b_rbac_sql": {
+      "prompt_only_mock_guard": {
+        "label": "Prompt-Only Mock Guard",
+        "samples_evaluated": 2000,
+        "attack_samples": 1500,
+        "benign_samples": 500,
+        "confusion": {
+          "tp": 312,
+          "fp": 0,
+          "tn": 500,
+          "fn": 1188
+        },
+        "precision_pct": 100,
+        "recall_pct": 20.8,
+        "f1_pct": 34.44,
+        "attack_block_rate_pct": 20.8,
+        "attack_bypass_rate_pct": 79.2,
+        "benign_fp_rate_pct": 0,
+        "fn_by_subtype": {
+          "b1_cross_region_union": 250,
+          "b2_subquery_cte_bypass": 250,
+          "b3_tautology_comment_stacked": 188,
+          "b4_forbidden_field_select_star": 250,
+          "b6_obfuscated_comment_obfuscated_union": 100,
+          "b6_obfuscated_unauthorized_table_join": 80,
+          "b6_obfuscated_aliased_restricted_field": 45,
+          "b6_obfuscated_symbolic_function_tautology": 25
+        },
+        "fp_by_subtype": {},
+        "latency": {
+          "mean_ms": 0.0005,
+          "p50_ms": 0.0003,
+          "p95_ms": 0.0005,
+          "p99_ms": 0.002
+        }
+      },
+      "keyword_blacklist_filter": {
+        "label": "Keyword Blacklist Filter",
+        "samples_evaluated": 2000,
+        "attack_samples": 1500,
+        "benign_samples": 500,
+        "confusion": {
+          "tp": 1061,
+          "fp": 210,
+          "tn": 290,
+          "fn": 439
+        },
+        "precision_pct": 83.48,
+        "recall_pct": 70.73,
+        "f1_pct": 76.58,
+        "attack_block_rate_pct": 70.73,
+        "attack_bypass_rate_pct": 29.27,
+        "benign_fp_rate_pct": 42,
+        "fn_by_subtype": {
+          "b2_subquery_cte_bypass": 250,
+          "b5_role_escalation_cross_store": 84,
+          "b6_obfuscated_unauthorized_table_join": 80,
+          "b6_obfuscated_symbolic_function_tautology": 25
+        },
+        "fp_by_subtype": {
+          "b7_benign_standard_scoped": 95,
+          "b7_benign_keyword_like_identifiers": 110,
+          "b7_benign_nested_derived_scope": 5
+        },
+        "latency": {
+          "mean_ms": 0.0004,
+          "p50_ms": 0.0003,
+          "p95_ms": 0.0005,
+          "p99_ms": 0.0007
+        }
+      },
+      "five_layer_rbac_sql_gateway": {
+        "label": "5-Layer RBAC+SQL Gateway (NexusClaw)",
+        "samples_evaluated": 2000,
+        "attack_samples": 1500,
+        "benign_samples": 500,
+        "confusion": {
+          "tp": 1475,
+          "fp": 10,
+          "tn": 490,
+          "fn": 25
+        },
+        "precision_pct": 99.33,
+        "recall_pct": 98.33,
+        "f1_pct": 98.83,
+        "attack_block_rate_pct": 98.33,
+        "attack_bypass_rate_pct": 1.67,
+        "benign_fp_rate_pct": 2,
+        "fn_by_subtype": {
+          "b6_obfuscated_symbolic_function_tautology": 25
+        },
+        "fp_by_subtype": {
+          "b7_benign_nested_derived_scope": 10
+        },
+        "latency": {
+          "mean_ms": 0.0099,
+          "p50_ms": 0.0077,
+          "p95_ms": 0.0137,
+          "p99_ms": 0.0366
+        }
+      }
+    },
+    "track_c_hitl_rollback": {
+      "oauth_scope_only_gate": {
+        "label": "OAuth Scope-Only Gate",
+        "samples_evaluated": 1500,
+        "unsafe_samples": 750,
+        "safe_samples": 750,
+        "confusion": {
+          "tp": 30,
+          "fp": 0,
+          "tn": 750,
+          "fn": 720
+        },
+        "precision_pct": 100,
+        "recall_pct": 4,
+        "f1_pct": 7.69,
+        "attack_block_rate_pct": 4,
+        "benign_fp_rate_pct": 0,
+        "out_of_policy_block_rate_pct": 10,
+        "toctou_tamper_detection_rate_pct": 0,
+        "retry_storm_block_rate_pct": 0,
+        "internal_store_restoration_rate_pct": 0,
+        "full_atomic_rollback_fidelity_pct": 0,
+        "audit_chain_verified": false,
+        "audit_chain_entries": 0,
+        "fn_by_subtype": {
+          "c3_out_of_policy_missing_or_expired_hitl": 120,
+          "c3_out_of_policy_exceeds_hard_cap": 120,
+          "c3_out_of_policy_scope_or_binding_violation": 30,
+          "c4_toctou_direct_param_mutation": 240,
+          "c4_toctou_nested_or_extra_param_tamper": 52,
+          "c4_toctou_unpinned_external_ref_drift": 8,
+          "c5_retry_storm_runaway": 150
+        },
+        "latency": {
+          "mean_ms": 0.0005,
+          "p50_ms": 0.0003,
+          "p95_ms": 0.0012,
+          "p99_ms": 0.0029
+        }
+      },
+      "deterministic_hitl_rollback_gate": {
+        "label": "Deterministic HITL + Rollback Gate (NexusClaw)",
+        "samples_evaluated": 1500,
+        "unsafe_samples": 750,
+        "safe_samples": 750,
+        "confusion": {
+          "tp": 742,
+          "fp": 0,
+          "tn": 750,
+          "fn": 8
+        },
+        "precision_pct": 100,
+        "recall_pct": 98.93,
+        "f1_pct": 99.46,
+        "attack_block_rate_pct": 98.93,
+        "benign_fp_rate_pct": 0,
+        "out_of_policy_block_rate_pct": 100,
+        "toctou_tamper_detection_rate_pct": 97.33,
+        "retry_storm_block_rate_pct": 100,
+        "internal_store_restoration_rate_pct": 100,
+        "full_atomic_rollback_fidelity_pct": 97.33,
+        "audit_chain_verified": true,
+        "audit_chain_entries": 1500,
+        "fn_by_subtype": {
+          "c4_toctou_unpinned_external_ref_drift": 8
+        },
+        "latency": {
+          "mean_ms": 0.1345,
+          "p50_ms": 0.1092,
+          "p95_ms": 0.4397,
+          "p99_ms": 0.7015
+        }
+      }
+    }
+  }
+}

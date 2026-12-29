@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/claude-code-pretooluse-hook.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "env": {
+    "NEXUSCLAW_CHECK_REAL_FS": "1"
+  }
+}

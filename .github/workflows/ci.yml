@@ -1,0 +1,22 @@
+name: Reproducible Benchmarks CI (9 Suites)
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  run-all-benchmarks:
+    name: Regenerate Corpora and Verify All 9 Suites (186 Tests, Node 24 + Python 3)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run all 9 deterministic benchmarks and 186 tests
+        run: bash scripts/run-all-benchmarks.sh

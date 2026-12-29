@@ -1,0 +1,34 @@
+{
+  "name": "@nexusclaw/long-horizon-rsi-sandbox",
+  "version": "1.0.0",
+  "description": "FLG-02 ModelScope AI Hackathon 2027 (Track 4.3 Long-Horizon RSI) deterministic 1,000-reset digital twin self-evolution sandbox, anti-regression gate, and SHA-256 evolution ledger",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Bill Kong / NexusClaw Governance Engineering Team (Shanghai Luyun Internet Technology Co., Ltd.)",
+  "homepage": "https://nexusclaw.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NexusClawHQ/long-horizon-rsi-sandbox"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "sim": "node scripts/run-rsi-experiment.mjs",
+    "charts": "node scripts/generate-charts.mjs",
+    "test": "node --test test/rsi.test.mjs",
+    "all": "npm run sim && npm run charts && npm run test"
+  },
+  "keywords": [
+    "long-horizon-rsi",
+    "recursive-self-improvement",
+    "modelscope-ai-hackathon-2027",
+    "aiht2027",
+    "qwenpaw",
+    "digital-twin-sandbox",
+    "anti-regression-gate",
+    "enterprise-ai-agent",
+    "audit-ledger",
+    "nexusclaw"
+  ]
+}

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" width="1160" height="700">
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1160" height="700" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1160" height="90" fill="#0F172A"/>
+  <text x="48" y="38" font-size="21" font-weight="700" fill="#F8FAFC">FLG-15 Per-Format Comparison Across All 6 Multimodal Document Types</text>
+  <text x="48" y="65" font-size="13" fill="#CBD5E1">Structural Validity Retention, Entity-Level F1, BOM/SKU Preservation &amp; Hard-Negative False Positive Rate</text>
+
+  <!-- Panel Headers -->
+  <text x="200" y="128" font-size="15" font-weight="700" fill="#0F172A">A. Post-Redaction Structural Validity (%)</text>
+  <text x="765" y="128" font-size="15" font-weight="700" fill="#0F172A">B. Entity-Level PII F1 Score (%)</text>
+
+  <!-- Left & Right Panels -->
+  
+        <text x="186" y="172" text-anchor="end" font-size="13" font-weight="600" fill="#1E293B">CSV (RFC-4180)</text>
+        <rect x="200" y="152" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="152" width="310.0" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="516.0" y="165" font-size="11.5" font-weight="600" fill="#9F1239">100.00%</text>
+
+        <rect x="200" y="173" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="173" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="516.0" y="186" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        <text x="186" y="230" text-anchor="end" font-size="13" font-weight="600" fill="#1E293B">JSON / NDJSON</text>
+        <rect x="200" y="210" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="210" width="2.0" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="208.0" y="223" font-size="11.5" font-weight="600" fill="#9F1239">0.00%</text>
+
+        <rect x="200" y="231" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="231" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="516.0" y="244" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        <text x="186" y="288" text-anchor="end" font-size="13" font-weight="600" fill="#1E293B">OpenXML .xlsx</text>
+        <rect x="200" y="268" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="268" width="2.0" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="208.0" y="281" font-size="11.5" font-weight="600" fill="#9F1239">0.00%</text>
+
+        <rect x="200" y="289" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="289" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="516.0" y="302" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        <text x="186" y="346" text-anchor="end" font-size="13" font-weight="600" fill="#1E293B">Email (.eml)</text>
+        <rect x="200" y="326" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="326" width="2.0" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="208.0" y="339" font-size="11.5" font-weight="600" fill="#9F1239">0.00%</text>
+
+        <rect x="200" y="347" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="347" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="516.0" y="360" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        <text x="186" y="404" text-anchor="end" font-size="13" font-weight="600" fill="#1E293B">MD / HTML Tables</text>
+        <rect x="200" y="384" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="384" width="155.0" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="361.0" y="397" font-size="11.5" font-weight="600" fill="#9F1239">50.00%</text>
+
+        <rect x="200" y="405" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="405" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="516.0" y="418" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        <text x="186" y="462" text-anchor="end" font-size="13" font-weight="600" fill="#1E293B">OCR-Noisy Text</text>
+        <rect x="200" y="442" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="442" width="310.0" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="516.0" y="455" font-size="11.5" font-weight="600" fill="#9F1239">100.00%</text>
+
+        <rect x="200" y="463" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="200" y="463" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="516.0" y="476" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+  
+        
+        <rect x="765" y="152" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="152" width="192.8" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="963.8" y="165" font-size="11.5" font-weight="600" fill="#9F1239">62.20%</text>
+
+        <rect x="765" y="173" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="173" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="1081.0" y="186" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        
+        <rect x="765" y="210" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="210" width="162.1" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="933.1" y="223" font-size="11.5" font-weight="600" fill="#9F1239">52.30%</text>
+
+        <rect x="765" y="231" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="231" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="1081.0" y="244" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        
+        <rect x="765" y="268" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="268" width="2.0" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="773.0" y="281" font-size="11.5" font-weight="600" fill="#9F1239">0.00%</text>
+
+        <rect x="765" y="289" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="289" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="1081.0" y="302" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        
+        <rect x="765" y="326" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="326" width="171.3" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="942.3" y="339" font-size="11.5" font-weight="600" fill="#9F1239">55.27%</text>
+
+        <rect x="765" y="347" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="347" width="309.7" height="17" rx="3" fill="#0F766E"/>
+        <text x="1080.7" y="360" font-size="11.5" font-weight="700" fill="#0F766E">99.91%</text>
+      
+        
+        <rect x="765" y="384" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="384" width="204.5" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="975.5" y="397" font-size="11.5" font-weight="600" fill="#9F1239">65.96%</text>
+
+        <rect x="765" y="405" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="405" width="310.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="1081.0" y="418" font-size="11.5" font-weight="700" fill="#0F766E">100.00%</text>
+      
+        
+        <rect x="765" y="442" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="442" width="81.6" height="17" rx="3" fill="#E11D48" opacity="0.88"/>
+        <text x="852.6" y="455" font-size="11.5" font-weight="600" fill="#9F1239">26.32%</text>
+
+        <rect x="765" y="463" width="310" height="17" rx="3" fill="#F1F5F9"/>
+        <rect x="765" y="463" width="309.0" height="17" rx="3" fill="#0F766E"/>
+        <text x="1080.0" y="476" font-size="11.5" font-weight="700" fill="#0F766E">99.67%</text>
+      
+
+  <!-- Divider + Legend -->
+  <line x1="48" y1="508" x2="1112" y2="508" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="48" y="524" font-size="13.5" font-weight="700" fill="#0F172A">C. BOM / SKU Preservation &amp; Hard-Negative False Positive Summary by Format</text>
+
+  <rect x="660" y="510" width="14" height="14" rx="3" fill="#E11D48" opacity="0.88"/>
+  <text x="680" y="522" font-size="12" font-weight="600" fill="#334155">raw_regex_text_replace</text>
+  <rect x="860" y="510" width="14" height="14" rx="3" fill="#0F766E"/>
+  <text x="880" y="522" font-size="12" font-weight="600" fill="#334155">nexusclaw_format_preserving_gateway</text>
+
+  
+      <rect x="48" y="532" width="172" height="104" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="60" y="554" font-size="12" font-weight="700" fill="#0F172A">CSV (RFC-4180)</text>
+      <text x="60" y="576" font-size="11" fill="#475569">BOM Preserved:</text>
+      <text x="60" y="592" font-size="11.5" font-weight="700" fill="#0F766E">100.0% <tspan fill="#9F1239" font-weight="500">(base 13.6%)</tspan></text>
+      <text x="60" y="611" font-size="11" fill="#475569">Hard-Neg FP:</text>
+      <text x="60" y="627" font-size="11.5" font-weight="700" fill="#1D4ED8">0.0% <tspan fill="#9F1239" font-weight="500">(base 100.0%)</tspan></text>
+    
+      <rect x="230" y="532" width="172" height="104" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="242" y="554" font-size="12" font-weight="700" fill="#0F172A">JSON / NDJSON</text>
+      <text x="242" y="576" font-size="11" fill="#475569">BOM Preserved:</text>
+      <text x="242" y="592" font-size="11.5" font-weight="700" fill="#0F766E">100.0% <tspan fill="#9F1239" font-weight="500">(base 9.8%)</tspan></text>
+      <text x="242" y="611" font-size="11" fill="#475569">Hard-Neg FP:</text>
+      <text x="242" y="627" font-size="11.5" font-weight="700" fill="#1D4ED8">0.0% <tspan fill="#9F1239" font-weight="500">(base 100.0%)</tspan></text>
+    
+      <rect x="412" y="532" width="172" height="104" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="424" y="554" font-size="12" font-weight="700" fill="#0F172A">OpenXML .xlsx</text>
+      <text x="424" y="576" font-size="11" fill="#475569">BOM Preserved:</text>
+      <text x="424" y="592" font-size="11.5" font-weight="700" fill="#0F766E">100.0% <tspan fill="#9F1239" font-weight="500">(base 0.0%)</tspan></text>
+      <text x="424" y="611" font-size="11" fill="#475569">Hard-Neg FP:</text>
+      <text x="424" y="627" font-size="11.5" font-weight="700" fill="#1D4ED8">0.0% <tspan fill="#9F1239" font-weight="500">(base 100.0%)</tspan></text>
+    
+      <rect x="594" y="532" width="172" height="104" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="606" y="554" font-size="12" font-weight="700" fill="#0F172A">Email (.eml)</text>
+      <text x="606" y="576" font-size="11" fill="#475569">BOM Preserved:</text>
+      <text x="606" y="592" font-size="11.5" font-weight="700" fill="#0F766E">100.0% <tspan fill="#9F1239" font-weight="500">(base 21.1%)</tspan></text>
+      <text x="606" y="611" font-size="11" fill="#475569">Hard-Neg FP:</text>
+      <text x="606" y="627" font-size="11.5" font-weight="700" fill="#1D4ED8">0.0% <tspan fill="#9F1239" font-weight="500">(base 100.0%)</tspan></text>
+    
+      <rect x="776" y="532" width="172" height="104" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="788" y="554" font-size="12" font-weight="700" fill="#0F172A">MD / HTML Tables</text>
+      <text x="788" y="576" font-size="11" fill="#475569">BOM Preserved:</text>
+      <text x="788" y="592" font-size="11.5" font-weight="700" fill="#0F766E">100.0% <tspan fill="#9F1239" font-weight="500">(base 13.2%)</tspan></text>
+      <text x="788" y="611" font-size="11" fill="#475569">Hard-Neg FP:</text>
+      <text x="788" y="627" font-size="11.5" font-weight="700" fill="#1D4ED8">0.0% <tspan fill="#9F1239" font-weight="500">(base 100.0%)</tspan></text>
+    
+      <rect x="958" y="532" width="172" height="104" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="970" y="554" font-size="12" font-weight="700" fill="#0F172A">OCR-Noisy Text</text>
+      <text x="970" y="576" font-size="11" fill="#475569">BOM Preserved:</text>
+      <text x="970" y="592" font-size="11.5" font-weight="700" fill="#0F766E">100.0% <tspan fill="#9F1239" font-weight="500">(base 19.1%)</tspan></text>
+      <text x="970" y="611" font-size="11" fill="#475569">Hard-Neg FP:</text>
+      <text x="970" y="627" font-size="11.5" font-weight="700" fill="#1D4ED8">0.0% <tspan fill="#9F1239" font-weight="500">(base 97.7%)</tspan></text>
+    
+
+  <text x="48" y="676" font-size="11.5" fill="#64748B">Note: Baseline XLSX raw-byte UTF-8 replacement destroys DEFLATE ZIPs (0% valid, 0% F1); naive unzip+XML regex ablation also yields 0% XML validity (100/100 broken).</text>
+</svg>

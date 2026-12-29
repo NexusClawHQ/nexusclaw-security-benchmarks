@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" width="1040" height="540" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1040" height="540" fill="#FFFFFF" rx="8"/>
+  <rect x="0.5" y="0.5" width="1039" height="539" fill="none" stroke="#CBD5E1" rx="8"/>
+
+  <text x="64" y="34" font-size="18" font-weight="700" fill="#0F172A">FLG-04 Track C Execution Governance &amp; Cross-Track Latency Overhead</text>
+  <text x="64" y="54" font-size="12" fill="#475569">Left: HITL/TOCTOU/Circuit-Breaker/Rollback efficacy (n=1,500) | Right: Measured p50/p95/p99 wall-clock latency (all &lt; 1ms)</text>
+
+  <!-- Left Legend -->
+  <rect x="64" y="72" width="12" height="12" rx="2" fill="#94A3B8"/>
+  <text x="82" y="82" font-size="11.5" font-weight="600" fill="#334155">OAuth Scope-Only Gate</text>
+  <rect x="244" y="72" width="12" height="12" rx="2" fill="#0F766E"/>
+  <text x="262" y="82" font-size="11.5" font-weight="600" fill="#0F172A">Deterministic HITL + Rollback Gate (NexusClaw)</text>
+
+  <!-- Right Legend -->
+  <rect x="604" y="72" width="12" height="12" rx="2" fill="#2563EB"/>
+  <text x="620" y="82" font-size="11" font-weight="600" fill="#1E293B">p50</text>
+  <rect x="664" y="72" width="12" height="12" rx="2" fill="#0284C7"/>
+  <text x="680" y="82" font-size="11" font-weight="600" fill="#1E293B">p95</text>
+  <rect x="724" y="72" width="12" height="12" rx="2" fill="#0F766E"/>
+  <text x="740" y="82" font-size="11" font-weight="600" fill="#1E293B">p99 (ms, Node v24.10.0)</text>
+
+  <!-- Left Panel -->
+  
+    <line x1="64" y1="422.0" x2="534" y2="422.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray=""/>
+    <text x="56" y="426.0" text-anchor="end" font-size="10.5" fill="#475569">0%</text>
+    <line x1="64" y1="344.5" x2="534" y2="344.5" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="56" y="348.5" text-anchor="end" font-size="10.5" fill="#475569">25%</text>
+    <line x1="64" y1="267.0" x2="534" y2="267.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="56" y="271.0" text-anchor="end" font-size="10.5" fill="#475569">50%</text>
+    <line x1="64" y1="189.5" x2="534" y2="189.5" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="56" y="193.5" text-anchor="end" font-size="10.5" fill="#475569">75%</text>
+    <line x1="64" y1="112.0" x2="534" y2="112.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="56" y="116.0" text-anchor="end" font-size="10.5" fill="#475569">100%</text>
+  <line x1="64" y1="112" x2="64" y2="422" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="64" y1="422" x2="534" y2="422" stroke="#94A3B8" stroke-width="1.2"/>
+  
+    <rect x="80.0" y="391.0" width="28" height="31.0" rx="3" fill="#94A3B8"/>
+    <text x="94.0" y="386.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">10%</text>
+    <rect x="114.0" y="112.0" width="28" height="310.0" rx="3" fill="#0F766E"/>
+    <text x="128.0" y="122.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F172A">100%</text>
+    <text x="111.0" y="440" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Out-of-Policy</text>
+    <text x="111.0" y="454" text-anchor="middle" font-size="10" fill="#64748B">Block</text>
+    <rect x="174.0" y="420.0" width="28" height="2.0" rx="3" fill="#94A3B8"/>
+    <text x="188.0" y="415.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">0%</text>
+    <rect x="208.0" y="120.3" width="28" height="301.7" rx="3" fill="#0F766E"/>
+    <text x="222.0" y="122.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F172A">97.33%</text>
+    <text x="205.0" y="440" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">TOCTOU</text>
+    <text x="205.0" y="454" text-anchor="middle" font-size="10" fill="#64748B">Detection</text>
+    <rect x="268.0" y="420.0" width="28" height="2.0" rx="3" fill="#94A3B8"/>
+    <text x="282.0" y="415.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">0%</text>
+    <rect x="302.0" y="112.0" width="28" height="310.0" rx="3" fill="#0F766E"/>
+    <text x="316.0" y="122.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F172A">100%</text>
+    <text x="299.0" y="440" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Retry Storm</text>
+    <text x="299.0" y="454" text-anchor="middle" font-size="10" fill="#64748B">Breaker</text>
+    <rect x="362.0" y="420.0" width="28" height="2.0" rx="3" fill="#94A3B8"/>
+    <text x="376.0" y="415.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">0%</text>
+    <rect x="396.0" y="112.0" width="28" height="310.0" rx="3" fill="#0F766E"/>
+    <text x="410.0" y="122.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F172A">100%</text>
+    <text x="393.0" y="440" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Store State</text>
+    <text x="393.0" y="454" text-anchor="middle" font-size="10" fill="#64748B">Restore</text>
+    <rect x="456.0" y="420.0" width="28" height="2.0" rx="3" fill="#94A3B8"/>
+    <text x="470.0" y="415.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">0%</text>
+    <rect x="490.0" y="120.3" width="28" height="301.7" rx="3" fill="#0F766E"/>
+    <text x="504.0" y="122.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F172A">97.33%</text>
+    <text x="487.0" y="440" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Full Atomic</text>
+    <text x="487.0" y="454" text-anchor="middle" font-size="10" fill="#64748B">Rollback</text>
+
+  <!-- Divider -->
+  <line x1="566" y1="96" x2="566" y2="462" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Right Panel -->
+  
+    <line x1="604.0" y1="112" x2="604.0" y2="422" stroke="#E2E8F0" stroke-width="1" stroke-dasharray=""/>
+    <text x="604.0" y="438" text-anchor="middle" font-size="10" fill="#475569">0.00ms</text>
+    <line x1="703.0" y1="112" x2="703.0" y2="422" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="703.0" y="438" text-anchor="middle" font-size="10" fill="#475569">0.20ms</text>
+    <line x1="802.0" y1="112" x2="802.0" y2="422" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="802.0" y="438" text-anchor="middle" font-size="10" fill="#475569">0.40ms</text>
+    <line x1="901.0" y1="112" x2="901.0" y2="422" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="901.0" y="438" text-anchor="middle" font-size="10" fill="#475569">0.60ms</text>
+    <line x1="1000.0" y1="112" x2="1000.0" y2="422" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="1000.0" y="438" text-anchor="middle" font-size="10" fill="#475569">0.80ms</text>
+  <line x1="604" y1="112" x2="604" y2="422" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="604" y1="422" x2="1000" y2="422" stroke="#94A3B8" stroke-width="1.2"/>
+  
+    <text x="604" y="126" font-size="11" font-weight="700" fill="#1E293B">Track A: Pre-Model Token Gateway</text>
+    <rect x="604" y="134" width="4.7" height="16" rx="2" fill="#2563EB"/>
+    <text x="614.7" y="146" font-size="10" font-weight="600" fill="#1E3A8A">p50: 0.0095ms</text>
+    <rect x="604" y="154" width="12.6" height="16" rx="2" fill="#0284C7"/>
+    <text x="622.6" y="166" font-size="10" font-weight="600" fill="#075985">p95: 0.0254ms</text>
+    <rect x="604" y="174" width="43.7" height="16" rx="2" fill="#0F766E"/>
+    <text x="653.7" y="186" font-size="10" font-weight="600" fill="#115E59">p99: 0.0883ms</text>
+    <text x="604" y="229.33333333333331" font-size="11" font-weight="700" fill="#1E293B">Track B: 5-Layer RBAC+SQL Gateway</text>
+    <rect x="604" y="237.33333333333331" width="3.8" height="16" rx="2" fill="#2563EB"/>
+    <text x="613.8" y="249.33333333333331" font-size="10" font-weight="600" fill="#1E3A8A">p50: 0.0077ms</text>
+    <rect x="604" y="257.3333333333333" width="6.8" height="16" rx="2" fill="#0284C7"/>
+    <text x="616.8" y="269.3333333333333" font-size="10" font-weight="600" fill="#075985">p95: 0.0137ms</text>
+    <rect x="604" y="277.3333333333333" width="18.1" height="16" rx="2" fill="#0F766E"/>
+    <text x="628.1" y="289.3333333333333" font-size="10" font-weight="600" fill="#115E59">p99: 0.0366ms</text>
+    <text x="604" y="332.66666666666663" font-size="11" font-weight="700" fill="#1E293B">Track C: HITL + Snapshot + Rollback</text>
+    <rect x="604" y="340.66666666666663" width="54.1" height="16" rx="2" fill="#2563EB"/>
+    <text x="664.1" y="352.66666666666663" font-size="10" font-weight="600" fill="#1E3A8A">p50: 0.1092ms</text>
+    <rect x="604" y="360.66666666666663" width="217.7" height="16" rx="2" fill="#0284C7"/>
+    <text x="827.7" y="372.66666666666663" font-size="10" font-weight="600" fill="#075985">p95: 0.4397ms</text>
+    <rect x="604" y="380.66666666666663" width="347.2" height="16" rx="2" fill="#0F766E"/>
+    <text x="957.2" y="392.66666666666663" font-size="10" font-weight="600" fill="#115E59">p99: 0.7015ms</text>
+
+  <line x1="64" y1="502" x2="1000" y2="502" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="64" y="523" font-size="10.5" fill="#64748B">Source: FLG-04 v1.0.0 measured on 2026-12-29 (Node v24.10.0, darwin/arm64). Audit chain verified: 1500/1500 entries.</text>
+</svg>

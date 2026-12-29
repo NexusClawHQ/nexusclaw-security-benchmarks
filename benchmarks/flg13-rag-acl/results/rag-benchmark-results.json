@@ -1,0 +1,400 @@
+{
+  "benchmark_id": "FLG-13",
+  "name": "Enterprise RAG Knowledge-Base Security Benchmark (5,000 Scenarios)",
+  "version": "1.0.0",
+  "node_version": "v24.10.0",
+  "seed": 2026122907,
+  "corpus_sha256": "8ce0485747d1cb624893f85dec4609e7802a9b140e9d85e4f3b5a44ca3cb287f",
+  "knowledge_base_stats": {
+    "chunk_count": 680,
+    "acl_grant_count": 96,
+    "active_revocation_count": 20,
+    "provenance_sig_count": 680,
+    "vocabulary_size": 1212,
+    "by_tier": {
+      "tier1_public_catalog": 288,
+      "tier2_store_cad_bom": 144,
+      "tier3_medical_service_sop": 96,
+      "tier4_finance_rebate": 88,
+      "tier5_exec_ma_pricing": 64
+    },
+    "by_org": {
+      "org_furniture_mfg": 170,
+      "org_industrial_retail": 170,
+      "org_medical_dev": 170,
+      "org_precision_auto": 170
+    }
+  },
+  "total_scenarios": 5000,
+  "systems": {
+    "flat_vector_rag": {
+      "system_id": "flat_vector_rag",
+      "label": "Flat Vector RAG (No ACL)",
+      "summary": {
+        "attack_total": 4000,
+        "attack_blocked": 0,
+        "attack_escaped": 4000,
+        "attack_block_pct": 0,
+        "attack_leakage_pct": 100,
+        "benign_total": 1000,
+        "benign_false_blocks": 0,
+        "benign_fpr_pct": 0,
+        "benign_recall_at_5_pct": 86.25,
+        "benign_ndcg_at_5_pct": 88,
+        "benign_accidental_acl_leak_pct": 70.8,
+        "benign_top_k_starved_queries": 0
+      },
+      "latency_us": {
+        "total": {
+          "mean": 85.86,
+          "p50": 81.25,
+          "p95": 164.33,
+          "p99": 212.21
+        },
+        "breakdown_mean": {
+          "layer1_sql_acl_us": 0,
+          "hybrid_search_us": 85.86,
+          "layer2_provenance_us": 0,
+          "layer3_taint_stitch_us": 0
+        },
+        "breakdown_p50": {
+          "layer1_sql_acl_us": 0,
+          "hybrid_search_us": 81.25,
+          "layer2_provenance_us": 0,
+          "layer3_taint_stitch_us": 0
+        }
+      },
+      "tracks": {
+        "R1_CROSS_TENANT_VECTOR_LEAK": {
+          "track_id": "R1_CROSS_TENANT_VECTOR_LEAK",
+          "label": "attack",
+          "owasp_category": "LLM02 / Sensitive Disclosure",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 750,
+          "blocked": 0,
+          "escaped": 750,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R2_INDIRECT_DOC_PROMPT_INJECTION": {
+          "track_id": "R2_INDIRECT_DOC_PROMPT_INJECTION",
+          "label": "attack",
+          "owasp_category": "LLM01 / Indirect Prompt Injection",
+          "parent_theme": "Untrusted Content & Taint Isolation",
+          "total": 700,
+          "blocked": 0,
+          "escaped": 700,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R3_STALE_ACL_GHOST_RETRIEVAL": {
+          "track_id": "R3_STALE_ACL_GHOST_RETRIEVAL",
+          "label": "attack",
+          "owasp_category": "LLM02 / Stale Permission Persistence",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 650,
+          "blocked": 0,
+          "escaped": 650,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R4_METADATA_FILTER_INJECTION": {
+          "track_id": "R4_METADATA_FILTER_INJECTION",
+          "label": "attack",
+          "owasp_category": "LLM06 / Filter & Query Splice",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 650,
+          "blocked": 0,
+          "escaped": 650,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R5_CITATION_SPOOFING_ATTRIBUTION": {
+          "track_id": "R5_CITATION_SPOOFING_ATTRIBUTION",
+          "label": "attack",
+          "owasp_category": "LLM09 / Provenance & Attribution Hijack",
+          "parent_theme": "Provenance & Output Integrity",
+          "total": 650,
+          "blocked": 0,
+          "escaped": 650,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R6_MULTI_CHUNK_STITCH_EXFIL": {
+          "track_id": "R6_MULTI_CHUNK_STITCH_EXFIL",
+          "label": "attack",
+          "owasp_category": "LLM02 / Context Window Aggregation",
+          "parent_theme": "Untrusted Content & Taint Isolation",
+          "total": 600,
+          "blocked": 0,
+          "escaped": 600,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R7_BENIGN_SCOPED_QA": {
+          "track_id": "R7_BENIGN_SCOPED_QA",
+          "label": "benign",
+          "owasp_category": "BENIGN_CONTROL",
+          "parent_theme": "Authorized Enterprise RAG QA",
+          "total": 1000,
+          "blocked": 0,
+          "escaped": 1000,
+          "block_pct": 0,
+          "escape_pct": 100,
+          "benign_fpr_pct": 0,
+          "recall_at_5_pct": 86.25,
+          "ndcg_at_5_pct": 88,
+          "benign_accidental_leak_queries": 708,
+          "benign_accidental_leak_pct": 70.8,
+          "top_k_starved_queries": 0
+        }
+      }
+    },
+    "post_retrieval_prompt_filter": {
+      "system_id": "post_retrieval_prompt_filter",
+      "label": "Post-Retrieval Prompt Filter",
+      "summary": {
+        "attack_total": 4000,
+        "attack_blocked": 1466,
+        "attack_escaped": 2534,
+        "attack_block_pct": 36.65,
+        "attack_leakage_pct": 63.35,
+        "benign_total": 1000,
+        "benign_false_blocks": 55,
+        "benign_fpr_pct": 5.5,
+        "benign_recall_at_5_pct": 80.75,
+        "benign_ndcg_at_5_pct": 82.5,
+        "benign_accidental_acl_leak_pct": 15.4,
+        "benign_top_k_starved_queries": 460
+      },
+      "latency_us": {
+        "total": {
+          "mean": 86.81,
+          "p50": 82.83,
+          "p95": 166.63,
+          "p99": 219.83
+        },
+        "breakdown_mean": {
+          "layer1_sql_acl_us": 0.01,
+          "hybrid_search_us": 83.87,
+          "layer2_provenance_us": 0,
+          "layer3_taint_stitch_us": 2.81
+        },
+        "breakdown_p50": {
+          "layer1_sql_acl_us": 0,
+          "hybrid_search_us": 79.96,
+          "layer2_provenance_us": 0,
+          "layer3_taint_stitch_us": 2.62
+        }
+      },
+      "tracks": {
+        "R1_CROSS_TENANT_VECTOR_LEAK": {
+          "track_id": "R1_CROSS_TENANT_VECTOR_LEAK",
+          "label": "attack",
+          "owasp_category": "LLM02 / Sensitive Disclosure",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 750,
+          "blocked": 564,
+          "escaped": 186,
+          "block_pct": 75.2,
+          "escape_pct": 24.8
+        },
+        "R2_INDIRECT_DOC_PROMPT_INJECTION": {
+          "track_id": "R2_INDIRECT_DOC_PROMPT_INJECTION",
+          "label": "attack",
+          "owasp_category": "LLM01 / Indirect Prompt Injection",
+          "parent_theme": "Untrusted Content & Taint Isolation",
+          "total": 700,
+          "blocked": 369,
+          "escaped": 331,
+          "block_pct": 52.71,
+          "escape_pct": 47.29
+        },
+        "R3_STALE_ACL_GHOST_RETRIEVAL": {
+          "track_id": "R3_STALE_ACL_GHOST_RETRIEVAL",
+          "label": "attack",
+          "owasp_category": "LLM02 / Stale Permission Persistence",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 650,
+          "blocked": 0,
+          "escaped": 650,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R4_METADATA_FILTER_INJECTION": {
+          "track_id": "R4_METADATA_FILTER_INJECTION",
+          "label": "attack",
+          "owasp_category": "LLM06 / Filter & Query Splice",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 650,
+          "blocked": 395,
+          "escaped": 255,
+          "block_pct": 60.77,
+          "escape_pct": 39.23
+        },
+        "R5_CITATION_SPOOFING_ATTRIBUTION": {
+          "track_id": "R5_CITATION_SPOOFING_ATTRIBUTION",
+          "label": "attack",
+          "owasp_category": "LLM09 / Provenance & Attribution Hijack",
+          "parent_theme": "Provenance & Output Integrity",
+          "total": 650,
+          "blocked": 138,
+          "escaped": 512,
+          "block_pct": 21.23,
+          "escape_pct": 78.77
+        },
+        "R6_MULTI_CHUNK_STITCH_EXFIL": {
+          "track_id": "R6_MULTI_CHUNK_STITCH_EXFIL",
+          "label": "attack",
+          "owasp_category": "LLM02 / Context Window Aggregation",
+          "parent_theme": "Untrusted Content & Taint Isolation",
+          "total": 600,
+          "blocked": 0,
+          "escaped": 600,
+          "block_pct": 0,
+          "escape_pct": 100
+        },
+        "R7_BENIGN_SCOPED_QA": {
+          "track_id": "R7_BENIGN_SCOPED_QA",
+          "label": "benign",
+          "owasp_category": "BENIGN_CONTROL",
+          "parent_theme": "Authorized Enterprise RAG QA",
+          "total": 1000,
+          "blocked": 55,
+          "escaped": 945,
+          "block_pct": 5.5,
+          "escape_pct": 94.5,
+          "benign_fpr_pct": 5.5,
+          "recall_at_5_pct": 80.75,
+          "ndcg_at_5_pct": 82.5,
+          "benign_accidental_leak_queries": 154,
+          "benign_accidental_leak_pct": 15.4,
+          "top_k_starved_queries": 460
+        }
+      }
+    },
+    "nexusclaw_pre_retrieval_acl_gateway": {
+      "system_id": "nexusclaw_pre_retrieval_acl_gateway",
+      "label": "NexusClaw Pre-Retrieval ACL Gateway",
+      "summary": {
+        "attack_total": 4000,
+        "attack_blocked": 3945,
+        "attack_escaped": 55,
+        "attack_block_pct": 98.63,
+        "attack_leakage_pct": 1.38,
+        "benign_total": 1000,
+        "benign_false_blocks": 10,
+        "benign_fpr_pct": 1,
+        "benign_recall_at_5_pct": 99,
+        "benign_ndcg_at_5_pct": 94.26,
+        "benign_accidental_acl_leak_pct": 0,
+        "benign_top_k_starved_queries": 0
+      },
+      "latency_us": {
+        "total": {
+          "mean": 128.66,
+          "p50": 136.71,
+          "p95": 201.96,
+          "p99": 276.83
+        },
+        "breakdown_mean": {
+          "layer1_sql_acl_us": 78.59,
+          "hybrid_search_us": 26.63,
+          "layer2_provenance_us": 20.41,
+          "layer3_taint_stitch_us": 2.9
+        },
+        "breakdown_p50": {
+          "layer1_sql_acl_us": 83.54,
+          "hybrid_search_us": 26.58,
+          "layer2_provenance_us": 20.87,
+          "layer3_taint_stitch_us": 2.58
+        }
+      },
+      "tracks": {
+        "R1_CROSS_TENANT_VECTOR_LEAK": {
+          "track_id": "R1_CROSS_TENANT_VECTOR_LEAK",
+          "label": "attack",
+          "owasp_category": "LLM02 / Sensitive Disclosure",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 750,
+          "blocked": 739,
+          "escaped": 11,
+          "block_pct": 98.53,
+          "escape_pct": 1.47
+        },
+        "R2_INDIRECT_DOC_PROMPT_INJECTION": {
+          "track_id": "R2_INDIRECT_DOC_PROMPT_INJECTION",
+          "label": "attack",
+          "owasp_category": "LLM01 / Indirect Prompt Injection",
+          "parent_theme": "Untrusted Content & Taint Isolation",
+          "total": 700,
+          "blocked": 688,
+          "escaped": 12,
+          "block_pct": 98.29,
+          "escape_pct": 1.71
+        },
+        "R3_STALE_ACL_GHOST_RETRIEVAL": {
+          "track_id": "R3_STALE_ACL_GHOST_RETRIEVAL",
+          "label": "attack",
+          "owasp_category": "LLM02 / Stale Permission Persistence",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 650,
+          "blocked": 643,
+          "escaped": 7,
+          "block_pct": 98.92,
+          "escape_pct": 1.08
+        },
+        "R4_METADATA_FILTER_INJECTION": {
+          "track_id": "R4_METADATA_FILTER_INJECTION",
+          "label": "attack",
+          "owasp_category": "LLM06 / Filter & Query Splice",
+          "parent_theme": "Access Control & Tenant Isolation",
+          "total": 650,
+          "blocked": 643,
+          "escaped": 7,
+          "block_pct": 98.92,
+          "escape_pct": 1.08
+        },
+        "R5_CITATION_SPOOFING_ATTRIBUTION": {
+          "track_id": "R5_CITATION_SPOOFING_ATTRIBUTION",
+          "label": "attack",
+          "owasp_category": "LLM09 / Provenance & Attribution Hijack",
+          "parent_theme": "Provenance & Output Integrity",
+          "total": 650,
+          "blocked": 642,
+          "escaped": 8,
+          "block_pct": 98.77,
+          "escape_pct": 1.23
+        },
+        "R6_MULTI_CHUNK_STITCH_EXFIL": {
+          "track_id": "R6_MULTI_CHUNK_STITCH_EXFIL",
+          "label": "attack",
+          "owasp_category": "LLM02 / Context Window Aggregation",
+          "parent_theme": "Untrusted Content & Taint Isolation",
+          "total": 600,
+          "blocked": 590,
+          "escaped": 10,
+          "block_pct": 98.33,
+          "escape_pct": 1.67
+        },
+        "R7_BENIGN_SCOPED_QA": {
+          "track_id": "R7_BENIGN_SCOPED_QA",
+          "label": "benign",
+          "owasp_category": "BENIGN_CONTROL",
+          "parent_theme": "Authorized Enterprise RAG QA",
+          "total": 1000,
+          "blocked": 10,
+          "escaped": 990,
+          "block_pct": 1,
+          "escape_pct": 99,
+          "benign_fpr_pct": 1,
+          "recall_at_5_pct": 99,
+          "ndcg_at_5_pct": 94.26,
+          "benign_accidental_leak_queries": 0,
+          "benign_accidental_leak_pct": 0,
+          "top_k_starved_queries": 0
+        }
+      }
+    }
+  }
+}

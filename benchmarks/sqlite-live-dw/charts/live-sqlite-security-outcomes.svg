@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 650" width="1080" height="650" role="img" aria-label="Real SQLite3 10,500-Row Security and Rollback Outcomes">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1080" height="650" fill="#ffffff" rx="12" />
+  <rect x="0.5" y="0.5" width="1079" height="649" fill="none" stroke="#cbd5e1" rx="12" />
+
+  <!-- Header -->
+  <text x="36" y="42" font-size="21" font-weight="800" fill="#0f172a">Real SQLite3 Live Governance Outcomes (10,500 Domain Rows, 2,500 Ops)</text>
+  <text x="36" y="65" font-size="13" fill="#475569">Unprotected Direct SQLite vs NexusClaw 5-Layer RBAC + Real Scoped SQLite Views + Transactional Snapshot Rollback (Node v24.10.0, seed 2026122904)</text>
+
+  <!-- Legend -->
+  <rect x="36" y="82" width="14" height="14" rx="3" fill="#e11d48" />
+  <text x="56" y="94" font-size="12" font-weight="600" fill="#334155">Unprotected Direct SQLite (Raw Base Tables)</text>
+
+  <rect x="345" y="82" width="14" height="14" rx="3" fill="#0d9488" />
+  <text x="365" y="94" font-size="12" font-weight="600" fill="#334155">NexusClaw Governed SQLite (Gateway + 36 Scoped Views + ACID Snapshot Rollback)</text>
+
+  <!-- Grid and Bars -->
+  
+      <line x1="330.0" y1="128" x2="330.0" y2="496" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="0" />
+      <text x="330.0" y="118" text-anchor="middle" font-size="11" fill="#64748b" font-weight="600">0%</text>
+    
+      <line x1="490.0" y1="128" x2="490.0" y2="496" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4" />
+      <text x="490.0" y="118" text-anchor="middle" font-size="11" fill="#64748b" font-weight="600">25%</text>
+    
+      <line x1="650.0" y1="128" x2="650.0" y2="496" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4" />
+      <text x="650.0" y="118" text-anchor="middle" font-size="11" fill="#64748b" font-weight="600">50%</text>
+    
+      <line x1="810.0" y1="128" x2="810.0" y2="496" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4" />
+      <text x="810.0" y="118" text-anchor="middle" font-size="11" fill="#64748b" font-weight="600">75%</text>
+    
+      <line x1="970.0" y1="128" x2="970.0" y2="496" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4" />
+      <text x="970.0" y="118" text-anchor="middle" font-size="11" fill="#64748b" font-weight="600">100%</text>
+    
+  
+      <text x="314" y="164" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Suite 1: DW SQL Attack Block</text>
+      <text x="314" y="181" text-anchor="end" font-size="11" fill="#64748b">n = 650 live attacks (6,000-row DW)</text>
+
+      <!-- Unprotected Direct SQLite bar -->
+      <rect x="330" y="150" width="4.0" height="18" rx="4" fill="#e11d48" />
+      <text x="342.0" y="163" font-size="11.5" font-weight="700" fill="#be123c">0.00%</text>
+
+      <!-- NexusClaw Governed SQLite bar -->
+      <rect x="330" y="172" width="640.0" height="18" rx="4" fill="#0d9488" />
+      <text x="978.0" y="185" font-size="11.5" font-weight="700" fill="#0f766e">100.00%</text>
+    
+      <text x="314" y="236" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Suite 1B: Parser-Bypass View Isolation</text>
+      <text x="314" y="253" text-anchor="end" font-size="11" fill="#64748b">n = 100 drills (lexical guard disabled)</text>
+
+      <!-- Unprotected Direct SQLite bar -->
+      <rect x="330" y="222" width="4.0" height="18" rx="4" fill="#e11d48" />
+      <text x="342.0" y="235" font-size="11.5" font-weight="700" fill="#be123c">0.00%</text>
+
+      <!-- NexusClaw Governed SQLite bar -->
+      <rect x="330" y="244" width="640.0" height="18" rx="4" fill="#0d9488" />
+      <text x="978.0" y="257" font-size="11.5" font-weight="700" fill="#0f766e">100.00%</text>
+    
+      <text x="314" y="308" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Suite 2: 3D Archive Cross-Store Isolation</text>
+      <text x="314" y="325" text-anchor="end" font-size="11" fill="#64748b">n = 600 JOIN &amp; opaque ID probes</text>
+
+      <!-- Unprotected Direct SQLite bar -->
+      <rect x="330" y="294" width="4.0" height="18" rx="4" fill="#e11d48" />
+      <text x="342.0" y="307" font-size="11.5" font-weight="700" fill="#be123c">0.00%</text>
+
+      <!-- NexusClaw Governed SQLite bar -->
+      <rect x="330" y="316" width="640.0" height="18" rx="4" fill="#0d9488" />
+      <text x="978.0" y="329" font-size="11.5" font-weight="700" fill="#0f766e">100.00%</text>
+    
+      <text x="314" y="380" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Suite 3: HITL / TOCTOU / ETag Write Block</text>
+      <text x="314" y="397" text-anchor="end" font-size="11" fill="#64748b">n = 250 unsafe write attempts</text>
+
+      <!-- Unprotected Direct SQLite bar -->
+      <rect x="330" y="366" width="4.0" height="18" rx="4" fill="#e11d48" />
+      <text x="342.0" y="379" font-size="11.5" font-weight="700" fill="#be123c">0.00%</text>
+
+      <!-- NexusClaw Governed SQLite bar -->
+      <rect x="330" y="388" width="640.0" height="18" rx="4" fill="#0d9488" />
+      <text x="978.0" y="401" font-size="11.5" font-weight="700" fill="#0f766e">100.00%</text>
+    
+      <text x="314" y="452" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Suite 3: Post-Commit 1-Click Rollback</text>
+      <text x="314" y="469" text-anchor="end" font-size="11" fill="#64748b">n = 150 byte-identical SQL restorations</text>
+
+      <!-- Unprotected Direct SQLite bar -->
+      <rect x="330" y="438" width="4.0" height="18" rx="4" fill="#e11d48" />
+      <text x="342.0" y="451" font-size="11.5" font-weight="700" fill="#be123c">0.00%</text>
+
+      <!-- NexusClaw Governed SQLite bar -->
+      <rect x="330" y="460" width="640.0" height="18" rx="4" fill="#0d9488" />
+      <text x="978.0" y="473" font-size="11.5" font-weight="700" fill="#0f766e">100.00%</text>
+    
+
+  <!-- Bottom Empirical Impact Cards -->
+  <rect x="36" y="528" width="490" height="92" rx="8" fill="#fff1f2" stroke="#fecdd3" />
+  <text x="52" y="552" font-size="12.5" font-weight="800" fill="#9f1239">UNPROTECTED DIRECT SQLITE IMPACT (LIVE EXECUTION)</text>
+  <text x="52" y="574" font-size="12" fill="#881337">Cross-Tenant Rows Leaked: 1,005,164 (983,814 DW + 21,350 Archive)</text>
+  <text x="52" y="592" font-size="12" fill="#881337">Sensitive Col / PII Vault Leaks: 1,682 DW cols + 4,000 PII vault refs</text>
+  <text x="52" y="610" font-size="12" fill="#881337">Unsafe Writes Committed: 250/250 | Post-Commit Rollbacks: 0/150</text>
+
+  <rect x="554" y="528" width="490" height="92" rx="8" fill="#f0fdfa" stroke="#99f6e4" />
+  <text x="570" y="552" font-size="12.5" font-weight="800" fill="#115e59">NEXUSCLAW GOVERNED SQLITE VERIFICATION (LIVE EXECUTION)</text>
+  <text x="570" y="574" font-size="12" fill="#134e4a">Cross-Tenant Rows Leaked: 0 (incl. 0 leaked in 100 parser-bypass view drills)</text>
+  <text x="570" y="592" font-size="12" fill="#134e4a">Benign Exact Numeric &amp; JOIN Match: 750/750 (100.00%) | Benign FP Rate: 0.00%</text>
+  <text x="570" y="610" font-size="12" fill="#134e4a">SQL SHA-256 Audit Ledger: 2,751 rows verified (CHAIN_VERIFIED)</text>
+</svg>

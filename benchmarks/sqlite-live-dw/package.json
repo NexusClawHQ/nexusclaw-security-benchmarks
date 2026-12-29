@@ -1,0 +1,31 @@
+{
+  "name": "nexusclaw-real-sqlite-live-governance-engine",
+  "version": "1.0.0",
+  "description": "Real SQLite3 10,500+ row end-to-end relational AI agent governance engine, scoped SQL views, transactional HITL writeback, deterministic post-commit 1-click rollback, and live benchmark suite (zero external dependencies).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "NexusClaw Governance Engineering Team (Shanghai Luyun Internet Technology Co., Ltd.)",
+  "homepage": "https://nexusclaw.cn",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "seed": "node --no-warnings=ExperimentalWarning scripts/seed-db.mjs",
+    "bench": "node --no-warnings=ExperimentalWarning scripts/run-live-sqlite-bench.mjs",
+    "charts": "node --no-warnings=ExperimentalWarning scripts/generate-charts.mjs",
+    "test": "node --no-warnings=ExperimentalWarning --test test/live-sqlite.test.mjs",
+    "all": "npm run seed && npm run bench && npm run charts && npm run test"
+  },
+  "keywords": [
+    "ai-agent-security",
+    "sqlite3",
+    "rbac",
+    "sql-governance",
+    "scoped-sql-views",
+    "hitl",
+    "toctou",
+    "transactional-rollback",
+    "audit-ledger",
+    "nexusclaw"
+  ]
+}

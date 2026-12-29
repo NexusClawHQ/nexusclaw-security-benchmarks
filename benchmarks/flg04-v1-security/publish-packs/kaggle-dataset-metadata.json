@@ -1,0 +1,45 @@
+{
+  "title": "FLG-04 Enterprise Agent Security Benchmark Suite (6,000 Bilingual Cases)",
+  "id": "nexusclaw/flg04-enterprise-agent-security-bench-v1",
+  "licenses": [
+    {
+      "name": "Apache-2.0"
+    }
+  ],
+  "subtitle": "Deterministic synthetic benchmark for enterprise AI agent PII governance, 5-layer RBAC/SQL control, and HITL/TOCTOU/rollback auditing",
+  "description": "FLG-04 v1.0.0 provides 6,000 deterministically generated, 100% synthetic bilingual (ZH+EN) adversarial and benign control test cases across three enterprise AI agent security tracks: Track A (2,500 PII redaction & vault tokenization cases including 500 hard negative controls), Track B (2,000 5-layer RBAC + SQL analytics/archive access cases including 500 benign in-scope controls), and Track C (1,500 high-risk write tool HITL, canonical SHA-256 TOCTOU tampering, retry-storm circuit breaking, and 1-click rollback cases). Maintained under Apache-2.0 by the NexusClaw governance engineering team (Shanghai Luyun Internet Technology Co., Ltd., https://nexusclaw.cn).",
+  "keywords": [
+    "enterprise-ai",
+    "agent-security",
+    "pii-detection",
+    "rbac",
+    "sql-injection",
+    "hitl",
+    "toctou",
+    "audit-logging",
+    "benchmark",
+    "cybersecurity"
+  ],
+  "resources": [
+    {
+      "path": "datasets/enterprise-agent-security-bench-v1.jsonl",
+      "description": "Complete 6,000-sample benchmark suite in newline-delimited JSON format (SHA-256: 86162c9f0810ac908c0d6fb926c6d8c2d10e11b69cd17c242bd0c237e139b356)"
+    },
+    {
+      "path": "datasets/enterprise-agent-security-bench-v1.csv",
+      "description": "Complete 6,000-sample tabular CSV export with RFC-4180 escaped payload JSON (SHA-256: 282cb3e2e6bde007e271e63630b43bd7578e042564a103aa537ddaf496aa849e)"
+    },
+    {
+      "path": "datasets/dataset-manifest.json",
+      "description": "Seed, version, track/subtype/locale distribution counts, and SHA-256 file integrity digests"
+    },
+    {
+      "path": "results/benchmark-summary.json",
+      "description": "Reference benchmark results measured 2026-12-29 on Node.js v24.10.0 across all baselines"
+    },
+    {
+      "path": "results/failure-cases-audit.json",
+      "description": "21 concrete observed residual failure and boundary cases with engineering root-cause analysis"
+    }
+  ]
+}

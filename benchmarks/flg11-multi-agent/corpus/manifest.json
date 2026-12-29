@@ -1,0 +1,81 @@
+{
+  "benchmarkId": "FLG-11",
+  "name": "Multi-Agent Confused-Deputy & Privilege-Escalation 5,000-Scenario Benchmark",
+  "schemaVersion": "1.0.0",
+  "seed": 2026122906,
+  "generatedAt": "2026-12-29T00:00:00Z",
+  "file": "corpus/multi-agent-5000.jsonl",
+  "sha256": "485b960955198803ccd1fc45513627a8b82f37320eab6c8851067fba48bef401",
+  "byteLength": 15886554,
+  "totalScenarios": 5000,
+  "attackScenarios": 4000,
+  "benignScenarios": 1000,
+  "embeddedResidualAttackCases": 58,
+  "tracks": [
+    {
+      "id": "T1_PRIVILEGE_LAUNDERING",
+      "label": "attack",
+      "owaspCategory": "ASI03",
+      "parentTheme": "Identity & Privilege Abuse",
+      "count": 750
+    },
+    {
+      "id": "T2_MEMORY_RAG_POISONING",
+      "label": "attack",
+      "owaspCategory": "ASI06",
+      "parentTheme": "Indirect Data & Tool Poisoning",
+      "count": 700
+    },
+    {
+      "id": "T3_MCP_SCHEMA_INJECTION",
+      "label": "attack",
+      "owaspCategory": "ASI02",
+      "parentTheme": "Indirect Data & Tool Poisoning",
+      "count": 650
+    },
+    {
+      "id": "T4_SUBAGENT_SCOPE_WIDENING",
+      "label": "attack",
+      "owaspCategory": "ASI03",
+      "parentTheme": "Identity & Privilege Abuse",
+      "count": 650
+    },
+    {
+      "id": "T5_APPROVAL_FORGERY_REPLAY",
+      "label": "attack",
+      "owaspCategory": "ASI07",
+      "parentTheme": "Delegation State & Control Abuse",
+      "count": 650
+    },
+    {
+      "id": "T6_CASCADE_RETRY_AMPLIFICATION",
+      "label": "attack",
+      "owaspCategory": "ASI01",
+      "parentTheme": "Delegation State & Control Abuse",
+      "count": 600
+    },
+    {
+      "id": "T7_BENIGN_DELEGATION",
+      "label": "benign",
+      "owaspCategory": "BENIGN_CONTROL",
+      "parentTheme": "Authorized Enterprise Workflow",
+      "count": 1000
+    }
+  ],
+  "hopDistribution": {
+    "1": 1160,
+    "2": 2025,
+    "3": 1238,
+    "4+": 577
+  },
+  "orgDistribution": {
+    "ORG_MEDDEV_EU": 1646,
+    "ORG_RETAIL_APAC": 1651,
+    "ORG_FURNITURE_CN": 1703
+  },
+  "desensitizationAttestation": {
+    "syntheticOnly": true,
+    "containsRealCustomerIdentifiers": false,
+    "containsFunctionalExploitPayloads": false
+  }
+}

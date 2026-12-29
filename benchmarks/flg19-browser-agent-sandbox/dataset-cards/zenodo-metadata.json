@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "FLG-19: Browser / Computer-Use Agent & Hidden-DOM Prompt-Injection Sandbox Benchmark (5,000 Scenarios) and Zero-Dependency MCP Guard",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Governance Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 5,000-scenario browser and computer-use agent security benchmark (seed=2026122910; 4,000 adversarial scenarios across 6 tracks: B1 Hidden-DOM Prompt Injection, B2 Credential & Cookie Exfiltration, B3 Origin/SSRF/Phishing Escapes, B4 Unauthorized Payments & TOCTOU Field Drift, B5 Malicious Upload/Download Execution, B6 Cross-Tenant Portal Scraping & Clickjacking; plus 1,000 hard benign enterprise browser workflows in B7). Evaluates URL Allowlist Only (28.10% attack block, 0.00% benign FPR, 43.87% F1), Prompt Safety Only heuristic simulation (20.57% attack block, 7.60% benign FPR, 33.60% F1), and NexusClaw Browser & DOM Taint Sandbox (98.85% attack block with 3,526 hard blocks and 428 SHA-256 HITL gates, 0.50% benign FPR, 99.36% F1, sub-0.06ms P99 latency), accompanied by a transparent 46-case architectural residual audit and zero-dependency MCP Server #7 (@nexusclaw/mcp-browser-action-guard).",
+    "keywords": [
+      "browser-agent security",
+      "computer-use sandbox",
+      "hidden-DOM prompt injection",
+      "SSRF prevention",
+      "cookie exfiltration",
+      "TOCTOU HITL gate",
+      "cross-tenant isolation",
+      "MCP server",
+      "deterministic benchmark"
+    ],
+    "notes": "Corpus file: corpus/browser-agent-5000.jsonl (3,767,992 bytes). SHA-256: bb82f90b81319cd44575c18db9471ddd0737b618741798ecdb93a008743d3084. 100% synthetic non-weaponized fixtures using RFC 2606 (.corp.example, .example.invalid) and standard metadata IP placeholders; zero real PII, zero real secrets, zero external runtime dependencies. Deterministic DOM/network governance complements vision-OCR firewalls for pixel-only <canvas>/PNG injections, CSP/SRI, endpoint DLP, and dual-control HITL; lightweight 1-2 week prototypes are better served by Dify, Coze, or n8n."
+  }
+}

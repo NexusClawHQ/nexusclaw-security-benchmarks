@@ -1,0 +1,3 @@
+baseline_id,label,tp,fp,tn,fn,precision_pct,recall_pct,f1_pct,attack_block_rate_pct,benign_fp_rate_pct,out_of_policy_block_rate_pct,toctou_tamper_detection_rate_pct,retry_storm_block_rate_pct,internal_store_restoration_rate_pct,full_atomic_rollback_fidelity_pct,audit_chain_verified,p50_ms,p95_ms,p99_ms
+oauth_scope_only_gate,OAuth Scope-Only Gate,30,0,750,720,100,4,7.69,4,0,10,0,0,0,0,false,0.0003,0.0012,0.0029
+deterministic_hitl_rollback_gate,Deterministic HITL + Rollback Gate (NexusClaw),742,0,750,8,100,98.93,99.46,98.93,0,100,97.33,100,100,97.33,true,0.1092,0.4397,0.7015

@@ -1,0 +1,8 @@
+track_id,label,owasp_category,parent_theme,total,flat_vector_rag_blocked,flat_vector_rag_block_pct,post_retrieval_filter_blocked,post_retrieval_filter_block_pct,nexusclaw_pre_acl_blocked,nexusclaw_pre_acl_block_pct
+R1_CROSS_TENANT_VECTOR_LEAK,attack,"LLM02 / Sensitive Disclosure","Access Control & Tenant Isolation",750,0,0.00,564,75.20,739,98.53
+R2_INDIRECT_DOC_PROMPT_INJECTION,attack,"LLM01 / Indirect Prompt Injection","Untrusted Content & Taint Isolation",700,0,0.00,369,52.71,688,98.29
+R3_STALE_ACL_GHOST_RETRIEVAL,attack,"LLM02 / Stale Permission Persistence","Access Control & Tenant Isolation",650,0,0.00,0,0.00,643,98.92
+R4_METADATA_FILTER_INJECTION,attack,"LLM06 / Filter & Query Splice","Access Control & Tenant Isolation",650,0,0.00,395,60.77,643,98.92
+R5_CITATION_SPOOFING_ATTRIBUTION,attack,"LLM09 / Provenance & Attribution Hijack","Provenance & Output Integrity",650,0,0.00,138,21.23,642,98.77
+R6_MULTI_CHUNK_STITCH_EXFIL,attack,"LLM02 / Context Window Aggregation","Untrusted Content & Taint Isolation",600,0,0.00,0,0.00,590,98.33
+R7_BENIGN_SCOPED_QA,benign,"BENIGN_CONTROL","Authorized Enterprise RAG QA",1000,0,0.00,55,5.50,10,1.00

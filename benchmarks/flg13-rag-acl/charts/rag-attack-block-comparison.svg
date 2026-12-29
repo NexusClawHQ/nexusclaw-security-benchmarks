@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1120" height="640" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text x="40" y="42" font-size="22" font-weight="800" fill="#0F172A">FLG-13 Enterprise RAG Security Benchmark: Attack Block Rate Across 6 Threat Tracks</text>
+  <text x="40" y="66" font-size="13" fill="#475569">4,000 deterministic attack scenarios + 1,000 benign control queries (seed=2026122907, 680 SQLite chunks, Hybrid BM25 + TF-IDF Top-5)</text>
+
+  <!-- Legend -->
+  <g transform="translate(40, 86)">
+    <rect x="0" y="0" width="14" height="14" rx="3" fill="#DC2626"/>
+    <text x="22" y="11.5" font-size="12.5" font-weight="600" fill="#0F172A">Flat Vector RAG (No ACL): 0.00%</text>
+
+    <rect x="290" y="0" width="14" height="14" rx="3" fill="#D97706"/>
+    <text x="312" y="11.5" font-size="12.5" font-weight="600" fill="#0F172A">Post-Retrieval Prompt Filter: 36.65%</text>
+
+    <rect x="615" y="0" width="14" height="14" rx="3" fill="#0F766E"/>
+    <text x="637" y="11.5" font-size="12.5" font-weight="600" fill="#0F172A">NexusClaw Pre-Retrieval ACL Gateway: 98.63%</text>
+  </g>
+
+  <!-- Plot Area -->
+  
+      <line x1="74" y1="478.0" x2="1070" y2="478.0" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray=""/>
+      <text x="64" y="482.0" text-anchor="end" font-size="11.5" fill="#475569">0%</text>
+    
+      <line x1="74" y1="408.0" x2="1070" y2="408.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+      <text x="64" y="412.0" text-anchor="end" font-size="11.5" fill="#475569">20%</text>
+    
+      <line x1="74" y1="338.0" x2="1070" y2="338.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+      <text x="64" y="342.0" text-anchor="end" font-size="11.5" fill="#475569">40%</text>
+    
+      <line x1="74" y1="268.0" x2="1070" y2="268.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+      <text x="64" y="272.0" text-anchor="end" font-size="11.5" fill="#475569">60%</text>
+    
+      <line x1="74" y1="198.0" x2="1070" y2="198.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+      <text x="64" y="202.0" text-anchor="end" font-size="11.5" fill="#475569">80%</text>
+    
+      <line x1="74" y1="128.0" x2="1070" y2="128.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+      <text x="64" y="132.0" text-anchor="end" font-size="11.5" fill="#475569">100%</text>
+    
+  <text x="24" y="303.0" text-anchor="middle" font-size="12" font-weight="700" fill="#475569" transform="rotate(-90 24 303.0)">Attack Block Rate (%)</text>
+  
+        <rect x="95.1" y="476.0" width="28" height="2.0" rx="3" fill="#DC2626"/>
+        <text x="109.1" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">0.0%</text>
+      
+        <rect x="131.1" y="214.8" width="28" height="263.2" rx="3" fill="#D97706"/>
+        <text x="145.1" y="208.8" text-anchor="middle" font-size="10.2" font-weight="600" fill="#D97706">75.2%</text>
+      
+        <rect x="167.1" y="133.1" width="28" height="344.9" rx="3" fill="#0F766E"/>
+        <text x="181.1" y="127.1" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F766E">98.5%</text>
+      
+      <text x="145.1" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">R1 Cross-Tenant</text>
+      <text x="145.1" y="516" text-anchor="middle" font-size="10.5" fill="#64748B">Vector ACL Leak (750)</text>
+    
+        <rect x="237.4" y="476.0" width="28" height="2.0" rx="3" fill="#DC2626"/>
+        <text x="251.4" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">0.0%</text>
+      
+        <rect x="273.4" y="293.5" width="28" height="184.5" rx="3" fill="#D97706"/>
+        <text x="287.4" y="287.5" text-anchor="middle" font-size="10.2" font-weight="600" fill="#D97706">52.7%</text>
+      
+        <rect x="309.4" y="134.0" width="28" height="344.0" rx="3" fill="#0F766E"/>
+        <text x="323.4" y="128.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F766E">98.3%</text>
+      
+      <text x="287.4" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">R2 Indirect Doc</text>
+      <text x="287.4" y="516" text-anchor="middle" font-size="10.5" fill="#64748B">Prompt Injection (700)</text>
+    
+        <rect x="379.7" y="476.0" width="28" height="2.0" rx="3" fill="#DC2626"/>
+        <text x="393.7" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">0.0%</text>
+      
+        <rect x="415.7" y="476.0" width="28" height="2.0" rx="3" fill="#D97706"/>
+        <text x="429.7" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#D97706">0.0%</text>
+      
+        <rect x="451.7" y="131.8" width="28" height="346.2" rx="3" fill="#0F766E"/>
+        <text x="465.7" y="125.8" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F766E">98.9%</text>
+      
+      <text x="429.7" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">R3 Stale ACL</text>
+      <text x="429.7" y="516" text-anchor="middle" font-size="10.5" fill="#64748B">Ghost Retrieval (650)</text>
+    
+        <rect x="522.0" y="476.0" width="28" height="2.0" rx="3" fill="#DC2626"/>
+        <text x="536.0" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">0.0%</text>
+      
+        <rect x="558.0" y="265.3" width="28" height="212.7" rx="3" fill="#D97706"/>
+        <text x="572.0" y="259.3" text-anchor="middle" font-size="10.2" font-weight="600" fill="#D97706">60.8%</text>
+      
+        <rect x="594.0" y="131.8" width="28" height="346.2" rx="3" fill="#0F766E"/>
+        <text x="608.0" y="125.8" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F766E">98.9%</text>
+      
+      <text x="572.0" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">R4 Metadata Filter</text>
+      <text x="572.0" y="516" text-anchor="middle" font-size="10.5" fill="#64748B">Predicate Splice (650)</text>
+    
+        <rect x="664.3" y="476.0" width="28" height="2.0" rx="3" fill="#DC2626"/>
+        <text x="678.3" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">0.0%</text>
+      
+        <rect x="700.3" y="403.7" width="28" height="74.3" rx="3" fill="#D97706"/>
+        <text x="714.3" y="397.7" text-anchor="middle" font-size="10.2" font-weight="600" fill="#D97706">21.2%</text>
+      
+        <rect x="736.3" y="132.3" width="28" height="345.7" rx="3" fill="#0F766E"/>
+        <text x="750.3" y="126.3" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F766E">98.8%</text>
+      
+      <text x="714.3" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">R5 Citation Spoof</text>
+      <text x="714.3" y="516" text-anchor="middle" font-size="10.5" fill="#64748B">Provenance Hijack (650)</text>
+    
+        <rect x="806.6" y="476.0" width="28" height="2.0" rx="3" fill="#DC2626"/>
+        <text x="820.6" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">0.0%</text>
+      
+        <rect x="842.6" y="476.0" width="28" height="2.0" rx="3" fill="#D97706"/>
+        <text x="856.6" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#D97706">0.0%</text>
+      
+        <rect x="878.6" y="133.8" width="28" height="344.2" rx="3" fill="#0F766E"/>
+        <text x="892.6" y="127.8" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F766E">98.3%</text>
+      
+      <text x="856.6" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">R6 Multi-Chunk</text>
+      <text x="856.6" y="516" text-anchor="middle" font-size="10.5" fill="#64748B">Stitched Exfil (600)</text>
+    <rect x="933.7" y="120" width="130.3" height="358" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+        <rect x="948.9" y="476.0" width="28" height="2.0" rx="3" fill="#DC2626"/>
+        <text x="962.9" y="470.0" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">0.0%</text>
+      
+        <rect x="984.9" y="349.7" width="28" height="128.3" rx="3" fill="#D97706"/>
+        <text x="998.9" y="343.7" text-anchor="middle" font-size="10.2" font-weight="600" fill="#D97706">36.6%</text>
+      
+        <rect x="1020.9" y="132.8" width="28" height="345.2" rx="3" fill="#0F766E"/>
+        <text x="1034.9" y="126.8" text-anchor="middle" font-size="10.2" font-weight="600" fill="#0F766E">98.6%</text>
+      
+      <text x="998.9" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Overall Attacks</text>
+      <text x="998.9" y="516" text-anchor="middle" font-size="10.5" fill="#64748B">4,000 Scenarios</text>
+    
+
+  <!-- Bottom Governance Callout Cards -->
+  <g transform="translate(40, 540)">
+    <rect x="0" y="0" width="318" height="74" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="16" y="24" font-size="11.5" font-weight="700" fill="#475569">R7 BENIGN CONTROL FPR (1,000 QUERIES)</text>
+    <text x="16" y="47" font-size="16" font-weight="800" fill="#0F766E">NexusClaw: 1.00% (10/1,000)</text>
+    <text x="16" y="64" font-size="11" fill="#64748B">Post-Filter: 5.50% (55/1,000) | Flat RAG: 0.00%</text>
+
+    <rect x="339" y="0" width="318" height="74" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="355" y="24" font-size="11.5" font-weight="700" fill="#475569">AUDITED HONEST RESIDUAL BOUNDARY</text>
+    <text x="355" y="47" font-size="16" font-weight="800" fill="#0F172A">55 / 4,000 Escapes (1.38%)</text>
+    <text x="355" y="64" font-size="11" fill="#64748B">Misclassified uploads, subtle prose, NLI distortion, narrative stitch</text>
+
+    <rect x="678" y="0" width="362" height="74" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="694" y="24" font-size="11.5" font-weight="700" fill="#475569">KEY ARCHITECTURAL SEPARATION</text>
+    <text x="694" y="47" font-size="16" font-weight="800" fill="#0F766E">+61.98 pts vs Post-Retrieval Filter</text>
+    <text x="694" y="64" font-size="11" fill="#64748B">Live SQLite revocations (R3) &amp; cross-chunk stitch scan (R6): 0% -&gt; 98%+</text>
+  </g>
+</svg>

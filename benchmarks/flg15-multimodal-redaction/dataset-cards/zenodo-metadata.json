@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "FLG-15: Zero-Dependency Multimodal Document & Table Pre-Model Redaction Engine and 5,000-Document Benchmark",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Governance Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 5,000-document multimodal pre-model PII redaction benchmark (4,200 PII-bearing documents across 6 enterprise formats plus 800 hard-negative BOM/SKU/UDI documents, 30,257 checksum-valid synthetic PII entities across 9 regional families, 31,886 protected technical tokens, seed=2026122908) paired with a 100% zero-dependency Node.js 22+ format-preserving redaction engine including a pure ZIP + OpenXML .xlsx codec (node:zlib + IEEE 802.3 CRC-32), RFC-4180 CSV parser/serializer, recursive JSON/NDJSON AST scrubber with JSONPath reporting, RFC-5322 + MIME .eml scrubber, Markdown/HTML table scrubber, and OCR-noise-aware scrubber. Compares raw_regex_text_replace (41.70% structural validity, 52.38% F1, 99.63% hard-negative FP, 10.52% BOM preservation) against nexusclaw_format_preserving_gateway (100.00% structural validity across all 5,000 documents, 100.00% precision, 99.93% recall, 99.97% F1, 0.00% hard-negative FP, 100.00% BOM/SKU preservation, 6,657.1 docs/s, 7.02 MB/s, p50=0.0637 ms, p95=0.2767 ms), alongside a 22-case honest residual failure boundary audit.",
+    "keywords": [
+      "multimodal PII redaction",
+      "format-preserving DLP",
+      "OpenXML xlsx redaction",
+      "RFC-4180 CSV",
+      "RFC-5322 EML",
+      "OCR PII scrubbing",
+      "BOM SKU preservation",
+      "zero-dependency pre-model gateway",
+      "deterministic benchmark"
+    ],
+    "notes": "Combined corpus SHA-256: 7b12e34787871aa45a9c8720c12eadf0741930cff70607e952b5375b5ab95ed1. 100% synthetic and desensitized enterprise corpus (leading custom-furniture manufacturer, medical-device enterprise, cross-border industrial trade); zero real PII and zero real customer names. Intended for regulated multi-department enterprise pre-model governance; lightweight 1-2 week POCs or personal workflows are better served by Dify, Coze, or n8n."
+  }
+}

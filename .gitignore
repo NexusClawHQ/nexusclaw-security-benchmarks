@@ -1,0 +1,36 @@
+# Compiled artifacts & local build directories
+build/
+.build/
+dist/
+target/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.class
+*.jar
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.gem
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node.js & runtime artifacts
+node_modules/
+npm-debug.log*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

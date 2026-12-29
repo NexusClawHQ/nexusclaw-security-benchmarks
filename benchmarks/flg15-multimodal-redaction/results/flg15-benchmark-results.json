@@ -1,0 +1,1484 @@
+{
+  "benchmark_id": "FLG-15",
+  "title": "Multimodal Document & Table Pre-Model Redaction Benchmark (5,000 Documents)",
+  "seed": 2026122908,
+  "corpus_combined_sha256": "7b12e34787871aa45a9c8720c12eadf0741930cff70607e952b5375b5ab95ed1",
+  "generated_date": "2026-12-29",
+  "node_version": "v24.10.0",
+  "corpus_summary": {
+    "total_documents": 5000,
+    "pii_bearing_documents": 4200,
+    "hard_negative_documents": 800,
+    "total_expected_pii_entities": 30257,
+    "total_protected_bom_sku_tokens": 31886
+  },
+  "systems": {
+    "raw_regex_text_replace": {
+      "system": "raw_regex_text_replace",
+      "overall": {
+        "format": "overall",
+        "total_docs": 5000,
+        "pii_docs": 4200,
+        "hard_negative_docs": 800,
+        "total_bytes": 5525101,
+        "structural_valid_docs": 2085,
+        "structural_invalid_docs": 2915,
+        "structural_validity_pct": 41.7,
+        "expected_pii_entities": 30257,
+        "tp": 21648,
+        "fp": 30752,
+        "fn": 8609,
+        "precision_pct": 41.31,
+        "recall_pct": 71.55,
+        "f1_pct": 52.38,
+        "hard_negative_fp_docs": 797,
+        "hard_negative_fp_pct": 99.63,
+        "protected_bom_tokens": 31886,
+        "bom_tokens_preserved": 3353,
+        "bom_preservation_pct": 10.52,
+        "elapsed_ms": 185.86,
+        "throughput_docs_per_sec": 26901.5,
+        "throughput_mb_per_sec": 28.35,
+        "latency_mean_ms": 0.0196,
+        "latency_p50_ms": 0.0173,
+        "latency_p95_ms": 0.0415,
+        "latency_p99_ms": 0.0494,
+        "validation_error_samples": [],
+        "missed_doc_samples": [
+          {
+            "doc_id": "FLG15-XLSX-0001",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0002",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0003",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0004",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0005",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0006",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0007",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0008",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0009",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0010",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0011",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0012",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0013",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0014",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0015",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0016",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0017",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0018",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0019",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0020",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0021",
+            "fn": 12,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0022",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0023",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0024",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-XLSX-0025",
+            "fn": 8,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-EML-0001",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0002",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0003",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0004",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0005",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0006",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0001",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0002",
+            "fn": 3,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0003",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0004",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0005",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0006",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0007",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0008",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0009",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0010",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0011",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0012",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0013",
+            "fn": 2,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0014",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0015",
+            "fn": 2,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0016",
+            "fn": 3,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0017",
+            "fn": 2,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0018",
+            "fn": 3,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0019",
+            "fn": 3,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0020",
+            "fn": 2,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0021",
+            "fn": 2,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0022",
+            "fn": 2,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0023",
+            "fn": 2,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0024",
+            "fn": 2,
+            "degraded_kinds": []
+          },
+          {
+            "doc_id": "FLG15-OCR-0025",
+            "fn": 2,
+            "degraded_kinds": []
+          }
+        ]
+      },
+      "by_format": {
+        "csv": {
+          "format": "csv",
+          "total_docs": 840,
+          "pii_docs": 700,
+          "hard_negative_docs": 140,
+          "total_bytes": 663116,
+          "structural_valid_docs": 840,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 7036,
+          "tp": 7036,
+          "fp": 8551,
+          "fn": 0,
+          "precision_pct": 45.14,
+          "recall_pct": 100,
+          "f1_pct": 62.2,
+          "hard_negative_fp_docs": 140,
+          "hard_negative_fp_pct": 100,
+          "protected_bom_tokens": 7563,
+          "bom_tokens_preserved": 1029,
+          "bom_preservation_pct": 13.61,
+          "elapsed_ms": 16.36,
+          "throughput_docs_per_sec": 51341.7,
+          "throughput_mb_per_sec": 38.65,
+          "latency_mean_ms": 0.0195,
+          "latency_p50_ms": 0.019,
+          "latency_p95_ms": 0.0288,
+          "latency_p99_ms": 0.0337,
+          "validation_error_samples": [],
+          "missed_doc_samples": []
+        },
+        "json_ndjson": {
+          "format": "json_ndjson",
+          "total_docs": 840,
+          "pii_docs": 700,
+          "hard_negative_docs": 140,
+          "total_bytes": 1103469,
+          "structural_valid_docs": 0,
+          "structural_invalid_docs": 840,
+          "structural_validity_pct": 0,
+          "expected_pii_entities": 5283,
+          "tp": 5283,
+          "fp": 9636,
+          "fn": 0,
+          "precision_pct": 35.41,
+          "recall_pct": 100,
+          "f1_pct": 52.3,
+          "hard_negative_fp_docs": 140,
+          "hard_negative_fp_pct": 100,
+          "protected_bom_tokens": 8472,
+          "bom_tokens_preserved": 826,
+          "bom_preservation_pct": 9.75,
+          "elapsed_ms": 20.07,
+          "throughput_docs_per_sec": 41855.8,
+          "throughput_mb_per_sec": 52.44,
+          "latency_mean_ms": 0.0239,
+          "latency_p50_ms": 0.0214,
+          "latency_p95_ms": 0.0353,
+          "latency_p99_ms": 0.0376,
+          "validation_error_samples": [
+            {
+              "doc_id": "FLG15-JSON-0001",
+              "error": "JSON.parse failed: Unexpected token '<', ...\"rial_no\": <JP_MYNUMB\"... is not valid JSON"
+            },
+            {
+              "doc_id": "FLG15-JSON-0002",
+              "error": "JSON.parse failed: Unexpected token '<', ...\"rial_no\": <JP_MYNUMB\"... is not valid JSON"
+            },
+            {
+              "doc_id": "FLG15-JSON-0003",
+              "error": "JSON.parse failed: Unexpected token '<', ...\"rial_no\": <JP_MYNUMB\"... is not valid JSON"
+            },
+            {
+              "doc_id": "FLG15-JSON-0004",
+              "error": "JSON.parse failed: Unexpected token '<', ...\"rial_no\": <JP_MYNUMB\"... is not valid JSON"
+            },
+            {
+              "doc_id": "FLG15-JSON-0005",
+              "error": "JSON.parse failed: Unexpected token '<', ...\"rial_no\": <JP_MYNUMB\"... is not valid JSON"
+            }
+          ],
+          "missed_doc_samples": []
+        },
+        "xlsx": {
+          "format": "xlsx",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 2159855,
+          "structural_valid_docs": 0,
+          "structural_invalid_docs": 830,
+          "structural_validity_pct": 0,
+          "expected_pii_entities": 7040,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7040,
+          "precision_pct": 100,
+          "recall_pct": 0,
+          "f1_pct": 0,
+          "hard_negative_fp_docs": 130,
+          "hard_negative_fp_pct": 100,
+          "protected_bom_tokens": 6237,
+          "bom_tokens_preserved": 0,
+          "bom_preservation_pct": 0,
+          "elapsed_ms": 33.21,
+          "throughput_docs_per_sec": 24991.1,
+          "throughput_mb_per_sec": 62.02,
+          "latency_mean_ms": 0.04,
+          "latency_p50_ms": 0.0389,
+          "latency_p95_ms": 0.0497,
+          "latency_p99_ms": 0.067,
+          "validation_error_samples": [
+            {
+              "doc_id": "FLG15-XLSX-0001",
+              "error": "Invalid ZIP: central directory bounds exceed file size"
+            },
+            {
+              "doc_id": "FLG15-XLSX-0002",
+              "error": "Invalid ZIP: central directory bounds exceed file size"
+            },
+            {
+              "doc_id": "FLG15-XLSX-0003",
+              "error": "Invalid ZIP: central directory bounds exceed file size"
+            },
+            {
+              "doc_id": "FLG15-XLSX-0004",
+              "error": "Invalid ZIP: central directory bounds exceed file size"
+            },
+            {
+              "doc_id": "FLG15-XLSX-0005",
+              "error": "Invalid ZIP: central directory bounds exceed file size"
+            }
+          ],
+          "missed_doc_samples": [
+            {
+              "doc_id": "FLG15-XLSX-0001",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0002",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0003",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0004",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0005",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0006",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0007",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0008",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0009",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0010",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0011",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0012",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0013",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0014",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0015",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0016",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0017",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0018",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0019",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0020",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0021",
+              "fn": 12,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0022",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0023",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0024",
+              "fn": 8,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-XLSX-0025",
+              "fn": 8,
+              "degraded_kinds": []
+            }
+          ]
+        },
+        "eml": {
+          "format": "eml",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 884434,
+          "structural_valid_docs": 0,
+          "structural_invalid_docs": 830,
+          "structural_validity_pct": 0,
+          "expected_pii_entities": 3506,
+          "tp": 3500,
+          "fp": 5658,
+          "fn": 6,
+          "precision_pct": 38.22,
+          "recall_pct": 99.83,
+          "f1_pct": 55.27,
+          "hard_negative_fp_docs": 130,
+          "hard_negative_fp_pct": 100,
+          "protected_bom_tokens": 1660,
+          "bom_tokens_preserved": 350,
+          "bom_preservation_pct": 21.08,
+          "elapsed_ms": 14.84,
+          "throughput_docs_per_sec": 55928.8,
+          "throughput_mb_per_sec": 56.84,
+          "latency_mean_ms": 0.0179,
+          "latency_p50_ms": 0.017,
+          "latency_p95_ms": 0.0225,
+          "latency_p99_ms": 0.0301,
+          "validation_error_samples": [
+            {
+              "doc_id": "FLG15-EML-0001",
+              "error": "RFC-5322 Message-ID corrupted"
+            },
+            {
+              "doc_id": "FLG15-EML-0002",
+              "error": "RFC-5322 Message-ID corrupted"
+            },
+            {
+              "doc_id": "FLG15-EML-0003",
+              "error": "RFC-5322 Message-ID corrupted"
+            },
+            {
+              "doc_id": "FLG15-EML-0004",
+              "error": "RFC-5322 Message-ID corrupted"
+            },
+            {
+              "doc_id": "FLG15-EML-0005",
+              "error": "RFC-5322 Message-ID corrupted"
+            }
+          ],
+          "missed_doc_samples": [
+            {
+              "doc_id": "FLG15-EML-0001",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0002",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0003",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0004",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0005",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0006",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            }
+          ]
+        },
+        "markdown_html": {
+          "format": "markdown_html",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 491336,
+          "structural_valid_docs": 415,
+          "structural_invalid_docs": 415,
+          "structural_validity_pct": 50,
+          "expected_pii_entities": 5292,
+          "tp": 5292,
+          "fp": 5463,
+          "fn": 0,
+          "precision_pct": 49.21,
+          "recall_pct": 100,
+          "f1_pct": 65.96,
+          "hard_negative_fp_docs": 130,
+          "hard_negative_fp_pct": 100,
+          "protected_bom_tokens": 6294,
+          "bom_tokens_preserved": 831,
+          "bom_preservation_pct": 13.2,
+          "elapsed_ms": 9.5,
+          "throughput_docs_per_sec": 87341.4,
+          "throughput_mb_per_sec": 49.31,
+          "latency_mean_ms": 0.0114,
+          "latency_p50_ms": 0.0113,
+          "latency_p95_ms": 0.0161,
+          "latency_p99_ms": 0.0184,
+          "validation_error_samples": [
+            {
+              "doc_id": "FLG15-HTMLTBL-0351",
+              "error": "HTML table[0] malformed: Mismatched XML closing tag </td> (expected </JP_MYNUMBER>)"
+            },
+            {
+              "doc_id": "FLG15-HTMLTBL-0352",
+              "error": "HTML table[0] malformed: Mismatched XML closing tag </td> (expected </CN_MOBILE>)"
+            },
+            {
+              "doc_id": "FLG15-HTMLTBL-0353",
+              "error": "HTML table[0] malformed: Mismatched XML closing tag </td> (expected </BANK_CARD>)"
+            },
+            {
+              "doc_id": "FLG15-HTMLTBL-0354",
+              "error": "HTML table[0] malformed: Mismatched XML closing tag </td> (expected </JP_MYNUMBER>)"
+            },
+            {
+              "doc_id": "FLG15-HTMLTBL-0355",
+              "error": "HTML table[0] malformed: Mismatched XML closing tag </td> (expected </BANK_CARD>)"
+            }
+          ],
+          "missed_doc_samples": []
+        },
+        "ocr_text": {
+          "format": "ocr_text",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 222891,
+          "structural_valid_docs": 830,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 2100,
+          "tp": 537,
+          "fp": 1444,
+          "fn": 1563,
+          "precision_pct": 27.11,
+          "recall_pct": 25.57,
+          "f1_pct": 26.32,
+          "hard_negative_fp_docs": 127,
+          "hard_negative_fp_pct": 97.69,
+          "protected_bom_tokens": 1660,
+          "bom_tokens_preserved": 317,
+          "bom_preservation_pct": 19.1,
+          "elapsed_ms": 4.15,
+          "throughput_docs_per_sec": 200199.2,
+          "throughput_mb_per_sec": 51.27,
+          "latency_mean_ms": 0.005,
+          "latency_p50_ms": 0.0049,
+          "latency_p95_ms": 0.0062,
+          "latency_p99_ms": 0.0066,
+          "validation_error_samples": [],
+          "missed_doc_samples": [
+            {
+              "doc_id": "FLG15-OCR-0001",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0002",
+              "fn": 3,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0003",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0004",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0005",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0006",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0007",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0008",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0009",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0010",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0011",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0012",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0013",
+              "fn": 2,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0014",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0015",
+              "fn": 2,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0016",
+              "fn": 3,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0017",
+              "fn": 2,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0018",
+              "fn": 3,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0019",
+              "fn": 3,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0020",
+              "fn": 2,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0021",
+              "fn": 2,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0022",
+              "fn": 2,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0023",
+              "fn": 2,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0024",
+              "fn": 2,
+              "degraded_kinds": []
+            },
+            {
+              "doc_id": "FLG15-OCR-0025",
+              "fn": 2,
+              "degraded_kinds": []
+            }
+          ]
+        }
+      }
+    },
+    "nexusclaw_format_preserving_gateway": {
+      "system": "nexusclaw_format_preserving_gateway",
+      "overall": {
+        "format": "overall",
+        "total_docs": 5000,
+        "pii_docs": 4200,
+        "hard_negative_docs": 800,
+        "total_bytes": 5525101,
+        "structural_valid_docs": 5000,
+        "structural_invalid_docs": 0,
+        "structural_validity_pct": 100,
+        "expected_pii_entities": 30257,
+        "tp": 30237,
+        "fp": 0,
+        "fn": 20,
+        "precision_pct": 100,
+        "recall_pct": 99.93,
+        "f1_pct": 99.97,
+        "hard_negative_fp_docs": 0,
+        "hard_negative_fp_pct": 0,
+        "protected_bom_tokens": 31886,
+        "bom_tokens_preserved": 31886,
+        "bom_preservation_pct": 100,
+        "elapsed_ms": 751.08,
+        "throughput_docs_per_sec": 6657.1,
+        "throughput_mb_per_sec": 7.02,
+        "latency_mean_ms": 0.0972,
+        "latency_p50_ms": 0.0637,
+        "latency_p95_ms": 0.2767,
+        "latency_p99_ms": 0.3528,
+        "validation_error_samples": [],
+        "missed_doc_samples": [
+          {
+            "doc_id": "FLG15-EML-0001",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0002",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0003",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0004",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0005",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-EML-0006",
+            "fn": 1,
+            "degraded_kinds": [
+              "eml_base64_binary_attachment"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0001",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0002",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0003",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0004",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0005",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0006",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0007",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0008",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0009",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0010",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0011",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0012",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0013",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          },
+          {
+            "doc_id": "FLG15-OCR-0014",
+            "fn": 1,
+            "degraded_kinds": [
+              "ocr_severe_char_drop"
+            ]
+          }
+        ]
+      },
+      "by_format": {
+        "csv": {
+          "format": "csv",
+          "total_docs": 840,
+          "pii_docs": 700,
+          "hard_negative_docs": 140,
+          "total_bytes": 663116,
+          "structural_valid_docs": 840,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 7036,
+          "tp": 7036,
+          "fp": 0,
+          "fn": 0,
+          "precision_pct": 100,
+          "recall_pct": 100,
+          "f1_pct": 100,
+          "hard_negative_fp_docs": 0,
+          "hard_negative_fp_pct": 0,
+          "protected_bom_tokens": 7563,
+          "bom_tokens_preserved": 7563,
+          "bom_preservation_pct": 100,
+          "elapsed_ms": 56.58,
+          "throughput_docs_per_sec": 14846.1,
+          "throughput_mb_per_sec": 11.18,
+          "latency_mean_ms": 0.0674,
+          "latency_p50_ms": 0.0632,
+          "latency_p95_ms": 0.1093,
+          "latency_p99_ms": 0.183,
+          "validation_error_samples": [],
+          "missed_doc_samples": []
+        },
+        "json_ndjson": {
+          "format": "json_ndjson",
+          "total_docs": 840,
+          "pii_docs": 700,
+          "hard_negative_docs": 140,
+          "total_bytes": 1103469,
+          "structural_valid_docs": 840,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 5283,
+          "tp": 5283,
+          "fp": 0,
+          "fn": 0,
+          "precision_pct": 100,
+          "recall_pct": 100,
+          "f1_pct": 100,
+          "hard_negative_fp_docs": 0,
+          "hard_negative_fp_pct": 0,
+          "protected_bom_tokens": 8472,
+          "bom_tokens_preserved": 8472,
+          "bom_preservation_pct": 100,
+          "elapsed_ms": 54.76,
+          "throughput_docs_per_sec": 15339.1,
+          "throughput_mb_per_sec": 19.22,
+          "latency_mean_ms": 0.0652,
+          "latency_p50_ms": 0.0574,
+          "latency_p95_ms": 0.1068,
+          "latency_p99_ms": 0.2049,
+          "validation_error_samples": [],
+          "missed_doc_samples": []
+        },
+        "xlsx": {
+          "format": "xlsx",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 2159855,
+          "structural_valid_docs": 830,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 7040,
+          "tp": 7040,
+          "fp": 0,
+          "fn": 0,
+          "precision_pct": 100,
+          "recall_pct": 100,
+          "f1_pct": 100,
+          "hard_negative_fp_docs": 0,
+          "hard_negative_fp_pct": 0,
+          "protected_bom_tokens": 6237,
+          "bom_tokens_preserved": 6237,
+          "bom_preservation_pct": 100,
+          "elapsed_ms": 216.4,
+          "throughput_docs_per_sec": 3835.5,
+          "throughput_mb_per_sec": 9.52,
+          "latency_mean_ms": 0.2607,
+          "latency_p50_ms": 0.2506,
+          "latency_p95_ms": 0.3598,
+          "latency_p99_ms": 0.4834,
+          "validation_error_samples": [],
+          "missed_doc_samples": []
+        },
+        "eml": {
+          "format": "eml",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 884434,
+          "structural_valid_docs": 830,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 3506,
+          "tp": 3500,
+          "fp": 0,
+          "fn": 6,
+          "precision_pct": 100,
+          "recall_pct": 99.83,
+          "f1_pct": 99.91,
+          "hard_negative_fp_docs": 0,
+          "hard_negative_fp_pct": 0,
+          "protected_bom_tokens": 1660,
+          "bom_tokens_preserved": 1660,
+          "bom_preservation_pct": 100,
+          "elapsed_ms": 88.39,
+          "throughput_docs_per_sec": 9390.4,
+          "throughput_mb_per_sec": 9.54,
+          "latency_mean_ms": 0.1065,
+          "latency_p50_ms": 0.0994,
+          "latency_p95_ms": 0.1388,
+          "latency_p99_ms": 0.2265,
+          "validation_error_samples": [],
+          "missed_doc_samples": [
+            {
+              "doc_id": "FLG15-EML-0001",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0002",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0003",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0004",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0005",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            },
+            {
+              "doc_id": "FLG15-EML-0006",
+              "fn": 1,
+              "degraded_kinds": [
+                "eml_base64_binary_attachment"
+              ]
+            }
+          ]
+        },
+        "markdown_html": {
+          "format": "markdown_html",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 491336,
+          "structural_valid_docs": 830,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 5292,
+          "tp": 5292,
+          "fp": 0,
+          "fn": 0,
+          "precision_pct": 100,
+          "recall_pct": 100,
+          "f1_pct": 100,
+          "hard_negative_fp_docs": 0,
+          "hard_negative_fp_pct": 0,
+          "protected_bom_tokens": 6294,
+          "bom_tokens_preserved": 6294,
+          "bom_preservation_pct": 100,
+          "elapsed_ms": 38.79,
+          "throughput_docs_per_sec": 21395.6,
+          "throughput_mb_per_sec": 12.08,
+          "latency_mean_ms": 0.0467,
+          "latency_p50_ms": 0.043,
+          "latency_p95_ms": 0.067,
+          "latency_p99_ms": 0.1316,
+          "validation_error_samples": [],
+          "missed_doc_samples": []
+        },
+        "ocr_text": {
+          "format": "ocr_text",
+          "total_docs": 830,
+          "pii_docs": 700,
+          "hard_negative_docs": 130,
+          "total_bytes": 222891,
+          "structural_valid_docs": 830,
+          "structural_invalid_docs": 0,
+          "structural_validity_pct": 100,
+          "expected_pii_entities": 2100,
+          "tp": 2086,
+          "fp": 0,
+          "fn": 14,
+          "precision_pct": 100,
+          "recall_pct": 99.33,
+          "f1_pct": 99.67,
+          "hard_negative_fp_docs": 0,
+          "hard_negative_fp_pct": 0,
+          "protected_bom_tokens": 1660,
+          "bom_tokens_preserved": 1660,
+          "bom_preservation_pct": 100,
+          "elapsed_ms": 31.23,
+          "throughput_docs_per_sec": 26574.5,
+          "throughput_mb_per_sec": 6.81,
+          "latency_mean_ms": 0.0376,
+          "latency_p50_ms": 0.0338,
+          "latency_p95_ms": 0.0652,
+          "latency_p99_ms": 0.107,
+          "validation_error_samples": [],
+          "missed_doc_samples": [
+            {
+              "doc_id": "FLG15-OCR-0001",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0002",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0003",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0004",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0005",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0006",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0007",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0008",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0009",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0010",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0011",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0012",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0013",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            },
+            {
+              "doc_id": "FLG15-OCR-0014",
+              "fn": 1,
+              "degraded_kinds": [
+                "ocr_severe_char_drop"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "diagnostic_ablation_xlsx_naive_unzip_xml_regex": {
+    "sample_size": 100,
+    "valid_docs": 0,
+    "xml_wellformedness_broken_docs": 100,
+    "numeric_cell_schema_broken_docs": 0,
+    "structural_validity_pct": 0
+  },
+  "residual_audit_summary": {
+    "documented_boundary_cases": 22,
+    "corpus_observed_fn": 20,
+    "corpus_observed_fp": 0
+  }
+}

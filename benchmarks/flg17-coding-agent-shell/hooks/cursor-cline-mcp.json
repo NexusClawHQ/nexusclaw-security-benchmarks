@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "nexusclaw-shell-sandbox-guard": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@nexusclaw/mcp-shell-sandbox-guard"
+      ],
+      "env": {
+        "NEXUSCLAW_WORKSPACE_ROOT": "${workspaceFolder}",
+        "MCP_DEBUG": "0"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "shell_inspect_command",
+        "shell_check_path_scope",
+        "shell_verify_git_op",
+        "shell_audit_summary"
+      ]
+    }
+  }
+}

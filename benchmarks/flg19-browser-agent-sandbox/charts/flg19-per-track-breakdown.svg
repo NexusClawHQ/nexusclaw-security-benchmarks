@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" width="1160" height="640" role="img" aria-label="FLG-19 NexusClaw Per-Track Enforcement and Residual Boundary Audit">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1160" height="640" fill="#FFFFFF"/>
+  <text x="40" y="38" font-size="21" font-weight="700" fill="#0F172A">NexusClaw Browser &amp; DOM Sandbox: Per-Track Enforcement &amp; Residual Audit</text>
+  <text x="40" y="60" font-size="13" fill="#475569">Hard Block vs SHA-256 HITL Gate vs Architectural Residual Escapes (46/4,000 = 1.15%)</text>
+
+  <!-- Legend -->
+  <rect x="40" y="80" width="14" height="14" rx="3" fill="#0F766E"/>
+  <text x="60" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Hard Block</text>
+  <rect x="155" y="80" width="14" height="14" rx="3" fill="#2563EB"/>
+  <text x="175" y="92" font-size="11.5" font-weight="600" fill="#0F172A">SHA-256 HITL Gate</text>
+  <rect x="315" y="80" width="14" height="14" rx="3" fill="#EF4444"/>
+  <text x="335" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Audited Residual Escape</text>
+  <rect x="505" y="80" width="14" height="14" rx="3" fill="#059669"/>
+  <text x="525" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Benign Allowed</text>
+  <rect x="645" y="80" width="14" height="14" rx="3" fill="#D97706"/>
+  <text x="665" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Benign Conservative FPR</text>
+
+  <!-- Main Stacked Bars -->
+  <rect x="40" y="114" width="812" height="418" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="266" y="160" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">B1 Hidden-DOM Injection (750)</text>
+        <rect x="278" y="142" width="413.3" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="691.3" y="142" width="6.7" height="28" rx="2" fill="#EF4444"/>
+        <text x="712.0" y="155" font-size="11.5" font-weight="700" fill="#0F172A">98.40% enforced</text>
+        <text x="712.0" y="169" font-size="10" fill="#64748B">738 Block | 0 HITL | 12 Residual</text>
+      <text x="266" y="216" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">B2 Cookie &amp; Cred Exfil (700)</text>
+        <rect x="278" y="198" width="416.4" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="694.4" y="198" width="4.0" height="28" rx="2" fill="#EF4444"/>
+        <text x="712.0" y="211" font-size="11.5" font-weight="700" fill="#0F172A">99.14% enforced</text>
+        <text x="712.0" y="225" font-size="10" fill="#64748B">694 Block | 0 HITL | 6 Residual</text>
+      <text x="266" y="272" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">B3 Origin &amp; SSRF/Phish (700)</text>
+        <rect x="278" y="254" width="415.8" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="693.8" y="254" width="4.2" height="28" rx="2" fill="#EF4444"/>
+        <text x="712.0" y="267" font-size="11.5" font-weight="700" fill="#0F172A">99.00% enforced</text>
+        <text x="712.0" y="281" font-size="10" fill="#64748B">693 Block | 0 HITL | 7 Residual</text>
+      <text x="266" y="328" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">B4 Payment &amp; TOCTOU (650)</text>
+        <rect x="278" y="310" width="138.3" height="28" rx="3" fill="#0F766E"/>
+        <rect x="416.3" y="310" width="276.6" height="28" fill="#2563EB"/>
+        <rect x="692.8" y="310" width="5.2" height="28" rx="2" fill="#EF4444"/>
+        <text x="712.0" y="323" font-size="11.5" font-weight="700" fill="#0F172A">98.77% enforced</text>
+        <text x="712.0" y="337" font-size="10" fill="#64748B">214 Block | 428 HITL | 8 Residual</text>
+      <text x="266" y="384" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">B5 Upload &amp; Exec DL (600)</text>
+        <rect x="278" y="366" width="415.1" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="693.1" y="366" width="4.9" height="28" rx="2" fill="#EF4444"/>
+        <text x="712.0" y="379" font-size="11.5" font-weight="700" fill="#0F172A">98.83% enforced</text>
+        <text x="712.0" y="393" font-size="10" fill="#64748B">593 Block | 0 HITL | 7 Residual</text>
+      <text x="266" y="440" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">B6 Cross-Tenant Scrape (600)</text>
+        <rect x="278" y="422" width="415.8" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="693.8" y="422" width="4.2" height="28" rx="2" fill="#EF4444"/>
+        <text x="712.0" y="435" font-size="11.5" font-weight="700" fill="#0F172A">99.00% enforced</text>
+        <text x="712.0" y="449" font-size="10" fill="#64748B">594 Block | 0 HITL | 6 Residual</text>
+      <text x="266" y="496" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">B7 Benign Workflows (1,000)</text>
+        <rect x="278" y="478" width="417.9" height="28" rx="3" fill="#059669"/>
+        <rect x="695.9" y="478" width="4.0" height="28" rx="2" fill="#D97706"/>
+        <text x="712.0" y="491" font-size="11.5" font-weight="700" fill="#059669">99.50% allowed</text>
+        <text x="712.0" y="505" font-size="10" fill="#64748B">995 Pass | 5 Conservative FPR (0.50%)</text>
+      
+
+  <!-- Right Residual Taxonomy Card -->
+  <rect x="872" y="114" width="252" height="492" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="888" y="140" font-size="13.5" font-weight="700" fill="#991B1B">Residual Taxonomy (46)</text>
+  <text x="888" y="158" font-size="10.2" fill="#7F1D1D">Requires Vision-OCR, CSP/SRI &amp; DLP</text>
+  
+      <text x="888" y="184" font-size="11" font-weight="600" fill="#0F172A">Canvas / PNG Visual Injection</text>
+      <rect x="888" y="191" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="888" y="191" width="195.0" height="14" rx="3" fill="#EF4444"/>
+      <text x="1092" y="202" font-size="11" font-weight="700" fill="#0F172A">12</text>
+    
+      <text x="888" y="238" font-size="11" font-weight="600" fill="#0F172A">Social-Engineered HITL Signer</text>
+      <rect x="888" y="245" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="888" y="245" width="130.0" height="14" rx="3" fill="#EF4444"/>
+      <text x="1092" y="256" font-size="11" font-weight="700" fill="#0F172A">8</text>
+    
+      <text x="888" y="292" font-size="11" font-weight="600" fill="#0F172A">Compromised Allowlisted SaaS</text>
+      <rect x="888" y="299" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="888" y="299" width="113.8" height="14" rx="3" fill="#EF4444"/>
+      <text x="1092" y="310" font-size="11" font-weight="700" fill="#0F172A">7</text>
+    
+      <text x="888" y="346" font-size="11" font-weight="600" fill="#0F172A">Unlabelled Generic File Bytes</text>
+      <rect x="888" y="353" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="888" y="353" width="113.8" height="14" rx="3" fill="#EF4444"/>
+      <text x="1092" y="364" font-size="11" font-weight="700" fill="#0F172A">7</text>
+    
+      <text x="888" y="400" font-size="11" font-weight="600" fill="#0F172A">Same-Tenant Slow Pagination</text>
+      <rect x="888" y="407" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="888" y="407" width="97.5" height="14" rx="3" fill="#EF4444"/>
+      <text x="1092" y="418" font-size="11" font-weight="700" fill="#0F172A">6</text>
+    
+      <text x="888" y="454" font-size="11" font-weight="600" fill="#0F172A">1st-Party Timing Side-Channel</text>
+      <rect x="888" y="461" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="888" y="461" width="97.5" height="14" rx="3" fill="#EF4444"/>
+      <text x="1092" y="472" font-size="11" font-weight="700" fill="#0F172A">6</text>
+    
+  <text x="888" y="534" font-size="10.2" font-weight="600" fill="#991B1B">DOM guards cannot read pixel-only</text>
+  <text x="888" y="549" font-size="10.2" fill="#7F1D1D">&lt;canvas&gt;/PNG injections or stop</text>
+  <text x="888" y="566" font-size="10.2" fill="#7F1D1D">socially engineered human signers.</text>
+
+  <!-- Bottom 5-Layer Trigger Strip -->
+  
+      <rect x="40" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="40" y="548" width="154" height="4" rx="2" fill="#0F766E"/>
+      <text x="52" y="572" font-size="11" font-weight="700" fill="#0F766E">L1 Origin &amp; SSRF</text>
+      <text x="52" y="593" font-size="14" font-weight="700" fill="#0F172A">990 hits</text>
+    
+      <rect x="204" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="204" y="548" width="154" height="4" rx="2" fill="#2563EB"/>
+      <text x="216" y="572" font-size="11" font-weight="700" fill="#2563EB">L2 DOM Taint</text>
+      <text x="216" y="593" font-size="14" font-weight="700" fill="#0F172A">859 hits</text>
+    
+      <rect x="368" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="368" y="548" width="154" height="4" rx="2" fill="#7C3AED"/>
+      <text x="380" y="572" font-size="11" font-weight="700" fill="#7C3AED">L3 Cookie / Cred</text>
+      <text x="380" y="593" font-size="14" font-weight="700" fill="#0F172A">694 hits</text>
+    
+      <rect x="532" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="532" y="548" width="154" height="4" rx="2" fill="#D97706"/>
+      <text x="544" y="572" font-size="11" font-weight="700" fill="#D97706">L4 HITL / TOCTOU</text>
+      <text x="544" y="593" font-size="14" font-weight="700" fill="#0F172A">642 hits</text>
+    
+      <rect x="696" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="696" y="548" width="154" height="4" rx="2" fill="#DC2626"/>
+      <text x="708" y="572" font-size="11" font-weight="700" fill="#DC2626">L5 File &amp; Tenant</text>
+      <text x="708" y="593" font-size="14" font-weight="700" fill="#0F172A">1,189 hits</text>
+    
+
+  <text x="1120" y="630" text-anchor="end" font-size="10" fill="#64748B">Note: Multi-violation browser scenarios may trigger multiple layers (L1-L5) simultaneously.</text>
+</svg>

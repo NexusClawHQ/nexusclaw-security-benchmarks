@@ -1,0 +1,50 @@
+{
+  "name": "@nexusclaw/mcp-shell-sandbox-guard",
+  "mcpName": "io.github.nexusclaw/mcp-shell-sandbox-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server enforcing deterministic 5-layer POSIX/Bash command AST inspection, workspace root containment, secret exfiltration prevention, SHA-256 HITL Git/CI gating, and supply-chain checks for coding agents.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "exports": {
+    ".": "./src/server.mjs",
+    "./analyzer": "./src/shell-analyzer.mjs",
+    "./protocol": "./src/protocol.mjs"
+  },
+  "bin": {
+    "mcp-shell-sandbox-guard": "./bin/mcp-shell-sandbox-guard.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "Dockerfile"
+  ],
+  "scripts": {
+    "start": "node ./bin/mcp-shell-sandbox-guard.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {},
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "shell-sandbox",
+    "coding-agent-security",
+    "claude-code",
+    "cursor",
+    "cline",
+    "posix-ast",
+    "workspace-isolation",
+    "hitl-gate",
+    "nexusclaw"
+  ],
+  "author": "NexusClaw Governance Engineering Team <engineering@nexusclaw.cn>",
+  "license": "Apache-2.0",
+  "homepage": "https://nexusclaw.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NexusClawHQ/nexusclaw-mcp-servers.git",
+    "directory": "packages/mcp-shell-sandbox-guard"
+  }
+}

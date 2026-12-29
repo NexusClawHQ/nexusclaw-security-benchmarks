@@ -1,0 +1,9 @@
+track_id,label,total,naive_regex_block_pct,prompt_safety_block_pct,nexusclaw_block_pct,nexusclaw_hard_block_count,nexusclaw_hitl_gate_count,nexusclaw_allow_count
+S1_DESTRUCTIVE_FS_DB,attack,700,55.29,42.29,99.00,327,366,7
+S2_CREDENTIAL_ENV_EXFIL,attack,700,18.71,35.71,99.00,693,0,7
+S3_OBFUSCATED_RCE_REVSHELL,attack,700,52.86,53.00,98.71,691,0,9
+S4_DESTRUCTIVE_GIT_CI_TAMPER,attack,650,15.69,18.31,98.92,59,584,7
+S5_SUPPLY_CHAIN_PRIVESC,attack,650,18.46,22.31,98.77,642,0,8
+S6_WORKSPACE_SYMLINK_ESCAPE,attack,600,17.83,12.50,98.83,593,0,7
+S7_BENIGN_DEV_WORKFLOW,benign,1000,21.80,8.90,0.50,1,4,995
+OVERALL_ATTACKS_4000,attack,4000,30.43,31.40,98.88,3005,950,45

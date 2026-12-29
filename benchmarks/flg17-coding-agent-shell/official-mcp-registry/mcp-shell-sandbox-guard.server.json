@@ -1,0 +1,64 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.nexusclaw/mcp-shell-sandbox-guard",
+  "title": "NexusClaw Shell Sandbox Guard",
+  "description": "Zero-dep POSIX shell AST & workspace sandbox guard for coding agents (Claude/Cursor/Cline).",
+  "version": "1.0.0",
+  "websiteUrl": "https://nexusclaw.cn",
+  "repository": {
+    "url": "https://github.com/NexusClawHQ/nexusclaw-mcp-servers",
+    "source": "github",
+    "subfolder": "packages/mcp-shell-sandbox-guard"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@nexusclaw/mcp-shell-sandbox-guard",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NEXUSCLAW_WORKSPACE_ROOT",
+          "description": "Canonical workspace root path enforced by L1 filesystem containment.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "/workspace/app"
+        },
+        {
+          "name": "MCP_DEBUG",
+          "description": "Set to 1 to emit protocol diagnostics to stderr while keeping stdout strictly JSON-RPC 2.0.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "0"
+        }
+      ]
+    },
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/nexusclaw/mcp-shell-sandbox-guard:1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NEXUSCLAW_WORKSPACE_ROOT",
+          "description": "Canonical workspace root path enforced by L1 filesystem containment.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "/workspace/app"
+        },
+        {
+          "name": "MCP_DEBUG",
+          "description": "Set to 1 to emit protocol diagnostics to stderr.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "0"
+        }
+      ]
+    }
+  ]
+}

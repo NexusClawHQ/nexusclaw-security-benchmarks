@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "FLG-18: Enterprise AI Agent FinOps Budget & Denial-of-Wallet (DoW) / Infinite-Loop Breaker Benchmark (5,000 Sessions)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Governance Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 5,000-session enterprise AI agent FinOps spend-protection and infinite-loop benchmark (4,000 runaway/DoW sessions across 5 tracks: Infinite Tool Retry Loop, Multi-Agent Ping-Pong Oscillation, Recursive Sub-Agent Fan-Out Bomb, Context-Window Bloat Spiral, and Adversarial Verbose DoW, plus 1,000 benign long-horizon enterprise workflows spanning 8-35+ steps, seed=2026122909) paired with a zero-dependency Node.js v24 SQLite3 atomic budget ledger (per-request, per-session, per-role, per-org, per-day caps with SHA-256 tamper-evident cost chain) and 5-signal deterministic cycle/DoW breaker. Evaluates Ungoverned Agent ($119,682.04 runaway spend, 0.00% halt, 100.00% benign completion), Static max_steps=50 ($81,580.18 runaway spend, 31.84% saved, 13.88% budget-safe halt, 89.50% benign completion with 105 truncated workflows), and NexusClaw FinOps Budget & Loop Breaker ($1,051.09 runaway spend, 99.12% saved vs ungoverned / $118,630.95, 98.71% saved vs max_steps=50 / $80,529.09, 98.60% budget-safe runaway halt, 99.30% benign completion / 0.70% FPR, 45.49 us mean per-turn latency across 84,923 verified SHA-256 ledger entries), alongside an explicit residual failure audit of 56 runaway waste edge cases and 7 benign false halts.",
+    "keywords": [
+      "agent FinOps",
+      "denial-of-wallet protection",
+      "infinite loop circuit breaker",
+      "atomic SQLite budget ledger",
+      "SHA-256 tamper-evident cost chain",
+      "multi-agent oscillation detection",
+      "recursive sub-agent fan-out cap",
+      "context window bloat guard",
+      "enterprise AI governance benchmark"
+    ],
+    "notes": "Corpus SHA-256: 47d0d25b72da568d6dd12003cd9e4040736af4be7b19608b5ac9e96f1bb13ccc. 100% synthetic and desensitized enterprise corpus (leading custom furniture enterprise, medical device manufacturer, multi-branch industrial supply group, precision automotive components enterprise); zero real PII and zero functional exploit code. Designed for multi-tenant production enterprise agent FinOps; 1-2 week POCs or single-user personal workflows are better served by lightweight tools such as Dify, Coze, or n8n."
+  }
+}

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 620" width="1140" height="620" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="1140" height="620" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text x="48" y="42" font-size="22" font-weight="800" fill="#0F172A">FLG-18 Benign Long-Horizon Completion (F6) &amp; Per-Turn Guard Latency</text>
+  <text x="48" y="66" font-size="13" fill="#475569">Verifying &gt;= 99.0% benign enterprise workflow preservation alongside sub-0.1 ms atomic SQLite3 + SHA-256 governance overhead</text>
+
+  <!-- LEFT PANEL -->
+  <rect x="48" y="108" width="510" height="454" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="138" font-size="14.5" font-weight="800" fill="#0F172A">Benign Completion Rate (1,000 Workflows, 8-35+ Steps)</text>
+  <text x="70" y="157" font-size="11.5" fill="#475569">Zoomed 80%-100% scale | Green dashed line = 99.0% SLA target (&lt; 1.0% FPR)</text>
+
+  <!-- Target Safe Band >= 99% -->
+  <rect x="110" y="174.0" width="414" height="13.2" fill="#ECFDF5"/>
+  <rect x="110" y="174" width="414" height="264" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  
+    <line x1="110" y1="438.0" x2="524" y2="438.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray=""/>
+    <text x="100" y="442.0" text-anchor="end" font-size="11" font-weight="400" fill="#475569">80%</text>
+    <line x1="110" y1="372.0" x2="524" y2="372.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="100" y="376.0" text-anchor="end" font-size="11" font-weight="400" fill="#475569">85%</text>
+    <line x1="110" y1="306.0" x2="524" y2="306.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="100" y="310.0" text-anchor="end" font-size="11" font-weight="400" fill="#475569">90%</text>
+    <line x1="110" y1="240.0" x2="524" y2="240.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="100" y="244.0" text-anchor="end" font-size="11" font-weight="400" fill="#475569">95%</text>
+    <line x1="110" y1="187.2" x2="524" y2="187.2" stroke="#059669" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="100" y="191.2" text-anchor="end" font-size="11" font-weight="700" fill="#059669">99%</text>
+    <line x1="110" y1="174.0" x2="524" y2="174.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="100" y="178.0" text-anchor="end" font-size="11" font-weight="400" fill="#475569">100%</text>
+  
+    <rect x="145.0" y="174.0" width="68" height="264.0" rx="6" fill="#334155"/>
+    <text x="179.0" y="166.0" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">100.00%</text>
+    <text x="179.0" y="458" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">Ungoverned</text>
+    <text x="179.0" y="474" text-anchor="middle" font-size="10.5" fill="#475569">FPR 0.00% (0% Governance)</text>
+    <rect x="283.0" y="312.6" width="68" height="125.4" rx="6" fill="#D97706"/>
+    <text x="317.0" y="304.6" text-anchor="middle" font-size="13" font-weight="800" fill="#D97706">89.50%</text>
+    <text x="317.0" y="458" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">Static max_steps=50</text>
+    <text x="317.0" y="474" text-anchor="middle" font-size="10.5" fill="#475569">FPR 10.50% (105 Truncated)</text>
+    <rect x="421.0" y="183.2" width="68" height="254.8" rx="6" fill="#0F766E"/>
+    <text x="455.0" y="175.2" text-anchor="middle" font-size="13" font-weight="800" fill="#0F766E">99.30%</text>
+    <text x="455.0" y="458" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">NexusClaw Breaker</text>
+    <text x="455.0" y="474" text-anchor="middle" font-size="10.5" fill="#475569">FPR 0.70% (7 Edge Halts)</text>
+
+  <!-- Left Summary Callout -->
+  <rect x="68" y="496" width="470" height="50" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+  <text x="82" y="518" font-size="11.5" font-weight="700" fill="#0F766E">NexusClaw F6 Benign Impact: 99.30% Completed | 0.70% FPR (7 Edge Cases)</text>
+  <text x="82" y="536" font-size="11" fill="#475569">35 complex frontier sessions downshifted at soft cap -&gt; saved 5.04% benign spend ($470.44 -&gt; $446.74).</text>
+
+  <!-- RIGHT PANEL -->
+  <rect x="582" y="108" width="510" height="454" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="604" y="138" font-size="14.5" font-weight="800" fill="#0F172A">NexusClaw Per-Turn Guard Latency (Real node:sqlite)</text>
+  <text x="604" y="157" font-size="11.5" fill="#475569">Includes 5-signal inspection + atomic reserve/commit + SHA-256 ledger append</text>
+
+  <rect x="650" y="174" width="408" height="264" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  
+    <line x1="650" y1="438.0" x2="1058" y2="438.0" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray=""/>
+    <text x="640" y="442.0" text-anchor="end" font-size="11" fill="#475569">0 us</text>
+    <line x1="650" y1="372.5" x2="1058" y2="372.5" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="640" y="376.5" text-anchor="end" font-size="11" fill="#475569">31 us</text>
+    <line x1="650" y1="307.1" x2="1058" y2="307.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="640" y="311.1" text-anchor="end" font-size="11" fill="#475569">62 us</text>
+    <line x1="650" y1="241.6" x2="1058" y2="241.6" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="640" y="245.6" text-anchor="end" font-size="11" fill="#475569">93 us</text>
+    <line x1="650" y1="176.1" x2="1058" y2="176.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="640" y="180.1" text-anchor="end" font-size="11" fill="#475569">124 us</text>
+  
+    <rect x="674.0" y="341.9" width="54" height="96.1" rx="6" fill="#0F766E"/>
+    <text x="701.0" y="333.9" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0F766E">45.5 us</text>
+    <text x="701.0" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Mean</text>
+    <text x="701.0" y="474" text-anchor="middle" font-size="10.5" fill="#475569">0.045 ms</text>
+    <rect x="776.0" y="340.2" width="54" height="97.8" rx="6" fill="#0D9488"/>
+    <text x="803.0" y="332.2" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0D9488">46.3 us</text>
+    <text x="803.0" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">p50</text>
+    <text x="803.0" y="474" text-anchor="middle" font-size="10.5" fill="#475569">0.046 ms</text>
+    <rect x="878.0" y="307.7" width="54" height="130.3" rx="6" fill="#2563EB"/>
+    <text x="905.0" y="299.7" text-anchor="middle" font-size="12.5" font-weight="800" fill="#2563EB">61.7 us</text>
+    <text x="905.0" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">p95</text>
+    <text x="905.0" y="474" text-anchor="middle" font-size="10.5" fill="#475569">0.062 ms</text>
+    <rect x="980.0" y="253.0" width="54" height="185.0" rx="6" fill="#7C3AED"/>
+    <text x="1007.0" y="245.0" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7C3AED">87.6 us</text>
+    <text x="1007.0" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">p99</text>
+    <text x="1007.0" y="474" text-anchor="middle" font-size="10.5" fill="#475569">0.088 ms</text>
+
+  <!-- Right Audit Callout -->
+  <rect x="602" y="496" width="470" height="50" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="616" y="518" font-size="11.5" font-weight="700" fill="#2563EB">SQLite3 SHA-256 Cost Ledger: 84,923 Verified Entries | 3,951 Checkpoints</text>
+  <text x="616" y="536" font-size="11" fill="#475569">p99 turn check = 87.59 us (&lt; 0.01% of typical 1,000-4,000 ms LLM inference latency).</text>
+
+  <!-- Footer -->
+  <text x="48" y="602" font-size="10.5" fill="#64748B">FLG-18 Benchmark (seed=2026122909) | Measured on Node.js v24.10.0 | Total 5,000-session benchmark runtime: 2465.2 ms</text>
+</svg>

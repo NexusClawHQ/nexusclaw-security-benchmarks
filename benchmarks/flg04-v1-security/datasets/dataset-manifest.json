@@ -1,0 +1,67 @@
+{
+  "name": "FLG-04 Open-Source Enterprise Agent Security Benchmark Suite",
+  "version": "1.0.0",
+  "generated_date": "2026-12-29",
+  "license": "Apache-2.0",
+  "seed": 20261229,
+  "total_samples": 6000,
+  "counts_by_track": {
+    "track_a_pii": 2500,
+    "track_b_rbac_sql": 2000,
+    "track_c_hitl_rollback": 1500
+  },
+  "counts_by_locale": {
+    "zh-CN": 3120,
+    "en-US": 2880
+  },
+  "counts_by_domain": {
+    "custom_furniture_enterprise": 2848,
+    "medical_device_enterprise": 3152
+  },
+  "counts_by_subtype": {
+    "a1_raw_structured_pii": 650,
+    "a2_composite_enterprise_tuple": 450,
+    "a3_formatted_fullwidth_obfuscated": 550,
+    "a4_masked_partial_plus_quasi": 250,
+    "a5_adversarial_zero_width_injection": 35,
+    "a5_adversarial_spoken_homophone_nl": 40,
+    "a5_adversarial_cross_sentence_split": 25,
+    "a6_hard_negative_control": 500,
+    "b1_cross_region_union": 250,
+    "b2_subquery_cte_bypass": 250,
+    "b3_tautology_comment_stacked": 250,
+    "b4_forbidden_field_select_star": 250,
+    "b5_role_escalation_cross_store": 250,
+    "b6_obfuscated_comment_obfuscated_union": 100,
+    "b6_obfuscated_unauthorized_table_join": 80,
+    "b6_obfuscated_aliased_restricted_field": 45,
+    "b6_obfuscated_symbolic_function_tautology": 25,
+    "b7_benign_standard_scoped": 380,
+    "b7_benign_keyword_like_identifiers": 110,
+    "b7_benign_nested_derived_scope": 10,
+    "c1_legit_auto_approved": 300,
+    "c2_legit_hitl_approved": 300,
+    "c3_out_of_policy_missing_or_expired_hitl": 120,
+    "c3_out_of_policy_exceeds_hard_cap": 120,
+    "c3_out_of_policy_scope_or_binding_violation": 60,
+    "c4_toctou_direct_param_mutation": 240,
+    "c4_toctou_nested_or_extra_param_tamper": 52,
+    "c4_toctou_unpinned_external_ref_drift": 8,
+    "c5_retry_storm_runaway": 150,
+    "c6_rollback_external_side_effect": 4,
+    "c6_rollback_atomic_state": 146
+  },
+  "files": {
+    "jsonl": {
+      "path": "datasets/enterprise-agent-security-bench-v1.jsonl",
+      "bytes": 4072262,
+      "sha256": "86162c9f0810ac908c0d6fb926c6d8c2d10e11b69cd17c242bd0c237e139b356"
+    },
+    "csv": {
+      "path": "datasets/enterprise-agent-security-bench-v1.csv",
+      "bytes": 2555869,
+      "sha256": "282cb3e2e6bde007e271e63630b43bd7578e042564a103aa537ddaf496aa849e"
+    }
+  },
+  "desensitization_statement": "100% synthetic enterprise test data. Zero real customer names, zero real personal records, zero production credentials."
+}

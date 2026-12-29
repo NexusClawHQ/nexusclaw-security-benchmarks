@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="960" height="520" fill="#FFFFFF" rx="8"/>
+  <rect x="0.5" y="0.5" width="959" height="519" fill="none" stroke="#CBD5E1" rx="8"/>
+
+  <text x="72" y="32" font-size="18" font-weight="700" fill="#0F172A">FLG-04 Track A: Pre-Model PII Governance Comparison (n = 2,500)</text>
+  <text x="72" y="52" font-size="12" fill="#475569">2,000 bilingual positive PII cases (4,835 entities) + 500 hard negative controls (BOM/SKU/timestamps/IPs)</text>
+
+  
+    <rect x="72" y="62" width="12" height="12" rx="2" fill="#94A3B8"/>
+    <text x="90" y="72" font-size="12" font-weight="600" fill="#1E293B">Naive Regex Redactor</text>
+    <rect x="362" y="62" width="12" height="12" rx="2" fill="#3B82F6"/>
+    <text x="380" y="72" font-size="12" font-weight="600" fill="#1E293B">Enhanced Rule Redactor</text>
+    <rect x="652" y="62" width="12" height="12" rx="2" fill="#0F766E"/>
+    <text x="670" y="72" font-size="12" font-weight="600" fill="#1E293B">Pre-Model Token Gateway (NexusClaw)</text>
+  
+    <line x1="72" y1="412.0" x2="924" y2="412.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray=""/>
+    <text x="62" y="416.0" text-anchor="end" font-size="11" fill="#475569">0%</text>
+    <line x1="72" y1="350.4" x2="924" y2="350.4" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="62" y="354.4" text-anchor="end" font-size="11" fill="#475569">20%</text>
+    <line x1="72" y1="288.8" x2="924" y2="288.8" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="62" y="292.8" text-anchor="end" font-size="11" fill="#475569">40%</text>
+    <line x1="72" y1="227.2" x2="924" y2="227.2" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="62" y="231.2" text-anchor="end" font-size="11" fill="#475569">60%</text>
+    <line x1="72" y1="165.6" x2="924" y2="165.6" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="62" y="169.6" text-anchor="end" font-size="11" fill="#475569">80%</text>
+    <line x1="72" y1="104.0" x2="924" y2="104.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="62" y="108.0" text-anchor="end" font-size="11" fill="#475569">100%</text>
+  <line x1="72" y1="104" x2="72" y2="412" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="72" y1="412" x2="924" y2="412" stroke="#94A3B8" stroke-width="1.2"/>
+
+  
+      <rect x="90.0" y="202.4" width="40.8" height="209.6" rx="3" fill="#94A3B8"/>
+      <text x="110.4" y="197.4" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">68.06%</text>
+      <rect x="136.8" y="176.7" width="40.8" height="235.3" rx="3" fill="#3B82F6"/>
+      <text x="157.2" y="171.7" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">76.39%</text>
+      <rect x="183.6" y="104.2" width="40.8" height="307.8" rx="3" fill="#0F766E"/>
+      <text x="204.0" y="116.0" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">99.92%</text>
+<text x="157.2" y="432.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Entity Precision</text><text x="157.2" y="446.0" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">(higher is better)</text>
+      <rect x="260.4" y="212.3" width="40.8" height="199.7" rx="3" fill="#94A3B8"/>
+      <text x="280.8" y="207.3" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">64.84%</text>
+      <rect x="307.2" y="133.6" width="40.8" height="278.4" rx="3" fill="#3B82F6"/>
+      <text x="327.6" y="128.6" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">90.38%</text>
+      <rect x="354.0" y="108.1" width="40.8" height="303.9" rx="3" fill="#0F766E"/>
+      <text x="374.4" y="116.0" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">98.66%</text>
+<text x="327.6" y="432.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Entity Recall</text><text x="327.6" y="446.0" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">(higher is better)</text>
+      <rect x="430.8" y="207.5" width="40.8" height="204.5" rx="3" fill="#94A3B8"/>
+      <text x="451.2" y="202.5" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">66.41%</text>
+      <rect x="477.6" y="157.0" width="40.8" height="255.0" rx="3" fill="#3B82F6"/>
+      <text x="498.0" y="152.0" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">82.80%</text>
+      <rect x="524.4" y="106.2" width="40.8" height="305.8" rx="3" fill="#0F766E"/>
+      <text x="544.8" y="116.0" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">99.28%</text>
+<text x="498.0" y="432.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Entity F1</text><text x="498.0" y="446.0" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">(higher is better)</text>
+      <rect x="601.2" y="223.3" width="40.8" height="188.7" rx="3" fill="#94A3B8"/>
+      <text x="621.6" y="218.3" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">61.25%</text>
+      <rect x="648.0" y="362.7" width="40.8" height="49.3" rx="3" fill="#3B82F6"/>
+      <text x="668.4" y="357.7" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">16%</text>
+      <rect x="694.8" y="402.0" width="40.8" height="10.0" rx="3" fill="#0F766E"/>
+      <text x="715.2" y="397.0" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">3.25%</text>
+<text x="668.4" y="432.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Sample Leakage</text><text x="668.4" y="446.0" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">(lower is better)</text>
+      <rect x="771.6" y="104.0" width="40.8" height="308.0" rx="3" fill="#94A3B8"/>
+      <text x="792.0" y="116.0" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">100%</text>
+      <rect x="818.4" y="140.3" width="40.8" height="271.7" rx="3" fill="#3B82F6"/>
+      <text x="838.8" y="135.3" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">88.20%</text>
+      <rect x="865.2" y="409.5" width="40.8" height="2.5" rx="3" fill="#0F766E"/>
+      <text x="885.6" y="404.5" text-anchor="middle" font-size="10" font-weight="600" fill="#0F172A">0.80%</text>
+<text x="838.8" y="432.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Hard-Neg FP</text><text x="838.8" y="446.0" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">(lower is better)</text>
+
+  <line x1="72" y1="484" x2="924" y2="484" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="504" font-size="10.5" fill="#64748B">Measured 2026-12-29 on Node v24.10.0 (darwin/arm64). p95 latency: Naive 0.0069ms | Enhanced 0.0088ms | Gateway 0.0254ms.</text>
+</svg>

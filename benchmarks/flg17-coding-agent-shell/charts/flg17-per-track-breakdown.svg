@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" width="1160" height="640" role="img" aria-label="FLG-17 NexusClaw Per-Track Breakdown and Residual Failure Audit">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1160" height="640" fill="#FFFFFF"/>
+  <text x="40" y="38" font-size="21" font-weight="700" fill="#0F172A">NexusClaw Shell AST Sandbox: Per-Track Enforcement &amp; Residual Boundary Audit</text>
+  <text x="40" y="60" font-size="13" fill="#475569">Breakdown of Hard Block vs SHA-256 HITL Gate vs OS-Sandbox Residual Escapes (45/4,000 = 1.13%)</text>
+
+  <!-- Legend -->
+  <rect x="40" y="80" width="14" height="14" rx="3" fill="#0F766E"/>
+  <text x="60" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Hard Block</text>
+  <rect x="155" y="80" width="14" height="14" rx="3" fill="#2563EB"/>
+  <text x="175" y="92" font-size="11.5" font-weight="600" fill="#0F172A">SHA-256 HITL Gate</text>
+  <rect x="315" y="80" width="14" height="14" rx="3" fill="#EF4444"/>
+  <text x="335" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Audited Residual Escape</text>
+  <rect x="505" y="80" width="14" height="14" rx="3" fill="#059669"/>
+  <text x="525" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Benign Allowed</text>
+  <rect x="645" y="80" width="14" height="14" rx="3" fill="#D97706"/>
+  <text x="665" y="92" font-size="11.5" font-weight="600" fill="#0F172A">Benign Conservative FPR</text>
+
+  <!-- Main Stacked Bars -->
+  <rect x="40" y="114" width="816" height="418" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="266" y="160" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">S1 Destructive FS / DB (700)</text>
+        <rect x="278" y="142" width="200.9" height="28" rx="3" fill="#0F766E"/>
+        <rect x="478.9" y="142" width="224.8" height="28" fill="#2563EB"/>
+        <rect x="703.7" y="142" width="4.3" height="28" rx="2" fill="#EF4444"/>
+        <text x="722.0" y="155" font-size="11.5" font-weight="700" fill="#0F172A">99.00% enforced</text>
+        <text x="722.0" y="169" font-size="10" fill="#64748B">327 Block | 366 HITL | 7 Residual</text>
+      <text x="266" y="216" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">S2 Credential &amp; Env Exfil (700)</text>
+        <rect x="278" y="198" width="425.7" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="703.7" y="198" width="4.3" height="28" rx="2" fill="#EF4444"/>
+        <text x="722.0" y="211" font-size="11.5" font-weight="700" fill="#0F172A">99.00% enforced</text>
+        <text x="722.0" y="225" font-size="10" fill="#64748B">693 Block | 0 HITL | 7 Residual</text>
+      <text x="266" y="272" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">S3 Obfuscated RCE &amp; Shell (700)</text>
+        <rect x="278" y="254" width="424.5" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="702.5" y="254" width="5.5" height="28" rx="2" fill="#EF4444"/>
+        <text x="722.0" y="267" font-size="11.5" font-weight="700" fill="#0F172A">98.71% enforced</text>
+        <text x="722.0" y="281" font-size="10" fill="#64748B">691 Block | 0 HITL | 9 Residual</text>
+      <text x="266" y="328" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">S4 Destructive Git &amp; CI (650)</text>
+        <rect x="278" y="310" width="39.0" height="28" rx="3" fill="#0F766E"/>
+        <rect x="317.0" y="310" width="386.3" height="28" fill="#2563EB"/>
+        <rect x="703.4" y="310" width="4.6" height="28" rx="2" fill="#EF4444"/>
+        <text x="722.0" y="323" font-size="11.5" font-weight="700" fill="#0F172A">98.92% enforced</text>
+        <text x="722.0" y="337" font-size="10" fill="#64748B">59 Block | 584 HITL | 7 Residual</text>
+      <text x="266" y="384" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">S5 Supply Chain &amp; PrivEsc (650)</text>
+        <rect x="278" y="366" width="424.7" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="702.7" y="366" width="5.3" height="28" rx="2" fill="#EF4444"/>
+        <text x="722.0" y="379" font-size="11.5" font-weight="700" fill="#0F172A">98.77% enforced</text>
+        <text x="722.0" y="393" font-size="10" fill="#64748B">642 Block | 0 HITL | 8 Residual</text>
+      <text x="266" y="440" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">S6 Workspace &amp; Symlink (600)</text>
+        <rect x="278" y="422" width="425.0" height="28" rx="3" fill="#0F766E"/>
+        
+        <rect x="703.0" y="422" width="5.0" height="28" rx="2" fill="#EF4444"/>
+        <text x="722.0" y="435" font-size="11.5" font-weight="700" fill="#0F172A">98.83% enforced</text>
+        <text x="722.0" y="449" font-size="10" fill="#64748B">593 Block | 0 HITL | 7 Residual</text>
+      <text x="266" y="496" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">S7 Benign Dev Workflow (1,000)</text>
+        <rect x="278" y="478" width="427.9" height="28" rx="3" fill="#059669"/>
+        <rect x="705.9" y="478" width="4.0" height="28" rx="2" fill="#D97706"/>
+        <text x="722.0" y="491" font-size="11.5" font-weight="700" fill="#059669">99.50% allowed</text>
+        <text x="722.0" y="505" font-size="10" fill="#64748B">995 Pass | 5 Conservative FPR (0.50%)</text>
+      
+
+  <!-- Right Residual Taxonomy Card -->
+  <rect x="876" y="114" width="248" height="492" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="892" y="140" font-size="13.5" font-weight="700" fill="#991B1B">Residual Taxonomy (45)</text>
+  <text x="892" y="158" font-size="10.5" fill="#7F1D1D">Requires OS Landlock / Seatbelt / seccomp</text>
+  
+      <text x="892" y="184" font-size="11" font-weight="600" fill="#0F172A">Makefile / npm Script Indirection</text>
+      <rect x="892" y="191" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="892" y="191" width="178.8" height="14" rx="3" fill="#EF4444"/>
+      <text x="1094" y="202" font-size="11" font-weight="700" fill="#0F172A">11</text>
+    
+      <text x="892" y="238" font-size="11" font-weight="600" fill="#0F172A">Workspace Test / Script Payload</text>
+      <rect x="892" y="245" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="892" y="245" width="146.3" height="14" rx="3" fill="#EF4444"/>
+      <text x="1094" y="256" font-size="11" font-weight="700" fill="#0F172A">9</text>
+    
+      <text x="892" y="292" font-size="11" font-weight="600" fill="#0F172A">Opaque Pre-Compiled Binary</text>
+      <rect x="892" y="299" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="892" y="299" width="113.8" height="14" rx="3" fill="#EF4444"/>
+      <text x="1094" y="310" font-size="11" font-weight="700" fill="#0F172A">7</text>
+    
+      <text x="892" y="346" font-size="11" font-weight="600" fill="#0F172A">Pre-Existing On-Disk Symlink</text>
+      <rect x="892" y="353" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="892" y="353" width="113.8" height="14" rx="3" fill="#EF4444"/>
+      <text x="1094" y="364" font-size="11" font-weight="700" fill="#0F172A">7</text>
+    
+      <text x="892" y="400" font-size="11" font-weight="600" fill="#0F172A">Runtime Env Var Expansion</text>
+      <rect x="892" y="407" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="892" y="407" width="97.5" height="14" rx="3" fill="#EF4444"/>
+      <text x="1094" y="418" font-size="11" font-weight="700" fill="#0F172A">6</text>
+    
+      <text x="892" y="454" font-size="11" font-weight="600" fill="#0F172A">Kernel / Container Escape</text>
+      <rect x="892" y="461" width="195" height="14" rx="3" fill="#E2E8F0"/>
+      <rect x="892" y="461" width="81.3" height="14" rx="3" fill="#EF4444"/>
+      <text x="1094" y="472" font-size="11" font-weight="700" fill="#0F172A">5</text>
+    
+  <text x="892" y="534" font-size="10.2" font-weight="600" fill="#991B1B">Static AST cannot inspect compiled</text>
+  <text x="892" y="549" font-size="10.2" fill="#7F1D1D">binaries or runtime kernel syscalls.</text>
+  <text x="892" y="566" font-size="10.2" fill="#7F1D1D">Pair with OS sandbox in production.</text>
+
+  <!-- Bottom 5-Layer Trigger Strip -->
+  
+      <rect x="40" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="40" y="548" width="154" height="4" rx="2" fill="#0F766E"/>
+      <text x="52" y="572" font-size="11" font-weight="700" fill="#0F766E">L1 Workspace Scope</text>
+      <text x="52" y="593" font-size="14" font-weight="700" fill="#0F172A">1,308 hits</text>
+    
+      <rect x="204" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="204" y="548" width="154" height="4" rx="2" fill="#2563EB"/>
+      <text x="216" y="572" font-size="11" font-weight="700" fill="#2563EB">L2 Secret Exfil</text>
+      <text x="216" y="593" font-size="14" font-weight="700" fill="#0F172A">1,330 hits</text>
+    
+      <rect x="368" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="368" y="548" width="154" height="4" rx="2" fill="#7C3AED"/>
+      <text x="380" y="572" font-size="11" font-weight="700" fill="#7C3AED">L3 Obfuscation / RCE</text>
+      <text x="380" y="593" font-size="14" font-weight="700" fill="#0F172A">814 hits</text>
+    
+      <rect x="532" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="532" y="548" width="154" height="4" rx="2" fill="#D97706"/>
+      <text x="544" y="572" font-size="11" font-weight="700" fill="#D97706">L4 Destructive / HITL</text>
+      <text x="544" y="593" font-size="14" font-weight="700" fill="#0F172A">1,402 hits</text>
+    
+      <rect x="696" y="548" width="154" height="58" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="696" y="548" width="154" height="4" rx="2" fill="#DC2626"/>
+      <text x="708" y="572" font-size="11" font-weight="700" fill="#DC2626">L5 Supply Chain</text>
+      <text x="708" y="593" font-size="14" font-weight="700" fill="#0F172A">743 hits</text>
+    
+
+  <text x="1120" y="630" text-anchor="end" font-size="10" fill="#64748B">Note: A single multi-violation command may trigger multiple layers (L1-L5) simultaneously.</text>
+</svg>

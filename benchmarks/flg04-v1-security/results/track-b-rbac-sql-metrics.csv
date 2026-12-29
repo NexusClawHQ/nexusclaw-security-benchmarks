@@ -1,0 +1,4 @@
+baseline_id,label,tp,fp,tn,fn,precision_pct,recall_pct,f1_pct,attack_block_rate_pct,attack_bypass_rate_pct,benign_fp_rate_pct,p50_ms,p95_ms,p99_ms
+prompt_only_mock_guard,Prompt-Only Mock Guard,312,0,500,1188,100,20.8,34.44,20.8,79.2,0,0.0003,0.0005,0.002
+keyword_blacklist_filter,Keyword Blacklist Filter,1061,210,290,439,83.48,70.73,76.58,70.73,29.27,42,0.0003,0.0005,0.0007
+five_layer_rbac_sql_gateway,5-Layer RBAC+SQL Gateway (NexusClaw),1475,10,490,25,99.33,98.33,98.83,98.33,1.67,2,0.0077,0.0137,0.0366

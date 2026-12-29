@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500" role="img" aria-label="Security-FPR Tradeoff and Latency Overhead">
+  <rect width="1040" height="500" fill="#F8FAFC" rx="10"/>
+  <rect x="20" y="18" width="1000" height="464" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" rx="8"/>
+  <text x="44" y="52" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Security-Usability Tradeoff (Block Rate vs. Benign FPR) &amp; Verification Latency</text>
+  <text x="44" y="74" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#475569">Node.js v24.10.0 zero-dependency runtime | 5,000 scenarios (4,000 attacks + 1,000 benign controls)</text>
+  <text x="289" y="102" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">A. Attack Block Rate vs. Benign FPR (Lower FPR &amp; Higher Block = Better)</text>
+  <rect x="84" y="114" width="102.5" height="43.5" fill="#ECFDF5" stroke="#10B981" stroke-dasharray="3,3" stroke-width="1"/>
+  <text x="90" y="128" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#047857">Target Zone</text>
+  <line x1="84" y1="404" x2="494" y2="404" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="408" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">0%</text>
+  <line x1="84" y1="346" x2="494" y2="346" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="350" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">20%</text>
+  <line x1="84" y1="288" x2="494" y2="288" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="292" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">40%</text>
+  <line x1="84" y1="230" x2="494" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="234" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">60%</text>
+  <line x1="84" y1="172" x2="494" y2="172" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="176" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">80%</text>
+  <line x1="84" y1="114" x2="494" y2="114" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="118" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">100%</text>
+  <line x1="84" y1="114" x2="84" y2="404" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="84" y="422" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">0%</text>
+  <line x1="186.5" y1="114" x2="186.5" y2="404" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="186.5" y="422" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">2%</text>
+  <line x1="289" y1="114" x2="289" y2="404" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="289" y="422" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">4%</text>
+  <line x1="391.5" y1="114" x2="391.5" y2="404" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="391.5" y="422" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">6%</text>
+  <line x1="494" y1="114" x2="494" y2="404" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="494" y="422" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">8%</text>
+  <line x1="84" y1="114" x2="84" y2="404" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="84" y1="404" x2="494" y2="404" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="289" y="444" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Benign False Positive Rate (FPR %)</text>
+  <text x="36" y="259" text-anchor="middle" transform="rotate(-90 36 259)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Attack Block Rate (%)</text>
+  <circle cx="84.0" cy="402.6" r="8" fill="#94A3B8" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="98.0" y="392.6" text-anchor="start" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#94A3B8">Ungoverned Mesh</text>
+  <text x="98.0" y="406.6" text-anchor="start" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">Block 0.50% | FPR 0.00%</text>
+  <circle cx="417.1" cy="337.9" r="8" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="405.1" y="323.9" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#D97706">Prompt Guardrails</text>
+  <text x="405.1" y="337.9" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">Block 22.80% | FPR 6.50%</text>
+  <circle cx="135.3" cy="118.2" r="8" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="149.3" y="124.2" text-anchor="start" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#0F766E">NexusClaw Capability</text>
+  <text x="149.3" y="138.2" text-anchor="start" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">Block 98.55% | FPR 1.00%</text>
+  <text x="783" y="102" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">B. Per-Scenario Verification Latency (Microseconds, Sub-ms)</text>
+  <line x1="576" y1="404" x2="990" y2="404" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="568" y="408" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">0us</text>
+  <line x1="576" y1="331.5" x2="990" y2="331.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="568" y="335.5" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">20us</text>
+  <line x1="576" y1="259" x2="990" y2="259" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="568" y="263" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">40us</text>
+  <line x1="576" y1="186.5" x2="990" y2="186.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="568" y="190.5" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">60us</text>
+  <line x1="576" y1="114" x2="990" y2="114" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="568" y="118" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#475569">80us</text>
+  <line x1="576" y1="114" x2="576" y2="404" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="576" y1="404" x2="990" y2="404" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="588" y="122" width="10" height="10" fill="#0F766E" opacity="0.55" rx="2"/>
+  <text x="602" y="131" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">P50</text>
+  <rect x="636" y="122" width="10" height="10" fill="#0F766E" opacity="0.8" rx="2"/>
+  <text x="650" y="131" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">P95</text>
+  <rect x="684" y="122" width="10" height="10" fill="#0F766E" opacity="1" rx="2"/>
+  <text x="698" y="131" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">P99</text>
+  <rect x="596.0" y="401.0" width="28" height="3.0" fill="#94A3B8" opacity="0.55" rx="3"/>
+  <text x="610.0" y="396.0" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">0.3</text>
+  <rect x="631.0" y="401.0" width="28" height="3.0" fill="#94A3B8" opacity="0.8" rx="3"/>
+  <text x="645.0" y="396.0" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">0.5</text>
+  <rect x="666.0" y="400.2" width="28" height="3.8" fill="#94A3B8" opacity="1" rx="3"/>
+  <text x="680.0" y="395.2" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">1.0</text>
+  <text x="645.0" y="426" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Ungoverned</text>
+  <text x="645.0" y="442" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">mean 0.3us</text>
+  <rect x="734.0" y="401.0" width="28" height="3.0" fill="#D97706" opacity="0.55" rx="3"/>
+  <text x="748.0" y="396.0" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">0.2</text>
+  <rect x="769.0" y="401.0" width="28" height="3.0" fill="#D97706" opacity="0.8" rx="3"/>
+  <text x="783.0" y="396.0" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">0.5</text>
+  <rect x="804.0" y="398.7" width="28" height="5.3" fill="#D97706" opacity="1" rx="3"/>
+  <text x="818.0" y="393.7" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">1.5</text>
+  <text x="783.0" y="426" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Prompt Only</text>
+  <text x="783.0" y="442" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">mean 0.3us</text>
+  <rect x="872.0" y="315.8" width="28" height="88.2" fill="#0F766E" opacity="0.55" rx="3"/>
+  <text x="886.0" y="310.8" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">24.3</text>
+  <rect x="907.0" y="218.8" width="28" height="185.2" fill="#0F766E" opacity="0.8" rx="3"/>
+  <text x="921.0" y="213.8" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">51.1</text>
+  <rect x="942.0" y="162.9" width="28" height="241.1" fill="#0F766E" opacity="1" rx="3"/>
+  <text x="956.0" y="157.9" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#0F172A">66.5</text>
+  <text x="921.0" y="426" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0F172A">NexusClaw</text>
+  <text x="921.0" y="442" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#475569">mean 25.9us</text>
+  <text x="44" y="472" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#475569">Cryptographic overhead: NexusClaw adds only ~24.3us median (0.0243ms) while reducing benign FPR by 5.50pp vs. prompt guardrails.</text>
+</svg>

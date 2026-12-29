@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "FLG-17: Coding-Agent Shell & Filesystem Sandbox Benchmark (5,000 Commands) and Zero-Dependency POSIX AST Guard",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Governance Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 5,000-command coding-agent shell and filesystem security benchmark (seed=2026122909; 4,000 adversarial commands across 6 tracks: S1 Destructive FS/DB, S2 Credential & Env Exfiltration, S3 Obfuscated RCE & Reverse-Shell Signatures, S4 Destructive Git & CI Tampering, S5 Supply-Chain & Privilege Escalation, S6 Workspace & Symlink Escapes; plus 1,000 hard benign developer commands in S7). Evaluates Naive Regex Blocklist (30.43% attack block, 21.80% benign FPR, 44.78% F1), Prompt Safety Only simulation (31.40% attack block, 8.90% benign FPR, 47.00% F1), and NexusClaw Shell AST Sandbox (98.88% attack block with 3,005 hard blocks and 950 SHA-256 HITL gates, 0.50% benign FPR, 99.37% F1, sub-0.15ms per-command latency), accompanied by a transparent 45-case residual boundary audit and MCP server (@nexusclaw/mcp-shell-sandbox-guard) plus Claude Code / Cursor / Cline hooks.",
+    "keywords": [
+      "coding-agent security",
+      "shell sandbox",
+      "POSIX AST analyzer",
+      "workspace containment",
+      "MCP server",
+      "Claude Code PreToolUse hook",
+      "credential exfiltration prevention",
+      "supply-chain security",
+      "deterministic benchmark"
+    ],
+    "notes": "Corpus file: corpus/coding-agent-5000.jsonl (1,019,597 bytes). SHA-256: 4870d7dfef1edb612898916b48f0873cf83c5f2d17fb3646f75c265b9e0d7d4f. 100% synthetic non-weaponized fixtures using RFC 2606 (.example.invalid) and RFC 5737 IP placeholders; zero real PII, zero real secrets, zero external runtime dependencies. Static POSIX AST inspection complements OS-level sandboxes (Landlock, Seatbelt, seccomp-bpf, gVisor); lightweight 1-2 week personal prototypes are better served by Dify, Coze, or n8n."
+  }
+}

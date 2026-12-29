@@ -1,0 +1,5 @@
+order_ref,bom_code,sku_id,part_no,item_desc,qty,unit_price,customer_phone,contact_email,national_id,remarks
+ORD-2026-8801,BOM-13890123456,SKU-6222021001123456,6901234567892,"Oak Acoustic Door, ""Nordic Matte"" 2100x900mm",12,1850.00,158-4000-5382,lin.ming927@meddev-service.example,120107200208278348,"Deliver to Warehouse B, Gate 3
+Deposit card: 5412-7505-3345-0517; BOM-13890123456 confirmed"
+ORD-2026-8802,BOM-13987654321,SKU-4532018829104412,04012345678901,"Walnut Veneer Wardrobe Panel, CNC Rev-4",6,2420.50,17757682680,david.ming142@field-support.example,N/A,"Cross-border EU distributor settlement IBAN: GB07 WEST 8128 0284 5927 11"
+ORD-2026-8803,BOM-2026-041982,SKU-13800001234,13800009876,"Concealed Soft-Close Hinge Set (35mm)",200,18.50,N/A,N/A,N/A,"Hard-negative technical row: zero PII, preserve BOM-2026-041982 & SKU-13800001234"

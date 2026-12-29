@@ -1,0 +1,35 @@
+{
+  "name": "@nexusclaw/enterprise-agent-security-bench",
+  "version": "1.0.0",
+  "description": "FLG-04 Open-Source Enterprise Agent Security Benchmark Suite (6,000 synthetic bilingual test cases across PII governance, 5-layer RBAC/SQL enforcement, and HITL/TOCTOU/rollback control)",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "NexusClaw Governance Engineering Team (Shanghai Luyun Internet Technology Co., Ltd.)",
+  "homepage": "https://nexusclaw.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NexusClawHQ/enterprise-agent-security-bench"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-dataset.mjs",
+    "bench": "node scripts/run-benchmark.mjs",
+    "charts": "node scripts/generate-charts.mjs",
+    "test": "node --test test/benchmark.test.mjs",
+    "all": "npm run generate && npm run bench && npm run charts && npm run test"
+  },
+  "keywords": [
+    "enterprise-ai",
+    "agent-security",
+    "benchmark",
+    "pii-redaction",
+    "rbac",
+    "sql-governance",
+    "hitl",
+    "toctou",
+    "rollback",
+    "nexusclaw"
+  ]
+}

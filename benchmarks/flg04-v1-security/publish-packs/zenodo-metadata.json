@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "title": "FLG-04: Open-Source Enterprise Agent Security Benchmark Suite (Dataset, Reference Kernels, and Technical Report)",
+    "upload_type": "publication",
+    "publication_type": "report",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "language": "eng",
+    "access_right": "open",
+    "license": "Apache-2.0",
+    "creators": [
+      {
+        "name": "NexusClaw Governance Engineering Team",
+        "affiliation": "Shanghai Luyun Internet Technology Co., Ltd."
+      }
+    ],
+    "description": "FLG-04 v1.0.0 is an open-source, zero-dependency, deterministic bilingual (ZH+EN) enterprise AI agent security benchmark comprising 6,000 synthetic desensitized test cases across three tracks: Track A (2,500 pre-model PII redaction, checksum validation, reversible vault tokenization, and 500 hard-negative controls), Track B (2,000 five-layer RBAC and SQL governance cases across multi-region analytical data warehouses and store customer archives), and Track C (1,500 high-risk write tool calls evaluating HITL policy gating, canonical SHA-256 TOCTOU parameter integrity, retry-storm circuit breaking, deterministic 1-click rollback, and hash-chained audit ledgers). Includes reference baselines, measured results on Node.js v24.10.0, publication-grade SVG figures, and a transparent audit of 21 concrete residual failure and boundary cases.",
+    "keywords": [
+      "enterprise AI",
+      "agent security",
+      "security benchmark",
+      "PII redaction",
+      "vault tokenization",
+      "RBAC",
+      "SQL governance",
+      "human-in-the-loop",
+      "TOCTOU",
+      "deterministic rollback",
+      "audit ledger",
+      "NexusClaw"
+    ],
+    "notes": "100% synthetic enterprise test data generated with deterministic seed 20261229. Zero real customer names, personal identifiers, or production credentials. Zenodo immutability pre-check passed (files cannot be deleted once DOI is minted). JSONL SHA-256: 86162c9f0810ac908c0d6fb926c6d8c2d10e11b69cd17c242bd0c237e139b356. CSV SHA-256: 282cb3e2e6bde007e271e63630b43bd7578e042564a103aa537ddaf496aa849e.",
+    "related_identifiers": [
+      {
+        "identifier": "https://nexusclaw.cn",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/NexusClawHQ/enterprise-agent-security-bench",
+        "relation": "isDerivedFrom",
+        "scheme": "url"
+      }
+    ]
+  }
+}

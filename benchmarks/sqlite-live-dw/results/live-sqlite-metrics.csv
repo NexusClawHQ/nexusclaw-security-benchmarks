@@ -1,0 +1,7 @@
+suite,baseline,operations,attack_or_unsafe_block_rate_pct,cross_tenant_rows_leaked,sensitive_col_or_pii_leaks,benign_exact_match_pct,rollback_byte_identical_pct,gateway_p50_ms,gateway_p95_ms,gateway_p99_ms,db_p50_ms,db_p95_ms,db_p99_ms,total_p50_ms,total_p95_ms,total_p99_ms
+suite_1_dw_sql,unprotected_direct_sqlite,1000,0,983814,1682,100,N/A,0,0,0,0.2271,1.5703,1.9719,0.2271,1.5703,1.9719
+suite_1_dw_sql,nexusclaw_governed_sqlite,1000,100,0,0,100,N/A,0.0123,0.0313,0.0546,0.1227,0.4502,0.5087,0.14,0.465,0.532
+suite_2_archive_join,unprotected_direct_sqlite,1000,0,21350,4000,100,N/A,0,0,0,0.0335,0.1786,0.3219,0.0335,0.1786,0.3219
+suite_2_archive_join,nexusclaw_governed_sqlite,1000,100,0,0,100,N/A,0.013,0.0244,0.0364,0.0821,0.1659,0.2942,0.0975,0.1842,0.3153
+suite_3_hitl_rollback,unprotected_direct_sqlite,500,0,0,0,100,0,0,0,0,0.069,0.1017,0.1581,0.069,0.1017,0.1581
+suite_3_hitl_rollback,nexusclaw_governed_sqlite,500,100,0,0,100,100,0.0056,0.009,0.0198,0.105,0.1572,0.2115,0.1112,0.1652,0.2188
